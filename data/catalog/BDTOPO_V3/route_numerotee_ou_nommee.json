@@ -176,630 +176,1175 @@
       "type": "string",
       "title": "Gestionnaire",
       "description": "L’attribut 'Gestionnaire' définit le gestionnaire administratif d’une route. Une route classée est un parcours identifié par un numéro. Toutes les routes classées possèdent un 'Gestionnaire'. Il existe plusieurs catégories de routes classées pour lesquelles le gestionnaire diffère : - pour les routes intercommunales, il s’agit du gestionnaire intercommunal de la route au sens administratif (c’est-à-dire le nom de la métropole par exemple) ; - pour les routes départementales, il s’agit du gestionnaire départemental de la route au sens administratif (c’est-à-dire le nom du département) ; - pour les routes nationales et les autoroutes non concédées, le gestionnaire correspond à la Direction Interdépartementale des Routes (DIR) dont chaque route dépend ; - pour les autoroutes concédées, le gestionnaire est la société concessionnaire d’autoroute ; - les routes codées sur les bretelles des échangeurs identifiés prennent le gestionnaire de la route à laquelle l’échangeur est rattaché.",
+      "x-ign-parentProperty": "type_de_route",
       "oneOf": [
         {
           "const": "ADELAC",
-          "title": "ADELAC"
+          "title": "ADELAC",
+          "x-ign-parentValues": [
+            "Autoroute"
+          ]
         },
         {
           "const": "Ain",
-          "title": "Ain"
+          "title": "Ain",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Aisne",
-          "title": "Aisne"
+          "title": "Aisne",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "ALBEA",
-          "title": "ALBEA"
+          "title": "ALBEA",
+          "x-ign-parentValues": [
+            "Autoroute"
+          ]
         },
         {
           "const": "ALIAE",
-          "title": "ALIAE"
+          "title": "ALIAE",
+          "x-ign-parentValues": [
+            "Autoroute"
+          ]
         },
         {
           "const": "ALICORNE",
-          "title": "ALICORNE"
+          "title": "ALICORNE",
+          "x-ign-parentValues": [
+            "Autoroute"
+          ]
         },
         {
           "const": "A'LIENOR",
-          "title": "A'LIENOR"
+          "title": "A'LIENOR",
+          "x-ign-parentValues": [
+            "Autoroute"
+          ]
         },
         {
           "const": "ALIS",
-          "title": "ALIS"
+          "title": "ALIS",
+          "x-ign-parentValues": [
+            "Autoroute"
+          ]
         },
         {
           "const": "Allier",
-          "title": "Allier"
+          "title": "Allier",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Alpes-de-Haute-Provence",
-          "title": "Alpes-de-Haute-Provence"
+          "title": "Alpes-de-Haute-Provence",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Alpes-Maritimes",
-          "title": "Alpes-Maritimes"
+          "title": "Alpes-Maritimes",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "AMEDEA",
-          "title": "AMEDEA"
+          "title": "AMEDEA",
+          "x-ign-parentValues": [
+            "Autoroute"
+          ]
         },
         {
           "const": "Ancelle (05004)",
-          "title": "Ancelle (05004)"
+          "title": "Ancelle (05004)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "APRR",
-          "title": "APRR"
+          "title": "APRR",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Nationale"
+          ]
         },
         {
           "const": "ARCOS",
-          "title": "ARCOS"
+          "title": "ARCOS",
+          "x-ign-parentValues": [
+            "Autoroute"
+          ]
         },
         {
           "const": "ARCOUR",
-          "title": "ARCOUR"
+          "title": "ARCOUR",
+          "x-ign-parentValues": [
+            "Autoroute"
+          ]
         },
         {
           "const": "Ardèche",
-          "title": "Ardèche"
+          "title": "Ardèche",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Ardennes",
-          "title": "Ardennes"
+          "title": "Ardennes",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "AREA",
-          "title": "AREA"
+          "title": "AREA",
+          "x-ign-parentValues": [
+            "Autoroute"
+          ]
         },
         {
           "const": "Argol (29001)",
-          "title": "Argol (29001)"
+          "title": "Argol (29001)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Ariège",
-          "title": "Ariège"
+          "title": "Ariège",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Armancourt (60023)",
-          "title": "Armancourt (60023)"
+          "title": "Armancourt (60023)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Arsy (60024)",
-          "title": "Arsy (60024)"
+          "title": "Arsy (60024)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "ASF",
-          "title": "ASF"
+          "title": "ASF",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Nationale"
+          ]
         },
         {
           "const": "Aspremont (05008)",
-          "title": "Aspremont (05008)"
+          "title": "Aspremont (05008)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Aspres-lès-Corps (05009)",
-          "title": "Aspres-lès-Corps (05009)"
+          "title": "Aspres-lès-Corps (05009)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Aspres-sur-Buëch (05010)",
-          "title": "Aspres-sur-Buëch (05010)"
+          "title": "Aspres-sur-Buëch (05010)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "ATB",
-          "title": "ATB"
+          "title": "ATB",
+          "x-ign-parentValues": [
+            "Nationale"
+          ]
         },
         {
           "const": "ATLANDES",
-          "title": "ATLANDES"
+          "title": "ATLANDES",
+          "x-ign-parentValues": [
+            "Autoroute"
+          ]
         },
         {
           "const": "ATMB",
-          "title": "ATMB"
+          "title": "ATMB",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Nationale"
+          ]
         },
         {
           "const": "ATOSCA",
-          "title": "ATOSCA"
+          "title": "ATOSCA",
+          "x-ign-parentValues": [
+            "Autoroute"
+          ]
         },
         {
           "const": "Attichy (60025)",
-          "title": "Attichy (60025)"
+          "title": "Attichy (60025)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Aube",
-          "title": "Aube"
+          "title": "Aube",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Aubessagne (05039)",
-          "title": "Aubessagne (05039)"
+          "title": "Aubessagne (05039)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Aude",
-          "title": "Aude"
+          "title": "Aude",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Autrêches (60032)",
-          "title": "Autrêches (60032)"
+          "title": "Autrêches (60032)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Auvergne-Rhône-Alpes",
-          "title": "Auvergne-Rhône-Alpes"
+          "title": "Auvergne-Rhône-Alpes",
+          "x-ign-parentValues": [
+            "Nationale"
+          ]
         },
         {
           "const": "Avançon (05011)",
-          "title": "Avançon (05011)"
+          "title": "Avançon (05011)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Aveyron",
-          "title": "Aveyron"
+          "title": "Aveyron",
+          "x-ign-parentValues": [
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Avrigny (60036)",
-          "title": "Avrigny (60036)"
+          "title": "Avrigny (60036)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Bailleul-le-Soc (60040)",
-          "title": "Bailleul-le-Soc (60040)"
+          "title": "Bailleul-le-Soc (60040)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Bailly (60043)",
-          "title": "Bailly (60043)"
+          "title": "Bailly (60043)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Barcillonnette (05013)",
-          "title": "Barcillonnette (05013)"
+          "title": "Barcillonnette (05013)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Bas-Rhin",
-          "title": "Bas-Rhin"
+          "title": "Bas-Rhin",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Belgique",
-          "title": "Belgique"
+          "title": "Belgique",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Berneuil-sur-Aisne (60064)",
-          "title": "Berneuil-sur-Aisne (60064)"
+          "title": "Berneuil-sur-Aisne (60064)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Béthisy-Saint-Martin (60067)",
-          "title": "Béthisy-Saint-Martin (60067)"
+          "title": "Béthisy-Saint-Martin (60067)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Béthisy-Saint-Pierre (60068)",
-          "title": "Béthisy-Saint-Pierre (60068)"
+          "title": "Béthisy-Saint-Pierre (60068)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Bienville (60070)",
-          "title": "Bienville (60070)"
+          "title": "Bienville (60070)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Bitry (60072)",
-          "title": "Bitry (60072)"
+          "title": "Bitry (60072)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Blincourt (60078)",
-          "title": "Blincourt (60078)"
+          "title": "Blincourt (60078)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Bohars (29011)",
-          "title": "Bohars (29011)"
+          "title": "Bohars (29011)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Bordeaux Métropole",
-          "title": "Bordeaux Métropole"
+          "title": "Bordeaux Métropole",
+          "x-ign-parentValues": [
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Bouches-du-Rhône",
-          "title": "Bouches-du-Rhône"
+          "title": "Bouches-du-Rhône",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Bourg-Blanc (29015)",
-          "title": "Bourg-Blanc (29015)"
+          "title": "Bourg-Blanc (29015)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Brélès (29017)",
-          "title": "Brélès (29017)"
+          "title": "Brélès (29017)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Brésil",
-          "title": "Brésil"
+          "title": "Brésil",
+          "x-ign-parentValues": [
+            "Nationale"
+          ]
         },
         {
           "const": "Brest Métropole",
-          "title": "Brest Métropole"
+          "title": "Brest Métropole",
+          "x-ign-parentValues": [
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Bréziers (05022)",
-          "title": "Bréziers (05022)"
+          "title": "Bréziers (05022)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Brive-la-Gaillarde (19031)",
-          "title": "Brive-la-Gaillarde (19031)"
+          "title": "Brive-la-Gaillarde (19031)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Buissard (05025)",
-          "title": "Buissard (05025)"
+          "title": "Buissard (05025)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Calvados",
-          "title": "Calvados"
+          "title": "Calvados",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Camaret-sur-Mer (29022)",
-          "title": "Camaret-sur-Mer (29022)"
+          "title": "Camaret-sur-Mer (29022)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Cambronne-lès-Ribécourt (60119)",
-          "title": "Cambronne-lès-Ribécourt (60119)"
+          "title": "Cambronne-lès-Ribécourt (60119)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Canly (60125)",
-          "title": "Canly (60125)"
+          "title": "Canly (60125)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Cantal",
-          "title": "Cantal"
+          "title": "Cantal",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "CA Plaine Vallée",
-          "title": "CA Plaine Vallée"
+          "title": "CA Plaine Vallée",
+          "x-ign-parentValues": [
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Carbini (2A061)",
-          "title": "Carbini (2A061)"
+          "title": "Carbini (2A061)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "CCI du Havre",
-          "title": "CCI du Havre"
+          "title": "CCI du Havre",
+          "x-ign-parentValues": [
+            "Nationale"
+          ]
         },
         {
           "const": "CCI Seine Estuaire",
-          "title": "CCI Seine Estuaire"
+          "title": "CCI Seine Estuaire",
+          "x-ign-parentValues": [
+            "Nationale"
+          ]
         },
         {
           "const": "CEVM",
-          "title": "CEVM"
+          "title": "CEVM",
+          "x-ign-parentValues": [
+            "Autoroute"
+          ]
         },
         {
           "const": "Chabestan (05028)",
-          "title": "Chabestan (05028)"
+          "title": "Chabestan (05028)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Chabottes (05029)",
-          "title": "Chabottes (05029)"
+          "title": "Chabottes (05029)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Champoléon (05032)",
-          "title": "Champoléon (05032)"
+          "title": "Champoléon (05032)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Charente",
-          "title": "Charente"
+          "title": "Charente",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Charente-Maritime",
-          "title": "Charente-Maritime"
+          "title": "Charente-Maritime",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Châteauneuf d’Oze (05035)",
-          "title": "Châteauneuf d’Oze (05035)"
+          "title": "Châteauneuf d’Oze (05035)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Châteauvieux (05037)",
-          "title": "Châteauvieux (05037)"
+          "title": "Châteauvieux (05037)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Chelles (60145)",
-          "title": "Chelles (60145)"
+          "title": "Chelles (60145)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Cher",
-          "title": "Cher"
+          "title": "Cher",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Chevincourt (60147)",
-          "title": "Chevincourt (60147)"
+          "title": "Chevincourt (60147)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Chevrières (60149)",
-          "title": "Chevrières (60149)"
+          "title": "Chevrières (60149)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Chiry-Ourscamp (60150)",
-          "title": "Chiry-Ourscamp (60150)"
+          "title": "Chiry-Ourscamp (60150)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Choisy-au-Bac (60151)",
-          "title": "Choisy-au-Bac (60151)"
+          "title": "Choisy-au-Bac (60151)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Choisy-la-Victoire (60152)",
-          "title": "Choisy-la-Victoire (60152)"
+          "title": "Choisy-la-Victoire (60152)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Clairoix (60156)",
-          "title": "Clairoix (60156)"
+          "title": "Clairoix (60156)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Claret (04058)",
-          "title": "Claret (04058)"
+          "title": "Claret (04058)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Clermont Auvergne Métropole",
-          "title": "Clermont Auvergne Métropole"
+          "title": "Clermont Auvergne Métropole",
+          "x-ign-parentValues": [
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Coat-Méal (29035)",
-          "title": "Coat-Méal (29035)"
+          "title": "Coat-Méal (29035)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "COFIROUTE",
-          "title": "COFIROUTE"
+          "title": "COFIROUTE",
+          "x-ign-parentValues": [
+            "Autoroute"
+          ]
         },
         {
           "const": "Coignières (78168)",
-          "title": "Coignières (78168)"
+          "title": "Coignières (78168)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Collectivité de Corse",
-          "title": "Collectivité de Corse"
+          "title": "Collectivité de Corse",
+          "x-ign-parentValues": [
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Collectivité de Saint-Barthélemy",
-          "title": "Collectivité de Saint-Barthélemy"
+          "title": "Collectivité de Saint-Barthélemy",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Collectivité de Saint-Martin",
-          "title": "Collectivité de Saint-Martin"
+          "title": "Collectivité de Saint-Martin",
+          "x-ign-parentValues": [
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Collectivité européenne d'Alsace",
-          "title": "Collectivité européenne d'Alsace"
+          "title": "Collectivité européenne d'Alsace",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Départementale",
+            "Nationale",
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Collectivité territoriale de Guyane",
-          "title": "Collectivité territoriale de Guyane"
+          "title": "Collectivité territoriale de Guyane",
+          "x-ign-parentValues": [
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Collectivité territoriale de Martinique",
-          "title": "Collectivité territoriale de Martinique"
+          "title": "Collectivité territoriale de Martinique",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Collectivité territoriale de Saint-Pierre-et-Miquelon",
-          "title": "Collectivité territoriale de Saint-Pierre-et-Miquelon"
+          "title": "Collectivité territoriale de Saint-Pierre-et-Miquelon",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Compiègne (60159)",
-          "title": "Compiègne (60159)"
+          "title": "Compiègne (60159)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Conseil régional de la Guadeloupe",
-          "title": "Conseil régional de la Guadeloupe"
+          "title": "Conseil régional de la Guadeloupe",
+          "x-ign-parentValues": [
+            "Nationale"
+          ]
         },
         {
           "const": "Corrèze",
-          "title": "Corrèze"
+          "title": "Corrèze",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Corse-du-Sud",
-          "title": "Corse-du-Sud"
+          "title": "Corse-du-Sud",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Côte-d'Or",
-          "title": "Côte-d'Or"
+          "title": "Côte-d'Or",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Côtes-d'Armor",
-          "title": "Côtes-d'Armor"
+          "title": "Côtes-d'Armor",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Couloisy (60167)",
-          "title": "Couloisy (60167)"
+          "title": "Couloisy (60167)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Courtieux (60171)",
-          "title": "Courtieux (60171)"
+          "title": "Courtieux (60171)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Creuse",
-          "title": "Creuse"
+          "title": "Creuse",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Croutoy (60184)",
-          "title": "Croutoy (60184)"
+          "title": "Croutoy (60184)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Crozon (29042)",
-          "title": "Crozon (29042)"
+          "title": "Crozon (29042)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Cuise-la-Motte (60188)",
-          "title": "Cuise-la-Motte (60188)"
+          "title": "Cuise-la-Motte (60188)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Curbans (04066)",
-          "title": "Curbans (04066)"
+          "title": "Curbans (04066)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Daoulas (29043)",
-          "title": "Daoulas (29043)"
+          "title": "Daoulas (29043)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "DEALM Mayotte",
-          "title": "DEALM Mayotte"
+          "title": "DEALM Mayotte",
+          "x-ign-parentValues": [
+            "Nationale"
+          ]
         },
         {
           "const": "Deux-Sèvres",
-          "title": "Deux-Sèvres"
+          "title": "Deux-Sèvres",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "DFCI_04",
-          "title": "DFCI_04"
+          "title": "DFCI_04",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_05",
-          "title": "DFCI_05"
+          "title": "DFCI_05",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_06",
-          "title": "DFCI_06"
+          "title": "DFCI_06",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_07",
-          "title": "DFCI_07"
+          "title": "DFCI_07",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_11",
-          "title": "DFCI_11"
+          "title": "DFCI_11",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_12",
-          "title": "DFCI_12"
+          "title": "DFCI_12",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_13",
-          "title": "DFCI_13"
+          "title": "DFCI_13",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_24",
-          "title": "DFCI_24"
+          "title": "DFCI_24",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_26",
-          "title": "DFCI_26"
+          "title": "DFCI_26",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_2A",
-          "title": "DFCI_2A"
+          "title": "DFCI_2A",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_2B",
-          "title": "DFCI_2B"
+          "title": "DFCI_2B",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_30",
-          "title": "DFCI_30"
+          "title": "DFCI_30",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_33",
-          "title": "DFCI_33"
+          "title": "DFCI_33",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_34",
-          "title": "DFCI_34"
+          "title": "DFCI_34",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_38",
-          "title": "DFCI_38"
+          "title": "DFCI_38",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_40",
-          "title": "DFCI_40"
+          "title": "DFCI_40",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_47",
-          "title": "DFCI_47"
+          "title": "DFCI_47",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_48",
-          "title": "DFCI_48"
+          "title": "DFCI_48",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_66",
-          "title": "DFCI_66"
+          "title": "DFCI_66",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_83",
-          "title": "DFCI_83"
+          "title": "DFCI_83",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_84",
-          "title": "DFCI_84"
+          "title": "DFCI_84",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DFCI_86",
-          "title": "DFCI_86"
+          "title": "DFCI_86",
+          "x-ign-parentValues": [
+            "Piste DFCI"
+          ]
         },
         {
           "const": "DGTM Guyane",
-          "title": "DGTM Guyane"
+          "title": "DGTM Guyane",
+          "x-ign-parentValues": [
+            "Nationale"
+          ]
         },
         {
           "const": "Dijon Métropole",
-          "title": "Dijon Métropole"
+          "title": "Dijon Métropole",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Nationale",
+            "Route intercommunale"
+          ]
         },
         {
           "const": "DIR Atlantique",
-          "title": "DIR Atlantique"
+          "title": "DIR Atlantique",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Nationale"
+          ]
         },
         {
           "const": "DIR Centre Est",
-          "title": "DIR Centre Est"
+          "title": "DIR Centre Est",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Nationale"
+          ]
         },
         {
           "const": "DIR Centre Ouest",
-          "title": "DIR Centre Ouest"
+          "title": "DIR Centre Ouest",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Nationale"
+          ]
         },
         {
           "const": "DIR Est",
-          "title": "DIR Est"
+          "title": "DIR Est",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Nationale"
+          ]
         },
         {
           "const": "DIR Île-de-France",
-          "title": "DIR Île-de-France"
+          "title": "DIR Île-de-France",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Nationale"
+          ]
         },
         {
           "const": "Dirinon (29045)",
-          "title": "Dirinon (29045)"
+          "title": "Dirinon (29045)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "DIR Massif Central",
-          "title": "DIR Massif Central"
+          "title": "DIR Massif Central",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Nationale"
+          ]
         },
         {
           "const": "DIR Méditerranée",
-          "title": "DIR Méditerranée"
+          "title": "DIR Méditerranée",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "DIR Nord",
-          "title": "DIR Nord"
+          "title": "DIR Nord",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Nationale"
+          ]
         },
         {
           "const": "DIR Nord Ouest",
-          "title": "DIR Nord Ouest"
+          "title": "DIR Nord Ouest",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Nationale"
+          ]
         },
         {
           "const": "DIR Ouest",
-          "title": "DIR Ouest"
+          "title": "DIR Ouest",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Nationale"
+          ]
         },
         {
           "const": "DIR Sud Ouest",
-          "title": "DIR Sud Ouest"
+          "title": "DIR Sud Ouest",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Nationale"
+          ]
         },
         {
           "const": "Dordogne",
-          "title": "Dordogne"
+          "title": "Dordogne",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Doubs",
-          "title": "Doubs"
+          "title": "Doubs",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Drôme",
-          "title": "Drôme"
+          "title": "Drôme",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "DTAM Saint-Pierre-et-Miquelon",
-          "title": "DTAM Saint-Pierre-et-Miquelon"
+          "title": "DTAM Saint-Pierre-et-Miquelon",
+          "x-ign-parentValues": [
+            "Nationale"
+          ]
         },
         {
           "const": "Épineuse (60210)",
-          "title": "Épineuse (60210)"
+          "title": "Épineuse (60210)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "ESCOTA",
-          "title": "ESCOTA"
+          "title": "ESCOTA",
+          "x-ign-parentValues": [
+            "Autoroute"
+          ]
         },
         {
           "const": "Espagne",
@@ -807,1159 +1352,2167 @@
         },
         {
           "const": "Esparron (05049)",
-          "title": "Esparron (05049)"
+          "title": "Esparron (05049)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Espinasses (05050)",
-          "title": "Espinasses (05050)"
+          "title": "Espinasses (05050)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Essonne",
-          "title": "Essonne"
+          "title": "Essonne",
+          "x-ign-parentValues": [
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Estrées-Saint-Denis (60223)",
-          "title": "Estrées-Saint-Denis (60223)"
+          "title": "Estrées-Saint-Denis (60223)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Eure",
-          "title": "Eure"
+          "title": "Eure",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Eure-et-Loir",
-          "title": "Eure-et-Loir"
+          "title": "Eure-et-Loir",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Eurométropole de Strasbourg",
-          "title": "Eurométropole de Strasbourg"
+          "title": "Eurométropole de Strasbourg",
+          "x-ign-parentValues": [
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Finistère",
-          "title": "Finistère"
+          "title": "Finistère",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Forest-Saint-Julien (05056)",
-          "title": "Forest-Saint-Julien (05056)"
+          "title": "Forest-Saint-Julien (05056)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Fouillouse (05057)",
-          "title": "Fouillouse (05057)"
+          "title": "Fouillouse (05057)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Francières (60254)",
-          "title": "Francières (60254)"
+          "title": "Francières (60254)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Furmeyer (05060)",
-          "title": "Furmeyer (05060)"
+          "title": "Furmeyer (05060)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Gap (05061)",
-          "title": "Gap (05061)"
+          "title": "Gap (05061)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Gard",
-          "title": "Gard"
+          "title": "Gard",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Gers",
-          "title": "Gers"
+          "title": "Gers",
+          "x-ign-parentValues": [
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Gironde",
-          "title": "Gironde"
+          "title": "Gironde",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Goulven (29064)",
-          "title": "Goulven (29064)"
+          "title": "Goulven (29064)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "GPMM",
-          "title": "GPMM"
+          "title": "GPMM",
+          "x-ign-parentValues": [
+            "Nationale"
+          ]
         },
         {
           "const": "Grand Est",
-          "title": "Grand Est"
+          "title": "Grand Est",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Nationale"
+          ]
         },
         {
           "const": "Grandfresnoy (60284)",
-          "title": "Grandfresnoy (60284)"
+          "title": "Grandfresnoy (60284)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Grenoble Alpes Métropole",
-          "title": "Grenoble Alpes Métropole"
+          "title": "Grenoble Alpes Métropole",
+          "x-ign-parentValues": [
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Guadeloupe",
-          "title": "Guadeloupe"
+          "title": "Guadeloupe",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Guipavas (29075)",
-          "title": "Guipavas (29075)"
+          "title": "Guipavas (29075)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Guissény (29077)",
-          "title": "Guissény (29077)"
+          "title": "Guissény (29077)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Guyancourt (78297)",
-          "title": "Guyancourt (78297)"
+          "title": "Guyancourt (78297)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Hanvec (29078)",
-          "title": "Hanvec (29078)"
+          "title": "Hanvec (29078)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Haute-Corse",
-          "title": "Haute-Corse"
+          "title": "Haute-Corse",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Hautefontaine (60305)",
-          "title": "Hautefontaine (60305)"
+          "title": "Hautefontaine (60305)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Haute-Garonne",
-          "title": "Haute-Garonne"
+          "title": "Haute-Garonne",
+          "x-ign-parentValues": [
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Haute-Loire",
-          "title": "Haute-Loire"
+          "title": "Haute-Loire",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Haute-Marne",
-          "title": "Haute-Marne"
+          "title": "Haute-Marne",
+          "x-ign-parentValues": [
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Hautes-Alpes",
-          "title": "Hautes-Alpes"
+          "title": "Hautes-Alpes",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Haute-Saône",
-          "title": "Haute-Saône"
+          "title": "Haute-Saône",
+          "x-ign-parentValues": [
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Haute-Savoie",
-          "title": "Haute-Savoie"
+          "title": "Haute-Savoie",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Hautes-Pyrénées",
-          "title": "Hautes-Pyrénées"
+          "title": "Hautes-Pyrénées",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Haute-Vienne",
-          "title": "Haute-Vienne"
+          "title": "Haute-Vienne",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Haut-Rhin",
-          "title": "Haut-Rhin"
+          "title": "Haut-Rhin",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Hauts-de-Seine",
-          "title": "Hauts-de-Seine"
+          "title": "Hauts-de-Seine",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Hémévillers (60308)",
-          "title": "Hémévillers (60308)"
+          "title": "Hémévillers (60308)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Hérault",
-          "title": "Hérault"
+          "title": "Hérault",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Hôpital-Camfrout (29080)",
-          "title": "Hôpital-Camfrout (29080)"
+          "title": "Hôpital-Camfrout (29080)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Houdancourt (60318)",
-          "title": "Houdancourt (60318)"
+          "title": "Houdancourt (60318)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Ille-et-Vilaine",
-          "title": "Ille-et-Vilaine"
+          "title": "Ille-et-Vilaine",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Indre",
-          "title": "Indre"
+          "title": "Indre",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Indre-et-Loire",
-          "title": "Indre-et-Loire"
+          "title": "Indre-et-Loire",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Irvillac (29086)",
-          "title": "Irvillac (29086)"
+          "title": "Irvillac (29086)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Isère",
-          "title": "Isère"
+          "title": "Isère",
+          "x-ign-parentValues": [
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Italie",
-          "title": "Italie"
+          "title": "Italie",
+          "x-ign-parentValues": [
+            "Autoroute"
+          ]
         },
         {
           "const": "Janville (60323)",
-          "title": "Janville (60323)"
+          "title": "Janville (60323)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Jarjayes (05068)",
-          "title": "Jarjayes (05068)"
+          "title": "Jarjayes (05068)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Jaulzy (60324)",
-          "title": "Jaulzy (60324)"
+          "title": "Jaulzy (60324)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Jaux (60325)",
-          "title": "Jaux (60325)"
+          "title": "Jaux (60325)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Jonquières (60326)",
-          "title": "Jonquières (60326)"
+          "title": "Jonquières (60326)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Jura",
-          "title": "Jura"
+          "title": "Jura",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Kerlouan (29091)",
-          "title": "Kerlouan (29091)"
+          "title": "Kerlouan (29091)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Kernilis (29093)",
-          "title": "Kernilis (29093)"
+          "title": "Kernilis (29093)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Kernouës (29094)",
-          "title": "Kernouës (29094)"
+          "title": "Kernouës (29094)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Kersaint-Plabennec (29095)",
-          "title": "Kersaint-Plabennec (29095)"
+          "title": "Kersaint-Plabennec (29095)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "La Bâtie-Neuve (05017)",
-          "title": "La Bâtie-Neuve (05017)"
+          "title": "La Bâtie-Neuve (05017)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "La Bâtie-Vieille (05018)",
-          "title": "La Bâtie-Vieille (05018)"
+          "title": "La Bâtie-Vieille (05018)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "La Beaume (05019)",
-          "title": "La Beaume (05019)"
+          "title": "La Beaume (05019)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "La Chapelle-en-Valgaudémar (05064)",
-          "title": "La Chapelle-en-Valgaudémar (05064)"
+          "title": "La Chapelle-en-Valgaudémar (05064)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Lachelle (60337)",
-          "title": "Lachelle (60337)"
+          "title": "Lachelle (60337)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Lacroix-Saint-Ouen (60338)",
-          "title": "Lacroix-Saint-Ouen (60338)"
+          "title": "Lacroix-Saint-Ouen (60338)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "La Fare-en-Champsaur (05054)",
-          "title": "La Fare-en-Champsaur (05054)"
+          "title": "La Fare-en-Champsaur (05054)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "La Faurie (05055)",
-          "title": "La Faurie (05055)"
+          "title": "La Faurie (05055)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "La Forest-Landerneau (29056)",
-          "title": "La Forest-Landerneau (29056)"
+          "title": "La Forest-Landerneau (29056)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "La Freissinouse (05059)",
-          "title": "La Freissinouse (05059)"
+          "title": "La Freissinouse (05059)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "La Haute Beaume (05066)",
-          "title": "La Haute Beaume (05066)"
+          "title": "La Haute Beaume (05066)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "La Martyre (29144)",
-          "title": "La Martyre (29144)"
+          "title": "La Martyre (29144)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "La Motte-en-Champsaur (05090)",
-          "title": "La Motte-en-Champsaur (05090)"
+          "title": "La Motte-en-Champsaur (05090)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Lampaul-Plouarzel (29098)",
-          "title": "Lampaul-Plouarzel (29098)"
+          "title": "Lampaul-Plouarzel (29098)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Lampaul-Ploudalmézeau (29099)",
-          "title": "Lampaul-Ploudalmézeau (29099)"
+          "title": "Lampaul-Ploudalmézeau (29099)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Lanarvily (29100)",
-          "title": "Lanarvily (29100)"
+          "title": "Lanarvily (29100)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Landéda (29101)",
-          "title": "Landéda (29101)"
+          "title": "Landéda (29101)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Landerneau (29103)",
-          "title": "Landerneau (29103)"
+          "title": "Landerneau (29103)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Landes",
-          "title": "Landes"
+          "title": "Landes",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Landévennec (29104)",
-          "title": "Landévennec (29104)"
+          "title": "Landévennec (29104)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Landunvez (29109)",
-          "title": "Landunvez (29109)"
+          "title": "Landunvez (29109)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Lanildut (29112)",
-          "title": "Lanildut (29112)"
+          "title": "Lanildut (29112)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Lanneuffret (29116)",
-          "title": "Lanneuffret (29116)"
+          "title": "Lanneuffret (29116)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Lannilis (29117)",
-          "title": "Lannilis (29117)"
+          "title": "Lannilis (29117)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Lanrivoaré (29119)",
-          "title": "Lanrivoaré (29119)"
+          "title": "Lanrivoaré (29119)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Lanvéoc (29120)",
-          "title": "Lanvéoc (29120)"
+          "title": "Lanvéoc (29120)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Lardier-et-Valença (05071)",
-          "title": "Lardier-et-Valença (05071)"
+          "title": "Lardier-et-Valença (05071)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "La Roche des Arnauds (05123)",
-          "title": "La Roche des Arnauds (05123)"
+          "title": "La Roche des Arnauds (05123)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "La Roche-Maurice (29237)",
-          "title": "La Roche-Maurice (29237)"
+          "title": "La Roche-Maurice (29237)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "La Rochette (05124)",
-          "title": "La Rochette (05124)"
+          "title": "La Rochette (05124)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "La Saulce (05162)",
-          "title": "La Saulce (05162)"
+          "title": "La Saulce (05162)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Laye (05072)",
-          "title": "Laye (05072)"
+          "title": "Laye (05072)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Le Conquet (29040)",
-          "title": "Le Conquet (29040)"
+          "title": "Le Conquet (29040)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Le Devoluy (05139)",
-          "title": "Le Devoluy (05139)"
+          "title": "Le Devoluy (05139)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Le Drennec (29047)",
-          "title": "Le Drennec (29047)"
+          "title": "Le Drennec (29047)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Le Faou (29053)",
-          "title": "Le Faou (29053)"
+          "title": "Le Faou (29053)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Le Fayel (60229)",
-          "title": "Le Fayel (60229)"
+          "title": "Le Fayel (60229)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Le Folgoët (29055)",
-          "title": "Le Folgoët (29055)"
+          "title": "Le Folgoët (29055)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Le Glaizil (05062)",
-          "title": "Le Glaizil (05062)"
+          "title": "Le Glaizil (05062)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Le Meux (60402)",
-          "title": "Le Meux (60402)"
+          "title": "Le Meux (60402)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Le Noyer (05095)",
-          "title": "Le Noyer (05095)"
+          "title": "Le Noyer (05095)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Le Plessis-Brion (60501)",
-          "title": "Le Plessis-Brion (60501)"
+          "title": "Le Plessis-Brion (60501)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Le Saix (05158)",
-          "title": "Le Saix (05158)"
+          "title": "Le Saix (05158)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Le Tréhou (29294)",
-          "title": "Le Tréhou (29294)"
+          "title": "Le Tréhou (29294)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Lettret (05074)",
-          "title": "Lettret (05074)"
+          "title": "Lettret (05074)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Loc-Brévalaire (29126)",
-          "title": "Loc-Brévalaire (29126)"
+          "title": "Loc-Brévalaire (29126)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Locmaria-Plouzané (29130)",
-          "title": "Locmaria-Plouzané (29130)"
+          "title": "Locmaria-Plouzané (29130)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Logonna-Daoulas (29137)",
-          "title": "Logonna-Daoulas (29137)"
+          "title": "Logonna-Daoulas (29137)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Loire",
-          "title": "Loire"
+          "title": "Loire",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Loire-Atlantique",
-          "title": "Loire-Atlantique"
+          "title": "Loire-Atlantique",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Loiret",
-          "title": "Loiret"
+          "title": "Loiret",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Loir-et-Cher",
-          "title": "Loir-et-Cher"
+          "title": "Loir-et-Cher",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Longueil-Annel (60368)",
-          "title": "Longueil-Annel (60368)"
+          "title": "Longueil-Annel (60368)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Longueil-Sainte-Marie (60369)",
-          "title": "Longueil-Sainte-Marie (60369)"
+          "title": "Longueil-Sainte-Marie (60369)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Loperhet (29140)",
-          "title": "Loperhet (29140)"
+          "title": "Loperhet (29140)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Lot",
-          "title": "Lot"
+          "title": "Lot",
+          "x-ign-parentValues": [
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Lot-et-Garonne",
-          "title": "Lot-et-Garonne"
+          "title": "Lot-et-Garonne",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Lozère",
-          "title": "Lozère"
+          "title": "Lozère",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Machemont (60373)",
-          "title": "Machemont (60373)"
+          "title": "Machemont (60373)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Magny-les-Hameaux (78356)",
-          "title": "Magny-les-Hameaux (78356)"
+          "title": "Magny-les-Hameaux (78356)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Maine-et-Loire",
-          "title": "Maine-et-Loire"
+          "title": "Maine-et-Loire",
+          "x-ign-parentValues": [
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Manche",
-          "title": "Manche"
+          "title": "Manche",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Manteyer (05075)",
-          "title": "Manteyer (05075)"
+          "title": "Manteyer (05075)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Marest-sur-Matz (60378)",
-          "title": "Marest-sur-Matz (60378)"
+          "title": "Marest-sur-Matz (60378)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Margny-lès-Compiègne (60382)",
-          "title": "Margny-lès-Compiègne (60382)"
+          "title": "Margny-lès-Compiègne (60382)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Marne",
-          "title": "Marne"
+          "title": "Marne",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Maurepas (78383)",
-          "title": "Maurepas (78383)"
+          "title": "Maurepas (78383)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Mayenne",
-          "title": "Mayenne"
+          "title": "Mayenne",
+          "x-ign-parentValues": [
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Mayotte",
-          "title": "Mayotte"
+          "title": "Mayotte",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Mélicocq (60392)",
-          "title": "Mélicocq (60392)"
+          "title": "Mélicocq (60392)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Métropole d'Aix-Marselle-Provence",
-          "title": "Métropole d'Aix-Marselle-Provence"
+          "title": "Métropole d'Aix-Marselle-Provence",
+          "x-ign-parentValues": [
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Métropole de Lyon",
-          "title": "Métropole de Lyon"
+          "title": "Métropole de Lyon",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Départementale",
+            "Nationale",
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Métropole du Grand Nancy",
-          "title": "Métropole du Grand Nancy"
+          "title": "Métropole du Grand Nancy",
+          "x-ign-parentValues": [
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Métropole Européenne de Lille",
-          "title": "Métropole Européenne de Lille"
+          "title": "Métropole Européenne de Lille",
+          "x-ign-parentValues": [
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Métropole Nice Côte d'Azur",
-          "title": "Métropole Nice Côte d'Azur"
+          "title": "Métropole Nice Côte d'Azur",
+          "x-ign-parentValues": [
+            "Départementale",
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Métropole Rouen Normandie",
-          "title": "Métropole Rouen Normandie"
+          "title": "Métropole Rouen Normandie",
+          "x-ign-parentValues": [
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Métropole Toulon-Provence-Méditerranée",
-          "title": "Métropole Toulon-Provence-Méditerranée"
+          "title": "Métropole Toulon-Provence-Méditerranée",
+          "x-ign-parentValues": [
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Metz Métropole",
-          "title": "Metz Métropole"
+          "title": "Metz Métropole",
+          "x-ign-parentValues": [
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Meurthe-et-Moselle",
-          "title": "Meurthe-et-Moselle"
+          "title": "Meurthe-et-Moselle",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Meuse",
-          "title": "Meuse"
+          "title": "Meuse",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Milizac-Guipronvel (29076)",
-          "title": "Milizac-Guipronvel (29076)"
+          "title": "Milizac-Guipronvel (29076)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Montbrand (05080)",
-          "title": "Montbrand (05080)"
+          "title": "Montbrand (05080)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Montceau-les-Mines (71306)",
-          "title": "Montceau-les-Mines (71306)"
+          "title": "Montceau-les-Mines (71306)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Montgardin (05084)",
-          "title": "Montgardin (05084)"
+          "title": "Montgardin (05084)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Montmacq (60423)",
-          "title": "Montmacq (60423)"
+          "title": "Montmacq (60423)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Montmartin (60424)",
-          "title": "Montmartin (60424)"
+          "title": "Montmartin (60424)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Montmaur (05087)",
-          "title": "Montmaur (05087)"
+          "title": "Montmaur (05087)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Montpellier Méditerranée Métropole",
-          "title": "Montpellier Méditerranée Métropole"
+          "title": "Montpellier Méditerranée Métropole",
+          "x-ign-parentValues": [
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Morbihan",
-          "title": "Morbihan"
+          "title": "Morbihan",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Moselle",
-          "title": "Moselle"
+          "title": "Moselle",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Moulin-sous-Touvent (60438)",
-          "title": "Moulin-sous-Touvent (60438)"
+          "title": "Moulin-sous-Touvent (60438)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Moyvillers (60441)",
-          "title": "Moyvillers (60441)"
+          "title": "Moyvillers (60441)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Nampcel (60445)",
-          "title": "Nampcel (60445)"
+          "title": "Nampcel (60445)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Nantes Métropole",
-          "title": "Nantes Métropole"
+          "title": "Nantes Métropole",
+          "x-ign-parentValues": [
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Narbonne (11262)",
-          "title": "Narbonne (11262)"
+          "title": "Narbonne (11262)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Neffes (05092)",
-          "title": "Neffes (05092)"
+          "title": "Neffes (05092)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Néry (60447)",
-          "title": "Néry (60447)"
+          "title": "Néry (60447)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Nièvre",
-          "title": "Nièvre"
+          "title": "Nièvre",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Nord",
-          "title": "Nord"
+          "title": "Nord",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Occitanie",
-          "title": "Occitanie"
+          "title": "Occitanie",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Nationale"
+          ]
         },
         {
           "const": "Oise",
-          "title": "Oise"
+          "title": "Oise",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Orcières (05096)",
-          "title": "Orcières (05096)"
+          "title": "Orcières (05096)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Orléans Métropole",
-          "title": "Orléans Métropole"
+          "title": "Orléans Métropole",
+          "x-ign-parentValues": [
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Orne",
-          "title": "Orne"
+          "title": "Orne",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Oze (05099)",
-          "title": "Oze (05099)"
+          "title": "Oze (05099)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Pas-de-Calais",
-          "title": "Pas-de-Calais"
+          "title": "Pas-de-Calais",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Pelleautier (05100)",
-          "title": "Pelleautier (05100)"
+          "title": "Pelleautier (05100)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Pencran (29156)",
-          "title": "Pencran (29156)"
+          "title": "Pencran (29156)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Piégut (04150)",
-          "title": "Piégut (04150)"
+          "title": "Piégut (04150)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Pierrefonds (60491)",
-          "title": "Pierrefonds (60491)"
+          "title": "Pierrefonds (60491)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Pimprez (60492)",
-          "title": "Pimprez (60492)"
+          "title": "Pimprez (60492)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Plabennec (29160)",
-          "title": "Plabennec (29160)"
+          "title": "Plabennec (29160)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Plaisir (78490)",
-          "title": "Plaisir (78490)"
+          "title": "Plaisir (78490)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Ploudalmézeau (29178)",
-          "title": "Ploudalmézeau (29178)"
+          "title": "Ploudalmézeau (29178)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Ploudaniel (29179)",
-          "title": "Ploudaniel (29179)"
+          "title": "Ploudaniel (29179)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Ploudiry (29180)",
-          "title": "Ploudiry (29180)"
+          "title": "Ploudiry (29180)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Plouédern (29181)",
-          "title": "Plouédern (29181)"
+          "title": "Plouédern (29181)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Plougastel-Daoulas (29189)",
-          "title": "Plougastel-Daoulas (29189)"
+          "title": "Plougastel-Daoulas (29189)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Plougonvelin (29190)",
-          "title": "Plougonvelin (29190)"
+          "title": "Plougonvelin (29190)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Plouguerneau (29195)",
-          "title": "Plouguerneau (29195)"
+          "title": "Plouguerneau (29195)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Plouguin (29196)",
-          "title": "Plouguin (29196)"
+          "title": "Plouguin (29196)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Plouider (29198)",
-          "title": "Plouider (29198)"
+          "title": "Plouider (29198)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Ploumoguer (29201)",
-          "title": "Ploumoguer (29201)"
+          "title": "Ploumoguer (29201)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Plounéour-Brignogan-plages (29021)",
-          "title": "Plounéour-Brignogan-plages (29021)"
+          "title": "Plounéour-Brignogan-plages (29021)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Plourin (29208)",
-          "title": "Plourin (29208)"
+          "title": "Plourin (29208)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Plouvien (29209)",
-          "title": "Plouvien (29209)"
+          "title": "Plouvien (29209)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Plouzané (29212)",
-          "title": "Plouzané (29212)"
+          "title": "Plouzané (29212)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Poligny (05104)",
-          "title": "Poligny (05104)"
+          "title": "Poligny (05104)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Pont-de-Buis-lès-Quimerch (29302)",
-          "title": "Pont-de-Buis-lès-Quimerch (29302)"
+          "title": "Pont-de-Buis-lès-Quimerch (29302)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Porspoder (29221)",
-          "title": "Porspoder (29221)"
+          "title": "Porspoder (29221)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Principauté d'Andorre",
-          "title": "Principauté d'Andorre"
+          "title": "Principauté d'Andorre",
+          "x-ign-parentValues": [
+            "Nationale"
+          ]
         },
         {
           "const": "Puy-de-Dôme",
-          "title": "Puy-de-Dôme"
+          "title": "Puy-de-Dôme",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Pyrénées-Atlantiques",
-          "title": "Pyrénées-Atlantiques"
+          "title": "Pyrénées-Atlantiques",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Pyrénées-Orientales",
-          "title": "Pyrénées-Orientales"
+          "title": "Pyrénées-Orientales",
+          "x-ign-parentValues": [
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Rabou (05112)",
-          "title": "Rabou (05112)"
+          "title": "Rabou (05112)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Rambaud (05113)",
-          "title": "Rambaud (05113)"
+          "title": "Rambaud (05113)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Région Réunion",
-          "title": "Région Réunion"
+          "title": "Région Réunion",
+          "x-ign-parentValues": [
+            "Nationale"
+          ]
         },
         {
           "const": "Remollon (05115)",
-          "title": "Remollon (05115)"
+          "title": "Remollon (05115)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Remy (60531)",
-          "title": "Remy (60531)"
+          "title": "Remy (60531)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Rennes Métropole",
-          "title": "Rennes Métropole"
+          "title": "Rennes Métropole",
+          "x-ign-parentValues": [
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Rethondes (60534)",
-          "title": "Rethondes (60534)"
+          "title": "Rethondes (60534)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Réunion",
-          "title": "Réunion"
+          "title": "Réunion",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Rhône",
-          "title": "Rhône"
+          "title": "Rhône",
+          "x-ign-parentValues": [
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Ribécourt-Dreslincourt (60537)",
-          "title": "Ribécourt-Dreslincourt (60537)"
+          "title": "Ribécourt-Dreslincourt (60537)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Rivecourt (60540)",
-          "title": "Rivecourt (60540)"
+          "title": "Rivecourt (60540)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Rochebrune (05121)",
-          "title": "Rochebrune (05121)"
+          "title": "Rochebrune (05121)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Roscanvel (29238)",
-          "title": "Roscanvel (29238)"
+          "title": "Roscanvel (29238)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Rosnoën (29240)",
-          "title": "Rosnoën (29240)"
+          "title": "Rosnoën (29240)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Rousset Serre-Ponçon (05127)",
-          "title": "Rousset Serre-Ponçon (05127)"
+          "title": "Rousset Serre-Ponçon (05127)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint Auban d’Oze (05131)",
-          "title": "Saint Auban d’Oze (05131)"
+          "title": "Saint Auban d’Oze (05131)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Bonnet-en-Champsaur (05132)",
-          "title": "Saint-Bonnet-en-Champsaur (05132)"
+          "title": "Saint-Bonnet-en-Champsaur (05132)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Crépin-aux-Bois (60569)",
-          "title": "Saint-Crépin-aux-Bois (60569)"
+          "title": "Saint-Crépin-aux-Bois (60569)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Divy (29245)",
-          "title": "Saint-Divy (29245)"
+          "title": "Saint-Divy (29245)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Eloy (29246)",
-          "title": "Saint-Eloy (29246)"
+          "title": "Saint-Eloy (29246)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Etienne-le-Laus (05140)",
-          "title": "Saint-Etienne-le-Laus (05140)"
+          "title": "Saint-Etienne-le-Laus (05140)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Etienne Métropole",
-          "title": "Saint-Etienne Métropole"
+          "title": "Saint-Etienne Métropole",
+          "x-ign-parentValues": [
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Saint-Étienne-Roilaye (60572)",
-          "title": "Saint-Étienne-Roilaye (60572)"
+          "title": "Saint-Étienne-Roilaye (60572)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Firmin (05142)",
-          "title": "Saint-Firmin (05142)"
+          "title": "Saint-Firmin (05142)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Frégant (29248)",
-          "title": "Saint-Frégant (29248)"
+          "title": "Saint-Frégant (29248)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Saintines (60578)",
-          "title": "Saintines (60578)"
+          "title": "Saintines (60578)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Jacques-en-Valgodemard (05144)",
-          "title": "Saint-Jacques-en-Valgodemard (05144)"
+          "title": "Saint-Jacques-en-Valgodemard (05144)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Jean-aux-Bois (60579)",
-          "title": "Saint-Jean-aux-Bois (60579)"
+          "title": "Saint-Jean-aux-Bois (60579)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Jean-Saint-Nicolas (05145)",
-          "title": "Saint-Jean-Saint-Nicolas (05145)"
+          "title": "Saint-Jean-Saint-Nicolas (05145)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint Julien en Beauchêne (05146)",
-          "title": "Saint Julien en Beauchêne (05146)"
+          "title": "Saint Julien en Beauchêne (05146)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Julien-en-Champsaur (05147)",
-          "title": "Saint-Julien-en-Champsaur (05147)"
+          "title": "Saint-Julien-en-Champsaur (05147)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Laurent-du-Cros (05148)",
-          "title": "Saint-Laurent-du-Cros (05148)"
+          "title": "Saint-Laurent-du-Cros (05148)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Léger-aux-Bois (60582)",
-          "title": "Saint-Léger-aux-Bois (60582)"
+          "title": "Saint-Léger-aux-Bois (60582)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Léger-les-Mélèzes (05149)",
-          "title": "Saint-Léger-les-Mélèzes (05149)"
+          "title": "Saint-Léger-les-Mélèzes (05149)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Maurice-en-Valgodemard (05152)",
-          "title": "Saint-Maurice-en-Valgodemard (05152)"
+          "title": "Saint-Maurice-en-Valgodemard (05152)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Méen (29255)",
-          "title": "Saint-Méen (29255)"
+          "title": "Saint-Méen (29255)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Michel-de-Chaillol (05153)",
-          "title": "Saint-Michel-de-Chaillol (05153)"
+          "title": "Saint-Michel-de-Chaillol (05153)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Pabu (29257)",
-          "title": "Saint-Pabu (29257)"
+          "title": "Saint-Pabu (29257)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Pierre-d’Argençon (05154)",
-          "title": "Saint-Pierre-d’Argençon (05154)"
+          "title": "Saint-Pierre-d’Argençon (05154)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Pierre-lès-Bitry (60593)",
-          "title": "Saint-Pierre-lès-Bitry (60593)"
+          "title": "Saint-Pierre-lès-Bitry (60593)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Renan (29260)",
-          "title": "Saint-Renan (29260)"
+          "title": "Saint-Renan (29260)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Sauveur (60597)",
-          "title": "Saint-Sauveur (60597)"
+          "title": "Saint-Sauveur (60597)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Ségal (29263)",
-          "title": "Saint-Ségal (29263)"
+          "title": "Saint-Ségal (29263)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Thonan (29268)",
-          "title": "Saint-Thonan (29268)"
+          "title": "Saint-Thonan (29268)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Urbain (29270)",
-          "title": "Saint-Urbain (29270)"
+          "title": "Saint-Urbain (29270)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Saint-Vaast-de-Longmont (60600)",
-          "title": "Saint-Vaast-de-Longmont (60600)"
+          "title": "Saint-Vaast-de-Longmont (60600)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "SANEF",
-          "title": "SANEF"
+          "title": "SANEF",
+          "x-ign-parentValues": [
+            "Autoroute"
+          ]
         },
         {
           "const": "Saône-et-Loire",
-          "title": "Saône-et-Loire"
+          "title": "Saône-et-Loire",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "SAPN",
-          "title": "SAPN"
+          "title": "SAPN",
+          "x-ign-parentValues": [
+            "Autoroute"
+          ]
         },
         {
           "const": "Sarthe",
-          "title": "Sarthe"
+          "title": "Sarthe",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Savoie",
-          "title": "Savoie"
+          "title": "Savoie",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "SE BPNL",
-          "title": "SE BPNL"
+          "title": "SE BPNL",
+          "x-ign-parentValues": [
+            "Nationale"
+          ]
         },
         {
           "const": "Seine-et-Marne",
-          "title": "Seine-et-Marne"
+          "title": "Seine-et-Marne",
+          "x-ign-parentValues": [
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Seine-Maritime",
-          "title": "Seine-Maritime"
+          "title": "Seine-Maritime",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Seine-Saint-Denis",
-          "title": "Seine-Saint-Denis"
+          "title": "Seine-Saint-Denis",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "SFTRF",
-          "title": "SFTRF"
+          "title": "SFTRF",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Nationale"
+          ]
         },
         {
           "const": "Sigoyer (05168)",
-          "title": "Sigoyer (05168)"
+          "title": "Sigoyer (05168)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Somme",
-          "title": "Somme"
+          "title": "Somme",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Sondersdorf (68312)",
-          "title": "Sondersdorf (68312)"
+          "title": "Sondersdorf (68312)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Suisse",
-          "title": "Suisse"
+          "title": "Suisse",
+          "x-ign-parentValues": [
+            "Autoroute"
+          ]
         },
         {
           "const": "Sytral",
-          "title": "Sytral"
+          "title": "Sytral",
+          "x-ign-parentValues": [
+            "Liaison maritime"
+          ]
         },
         {
           "const": "Tallard (05170)",
-          "title": "Tallard (05170)"
+          "title": "Tallard (05170)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Tarn",
-          "title": "Tarn"
+          "title": "Tarn",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Tarn-et-Garonne",
-          "title": "Tarn-et-Garonne"
+          "title": "Tarn-et-Garonne",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Telgruc-sur-Mer (29280)",
-          "title": "Telgruc-sur-Mer (29280)"
+          "title": "Telgruc-sur-Mer (29280)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Territoire de Belfort",
-          "title": "Territoire de Belfort"
+          "title": "Territoire de Belfort",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Théus (05171)",
-          "title": "Théus (05171)"
+          "title": "Théus (05171)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Toulouse Métropole",
-          "title": "Toulouse Métropole"
+          "title": "Toulouse Métropole",
+          "x-ign-parentValues": [
+            "Autoroute",
+            "Nationale",
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Tours Métropole Val de Loire",
-          "title": "Tours Métropole Val de Loire"
+          "title": "Tours Métropole Val de Loire",
+          "x-ign-parentValues": [
+            "Route intercommunale"
+          ]
         },
         {
           "const": "Tracy-le-Mont (60641)",
-          "title": "Tracy-le-Mont (60641)"
+          "title": "Tracy-le-Mont (60641)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Tracy-le-Val (60642)",
-          "title": "Tracy-le-Val (60642)"
+          "title": "Tracy-le-Val (60642)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Trébabu (29282)",
-          "title": "Trébabu (29282)"
+          "title": "Trébabu (29282)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Tréflévénez (29286)",
-          "title": "Tréflévénez (29286)"
+          "title": "Tréflévénez (29286)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Trégarantec (29288)",
-          "title": "Trégarantec (29288)"
+          "title": "Trégarantec (29288)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Tréglonou (29290)",
-          "title": "Tréglonou (29290)"
+          "title": "Tréglonou (29290)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Trémaouézan (29295)",
-          "title": "Trémaouézan (29295)"
+          "title": "Trémaouézan (29295)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Tréouergat (29299)",
-          "title": "Tréouergat (29299)"
+          "title": "Tréouergat (29299)",
+          "x-ign-parentValues": [
+            "Voie communale"
+          ]
         },
         {
           "const": "Trosly-Breuil (60647)",
-          "title": "Trosly-Breuil (60647)"
+          "title": "Trosly-Breuil (60647)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Val-de-Marne",
-          "title": "Val-de-Marne"
+          "title": "Val-de-Marne",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Val-d'Oise",
-          "title": "Val-d'Oise"
+          "title": "Val-d'Oise",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Valserres (05176)",
-          "title": "Valserres (05176)"
+          "title": "Valserres (05176)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Vandélicourt (60654)",
-          "title": "Vandélicourt (60654)"
+          "title": "Vandélicourt (60654)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Var",
-          "title": "Var"
+          "title": "Var",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Vaucluse",
-          "title": "Vaucluse"
+          "title": "Vaucluse",
+          "x-ign-parentValues": [
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Vendée",
-          "title": "Vendée"
+          "title": "Vendée",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Venette (60665)",
-          "title": "Venette (60665)"
+          "title": "Venette (60665)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Venterol (04234)",
-          "title": "Venterol (04234)"
+          "title": "Venterol (04234)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Verberie (60667)",
-          "title": "Verberie (60667)"
+          "title": "Verberie (60667)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Veynes (05179)",
-          "title": "Veynes (05179)"
+          "title": "Veynes (05179)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Vienne",
-          "title": "Vienne"
+          "title": "Vienne",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Villar-Loubière (05182)",
-          "title": "Villar-Loubière (05182)"
+          "title": "Villar-Loubière (05182)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Ville de Paris",
-          "title": "Ville de Paris"
+          "title": "Ville de Paris",
+          "x-ign-parentValues": [
+            "Départementale",
+            "Nationale"
+          ]
         },
         {
           "const": "Vitrolles (05184)",
-          "title": "Vitrolles (05184)"
+          "title": "Vitrolles (05184)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Vosges",
-          "title": "Vosges"
+          "title": "Vosges",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Wallers-en-Fagne (59633)",
-          "title": "Wallers-en-Fagne (59633)"
+          "title": "Wallers-en-Fagne (59633)",
+          "x-ign-parentValues": [
+            "Chemin rural",
+            "Voie communale"
+          ]
         },
         {
           "const": "Yonne",
-          "title": "Yonne"
+          "title": "Yonne",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         },
         {
           "const": "Yvelines",
-          "title": "Yvelines"
+          "title": "Yvelines",
+          "x-ign-parentValues": [
+            "Départementale"
+          ]
         }
       ]
     },

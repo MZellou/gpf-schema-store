@@ -167,31 +167,47 @@
       "type": "string",
       "title": "Nature détaillée",
       "description": "Nature précise du détail hydrographique. En l'absence de précision, la 'Nature détaillée' reste vide.",
+      "x-ign-parentProperty": "nature",
       "oneOf": [
         {
           "const": "Abreuvoir",
           "title": "Abreuvoir",
-          "description": "Construction maçonnée destinée à recueillir de l'eau pour abreuver le bétail."
+          "description": "Construction maçonnée destinée à recueillir de l'eau pour abreuver le bétail.",
+          "x-ign-parentValues": [
+            "Point d'eau"
+          ]
         },
         {
           "const": "Bouée lumineuse",
           "title": "Bouée lumineuse",
-          "description": "Balise flottante c'est à dire bouée lumineuse avec balisage maritime réglementaire"
+          "description": "Balise flottante c'est à dire bouée lumineuse avec balisage maritime réglementaire",
+          "x-ign-parentValues": [
+            "Balise"
+          ]
         },
         {
           "const": "DFCI",
           "title": "DFCI",
-          "description": "Citerne utilisée pour la lutte contre les feux de forêts."
+          "description": "Citerne utilisée pour la lutte contre les feux de forêts.",
+          "x-ign-parentValues": [
+            "Citerne"
+          ]
         },
         {
           "const": "Epave",
           "title": "Epave",
-          "description": "Bateau échoué affleurant et constituant de ce fait un point de repère topographique."
+          "description": "Bateau échoué affleurant et constituant de ce fait un point de repère topographique.",
+          "x-ign-parentValues": [
+            "Amer"
+          ]
         },
         {
           "const": "Puits",
           "title": "Puits",
-          "description": "Puits artificiel important."
+          "description": "Puits artificiel important.",
+          "x-ign-parentValues": [
+            "Point d'eau"
+          ]
         },
         {
           "const": "Réservoir",
@@ -200,27 +216,42 @@
           "x-ign-representedFeatures": [
             "Réservoir nommé",
             "Château d'eau nommé"
+          ],
+          "x-ign-parentValues": [
+            "Point d'eau"
           ]
         },
         {
           "const": "Saut",
           "title": "Saut",
-          "description": "Large cascade ou succession de rapides en Guyane."
+          "description": "Large cascade ou succession de rapides en Guyane.",
+          "x-ign-parentValues": [
+            "Cascade"
+          ]
         },
         {
           "const": "Tourbière",
           "title": "Tourbière",
-          "description": "Zone humide caractérisée par l'accumulation progressive de tourbe. Le sol y est caractérisé par sa très forte teneur en matière organique, peu ou pas décomposée, d'origine végétale."
+          "description": "Zone humide caractérisée par l'accumulation progressive de tourbe. Le sol y est caractérisé par sa très forte teneur en matière organique, peu ou pas décomposée, d'origine végétale.",
+          "x-ign-parentValues": [
+            "Marais"
+          ]
         },
         {
           "const": "Tourelle",
           "title": "Tourelle",
-          "description": "Construction maçonnée de balisage maritime, de forme circulaire et non lumineuse."
+          "description": "Construction maçonnée de balisage maritime, de forme circulaire et non lumineuse.",
+          "x-ign-parentValues": [
+            "Balise"
+          ]
         },
         {
           "const": "Tourelle lumineuse",
           "title": "Tourelle lumineuse",
-          "description": "Construction maçonnée de balisage maritime, de forme circulaire et lumineuse"
+          "description": "Construction maçonnée de balisage maritime, de forme circulaire et lumineuse",
+          "x-ign-parentValues": [
+            "Feu"
+          ]
         }
       ]
     },

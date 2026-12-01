@@ -69,6 +69,7 @@
       "type": "string",
       "title": "Nature",
       "description": "Nature de la zone d'activité ou d'intérêt.",
+      "x-ign-parentProperty": "categorie",
       "oneOf": [
         {
           "const": "Abri de montagne",
@@ -79,6 +80,9 @@
             "Cabane en montagne (abri)",
             "Bergerie ouverte au public (abri)",
             "Chalet ouvert au public"
+          ],
+          "x-ign-parentValues": [
+            "Culture et loisirs"
           ]
         },
         {
@@ -93,17 +97,26 @@
             "Etablissement public national",
             "Banque de France",
             "Direction ministérielle"
+          ],
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
           ]
         },
         {
           "const": "Aire d'accueil des gens du voyage",
           "title": "Aire d'accueil des gens du voyage",
-          "description": "Espace aménagé et réservé pour l'accueil des gens du voyage."
+          "description": "Espace aménagé et réservé pour l'accueil des gens du voyage.",
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
+          ]
         },
         {
           "const": "Aire de détente",
           "title": "Aire de détente",
-          "description": "Espace naturel équipé pour l’accueil du public : il comporte des tables de pique-nique, barbecue, jeux pour enfants…"
+          "description": "Espace naturel équipé pour l’accueil du public : il comporte des tables de pique-nique, barbecue, jeux pour enfants…",
+          "x-ign-parentValues": [
+            "Culture et loisirs"
+          ]
         },
         {
           "const": "Aquaculture",
@@ -120,6 +133,9 @@
             "Pêcherie",
             "Elevage piscicole",
             "Salmoniculture"
+          ],
+          "x-ign-parentValues": [
+            "Industriel et commercial"
           ]
         },
         {
@@ -131,6 +147,9 @@
             "Stade nommé de petite taille ou sans installation pérenne",
             "Boulodrome",
             "Terrain de pelote basque nommé"
+          ],
+          "x-ign-parentValues": [
+            "Sport"
           ]
         },
         {
@@ -159,6 +178,9 @@
             "Crèche",
             "Centre de loisirs",
             "Restaurant scolaire"
+          ],
+          "x-ign-parentValues": [
+            "Science et enseignement"
           ]
         },
         {
@@ -172,12 +194,18 @@
             "Service déconcentré de l’État à l’échelon interdépartemental",
             "Service déconcentré de l’État à l’échelon zonal",
             "Rectorat d'académie"
+          ],
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
           ]
         },
         {
           "const": "Baignade surveillée",
           "title": "Baignade surveillée",
-          "description": "Poste de surveillance de plage (en bord de mer ou en eau douce) bénéficiant d’installations fixes, avec surveillance assurée par un maître-nageur qui a les moyens de prévenir rapidement les centres de secours. Ne pas confondre avec baignade aménagée, hors spécification."
+          "description": "Poste de surveillance de plage (en bord de mer ou en eau douce) bénéficiant d’installations fixes, avec surveillance assurée par un maître-nageur qui a les moyens de prévenir rapidement les centres de secours. Ne pas confondre avec baignade aménagée, hors spécification.",
+          "x-ign-parentValues": [
+            "Sport"
+          ]
         },
         {
           "const": "Borne",
@@ -188,6 +216,9 @@
             "Borne ou pyramide de sauveté",
             "Borne Vauthier",
             "Point de triangulation nommé"
+          ],
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
           ]
         },
         {
@@ -197,6 +228,9 @@
           "x-ign-representedFeatures": [
             "Croix et poteau frontière",
             "Point frontière"
+          ],
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
           ]
         },
         {
@@ -209,6 +243,9 @@
             "Camping naturiste",
             "Parc résidentiel de loisirs",
             "Camping GCU"
+          ],
+          "x-ign-parentValues": [
+            "Culture et loisirs"
           ]
         },
         {
@@ -220,12 +257,18 @@
             "Terrain de manœuvres non clos",
             "Champ de manœuvres",
             "Terrain d’exercices non clos"
+          ],
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
           ]
         },
         {
           "const": "Capitainerie",
           "title": "Capitainerie",
-          "description": "Bâtiment regroupant les différents services pour la gestion d'un port maritime ou fluvial."
+          "description": "Bâtiment regroupant les différents services pour la gestion d'un port maritime ou fluvial.",
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
+          ]
         },
         {
           "const": "Carrière",
@@ -240,6 +283,9 @@
             "Marnière",
             "Extraction industrielle de tourbe",
             "Ancienne carrière importante"
+          ],
+          "x-ign-parentValues": [
+            "Industriel et commercial"
           ]
         },
         {
@@ -249,6 +295,9 @@
           "x-ign-representedFeatures": [
             "Caserne de C.R.S",
             "Caserne de gendarmes mobiles"
+          ],
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
           ]
         },
         {
@@ -265,6 +314,9 @@
             "Centre de secours renforcé",
             "Centre de secours d’un aéroport",
             "Service local d'incendie et de Secours"
+          ],
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
           ]
         },
         {
@@ -284,6 +336,9 @@
             "Ferme solaire",
             "Ferme hydrolienne",
             "Centralise électrique"
+          ],
+          "x-ign-parentValues": [
+            "Industriel et commercial"
           ]
         },
         {
@@ -300,17 +355,26 @@
             "Archives nationales",
             "Archives régionales",
             "Archives intercommunales"
+          ],
+          "x-ign-parentValues": [
+            "Culture et loisirs"
           ]
         },
         {
           "const": "Centre équestre",
           "title": "Centre équestre",
-          "description": "Un centre équestre est un lieu où s'enseigne et se pratique l'équitation à destination du grand public. A l’exclusion des centres purement d’élevage et des centres de chevaux de \"louage\"."
+          "description": "Un centre équestre est un lieu où s'enseigne et se pratique l'équitation à destination du grand public. A l’exclusion des centres purement d’élevage et des centres de chevaux de \"louage\".",
+          "x-ign-parentValues": [
+            "Sport"
+          ]
         },
         {
           "const": "Champ de tir",
           "title": "Champ de tir",
-          "description": "Zone militaire où s’effectuent des tirs réels."
+          "description": "Zone militaire où s’effectuent des tirs réels.",
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
+          ]
         },
         {
           "const": "Collège",
@@ -320,6 +384,9 @@
             "Collège spécialisé",
             "Collège annexe",
             "Collège d’application"
+          ],
+          "x-ign-parentValues": [
+            "Science et enseignement"
           ]
         },
         {
@@ -333,6 +400,9 @@
             "Trinquet",
             "Arènes couvertes",
             "Boulodrome couvert"
+          ],
+          "x-ign-parentValues": [
+            "Sport"
           ]
         },
         {
@@ -362,6 +432,9 @@
             "Théâtre romain",
             "Borie",
             "Faré (Mayotte)"
+          ],
+          "x-ign-parentValues": [
+            "Culture et loisirs"
           ]
         },
         {
@@ -396,6 +469,9 @@
             "Chapelle mennonite",
             "Eglise néo-apostolitique",
             "Eglise simultanée"
+          ],
+          "x-ign-parentValues": [
+            "Religieux"
           ]
         },
         {
@@ -405,17 +481,26 @@
           "x-ign-representedFeatures": [
             "Temple bouddhiste",
             "Temple hindouiste"
+          ],
+          "x-ign-parentValues": [
+            "Religieux"
           ]
         },
         {
           "const": "Culte israélite",
           "title": "Culte israélite",
-          "description": "Bâtiment réservé à l’exercice du culte israélite."
+          "description": "Bâtiment réservé à l’exercice du culte israélite.",
+          "x-ign-parentValues": [
+            "Religieux"
+          ]
         },
         {
           "const": "Culte musulman",
           "title": "Culte musulman",
-          "description": "Bâtiment réservé à l’exercice du culte musulman."
+          "description": "Bâtiment réservé à l’exercice du culte musulman.",
+          "x-ign-parentValues": [
+            "Religieux"
+          ]
         },
         {
           "const": "Déchèterie",
@@ -428,6 +513,9 @@
             "Centre d'apport volontaire",
             "Plate-forme de compostage",
             "Centre de traitement et de valorisation des déchets"
+          ],
+          "x-ign-parentValues": [
+            "Industriel et commercial"
           ]
         },
         {
@@ -438,6 +526,9 @@
             "Cressonnière",
             "Pépinière",
             "Champignonnière"
+          ],
+          "x-ign-parentValues": [
+            "Industriel et commercial"
           ]
         },
         {
@@ -454,6 +545,9 @@
             "Casse automobile",
             "Commerce réparation véhicules",
             "Restauration"
+          ],
+          "x-ign-parentValues": [
+            "Industriel et commercial"
           ]
         },
         {
@@ -475,6 +569,9 @@
             "Chaufferie",
             "Dépôt de véhicules",
             "Centre informatique"
+          ],
+          "x-ign-parentValues": [
+            "Industriel et commercial"
           ]
         },
         {
@@ -543,6 +640,9 @@
             "Services de la voirie départementale",
             "Subdivision DDT",
             "Subdivision territoriale de la DDT"
+          ],
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
           ]
         },
         {
@@ -553,6 +653,9 @@
             "Ferme pédagogique",
             "Centre d’interprétation du patrimoine local",
             "Musée local relatif au patrimoine d'un territoire ou d'une population"
+          ],
+          "x-ign-parentValues": [
+            "Culture et loisirs"
           ]
         },
         {
@@ -564,6 +667,9 @@
             "Elevage avicole",
             "Elevage canin",
             "Elevage porcin"
+          ],
+          "x-ign-parentValues": [
+            "Industriel et commercial"
           ]
         },
         {
@@ -579,6 +685,9 @@
             "Champ de manœuvres clos",
             "Terrain d’exercices clôturé",
             "Unité d’instruction et d'intervention de la sécurité civile"
+          ],
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
           ]
         },
         {
@@ -595,6 +704,9 @@
             "Ecole centre de lecture",
             "Ecole pour enfants hospitalisés à domicile",
             "Groupe scolaire"
+          ],
+          "x-ign-parentValues": [
+            "Science et enseignement"
           ]
         },
         {
@@ -619,6 +731,9 @@
             "Conservatoire national supérieur de musique",
             "Conservatoire national supérieur de musique et de danse",
             "Conservatoire national"
+          ],
+          "x-ign-parentValues": [
+            "Science et enseignement"
           ]
         },
         {
@@ -630,6 +745,9 @@
             "Pumptrack",
             "Skatepark",
             "Vélodrome"
+          ],
+          "x-ign-parentValues": [
+            "Sport"
           ]
         },
         {
@@ -653,6 +771,9 @@
             "Promenade",
             "Square",
             "Terrasse"
+          ],
+          "x-ign-parentValues": [
+            "Culture et loisirs"
           ]
         },
         {
@@ -671,6 +792,9 @@
             "Représentation permanente auprès du conseil de l’Europe",
             "Institution européenne",
             "Institution internationale"
+          ],
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
           ]
         },
         {
@@ -688,6 +812,9 @@
             "Protection maternelle et infantile",
             "Centre médico-social",
             "Maison ou pôle de santé"
+          ],
+          "x-ign-parentValues": [
+            "Santé"
           ]
         },
         {
@@ -702,12 +829,18 @@
             "Centre pénitentiaire",
             "Centre pénitentiaire pour mineurs",
             "Centre de semi-liberté"
+          ],
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
           ]
         },
         {
           "const": "Etablissement thermal",
           "title": "Etablissement thermal",
-          "description": "Etablissement où l’on utilise les eaux médicinales à des fins thérapeutiques."
+          "description": "Etablissement où l’on utilise les eaux médicinales à des fins thérapeutiques.",
+          "x-ign-parentValues": [
+            "Santé"
+          ]
         },
         {
           "const": "Gendarmerie",
@@ -735,6 +868,9 @@
             "Gendarmerie de montagne",
             "Gendarmerie nautique",
             "Groupement d'hélicoptères de la sécurité civile"
+          ],
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
           ]
         },
         {
@@ -744,17 +880,26 @@
           "x-ign-representedFeatures": [
             "Mini-golf",
             "Practice"
+          ],
+          "x-ign-parentValues": [
+            "Sport"
           ]
         },
         {
           "const": "Habitation troglodytique",
           "title": "Habitation troglodytique",
-          "description": "Excavation naturelle ou creusée dans le roc (caverne, grotte), habitée ou anciennement habitée."
+          "description": "Excavation naturelle ou creusée dans le roc (caverne, grotte), habitée ou anciennement habitée.",
+          "x-ign-parentValues": [
+            "Culture et loisirs"
+          ]
         },
         {
           "const": "Haras",
           "title": "Haras",
-          "description": "Lieu ou établissement destiné à la reproduction de l’espèce chevaline, à l’amélioration des races de chevaux par la sélection des étalons."
+          "description": "Lieu ou établissement destiné à la reproduction de l’espèce chevaline, à l’amélioration des races de chevaux par la sélection des étalons.",
+          "x-ign-parentValues": [
+            "Industriel et commercial"
+          ]
         },
         {
           "const": "Hébergement de loisirs",
@@ -768,12 +913,18 @@
             "Village de vacances",
             "Colonie de vacances",
             "Centre de vacances"
+          ],
+          "x-ign-parentValues": [
+            "Culture et loisirs"
           ]
         },
         {
           "const": "Hippodrome",
           "title": "Hippodrome",
-          "description": "Lieu ouvert au public et consacré aux courses de chevaux."
+          "description": "Lieu ouvert au public et consacré aux courses de chevaux.",
+          "x-ign-parentValues": [
+            "Sport"
+          ]
         },
         {
           "const": "Hôpital",
@@ -791,22 +942,34 @@
             "Hôpital local",
             "Hôpital militaire",
             "Hôpital spécialisé"
+          ],
+          "x-ign-parentValues": [
+            "Santé"
           ]
         },
         {
           "const": "Hôtel de collectivité",
           "title": "Hôtel de collectivité",
-          "description": "Bâtiment où siège la collectivité territoriale à statut particulier."
+          "description": "Bâtiment où siège la collectivité territoriale à statut particulier.",
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
+          ]
         },
         {
           "const": "Hôtel de département",
           "title": "Hôtel de département",
-          "description": "Bâtiment où siège le conseil départemental."
+          "description": "Bâtiment où siège le conseil départemental.",
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
+          ]
         },
         {
           "const": "Hôtel de région",
           "title": "Hôtel de région",
-          "description": "Bâtiment où siège le conseil régional"
+          "description": "Bâtiment où siège le conseil régional",
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
+          ]
         },
         {
           "const": "Lycée",
@@ -821,6 +984,9 @@
             "Lycée professionnel",
             "Lycée d'altitude",
             "Cité scolaire"
+          ],
+          "x-ign-parentValues": [
+            "Science et enseignement"
           ]
         },
         {
@@ -834,6 +1000,9 @@
             "Mairie de quartier",
             "Mairie de commune associée ou déléguée",
             "Mairie d'arrondissement"
+          ],
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
           ]
         },
         {
@@ -843,6 +1012,9 @@
           "x-ign-representedFeatures": [
             "EHPAD",
             "EHPA"
+          ],
+          "x-ign-parentValues": [
+            "Santé"
           ]
         },
         {
@@ -856,17 +1028,26 @@
             "Maison du parc marin",
             "Maison de grand site",
             "Maison de site"
+          ],
+          "x-ign-parentValues": [
+            "Culture et loisirs"
           ]
         },
         {
           "const": "Maison forestière",
           "title": "Maison forestière",
-          "description": "Maison gérée par l’Office National des Forêts, destinée à accueillir un ou plusieurs gardes forestiers."
+          "description": "Maison gérée par l’Office National des Forêts, destinée à accueillir un ou plusieurs gardes forestiers.",
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
+          ]
         },
         {
           "const": "Marais salant",
           "title": "Marais salant",
-          "description": "Zone constituée de bassins creusés à proximité des côtes pour extraire le sel de l’eau de mer par évaporation."
+          "description": "Zone constituée de bassins creusés à proximité des côtes pour extraire le sel de l’eau de mer par évaporation.",
+          "x-ign-parentValues": [
+            "Industriel et commercial"
+          ]
         },
         {
           "const": "Marché",
@@ -880,6 +1061,9 @@
             "Foire",
             "Zone d’exposition à caractère permanent",
             "Criée couverte"
+          ],
+          "x-ign-parentValues": [
+            "Industriel et commercial"
           ]
         },
         {
@@ -898,6 +1082,9 @@
             "Cairn",
             "Statue-menhir",
             "Harrespil"
+          ],
+          "x-ign-parentValues": [
+            "Culture et loisirs"
           ]
         },
         {
@@ -910,6 +1097,9 @@
             "Crassier",
             "Entrée de mine",
             "Ancienne mine"
+          ],
+          "x-ign-parentValues": [
+            "Industriel et commercial"
           ]
         },
         {
@@ -927,6 +1117,9 @@
             "Stèle celtique",
             "Monument aux morts",
             "Calvaire d’enclos paroissial"
+          ],
+          "x-ign-parentValues": [
+            "Culture et loisirs"
           ]
         },
         {
@@ -939,6 +1132,9 @@
             "Musée local non relatif au patrimoine d’un territoire ou d’une population",
             "Apothicairerie",
             "Maison natale"
+          ],
+          "x-ign-parentValues": [
+            "Culture et loisirs"
           ]
         },
         {
@@ -949,6 +1145,9 @@
             "Point d’information touristique saisonnier ou non",
             "Syndicat d’initiative (obsolète)",
             "Bureau d’information touristique"
+          ],
+          "x-ign-parentValues": [
+            "Culture et loisirs"
           ]
         },
         {
@@ -967,6 +1166,9 @@
             "Ouvrage fortifié",
             "Redoute, redan",
             "Tranchée nommée"
+          ],
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
           ]
         },
         {
@@ -988,6 +1190,9 @@
             "Tribunal de police",
             "Tribunal pour enfants",
             "Cour d'appel"
+          ],
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
           ]
         },
         {
@@ -1003,12 +1208,18 @@
             "Parc d’attractions",
             "Parc de détente",
             "Parc de loisirs aquatique"
+          ],
+          "x-ign-parentValues": [
+            "Culture et loisirs"
           ]
         },
         {
           "const": "Parc des expositions",
           "title": "Parc des expositions",
-          "description": "Parc d'exposition à vocation commerciale ou culturelle."
+          "description": "Parc d'exposition à vocation commerciale ou culturelle.",
+          "x-ign-parentValues": [
+            "Culture et loisirs"
+          ]
         },
         {
           "const": "Parc zoologique",
@@ -1018,6 +1229,9 @@
             "Aquarium",
             "Parc animalier",
             "Zoo"
+          ],
+          "x-ign-parentValues": [
+            "Culture et loisirs"
           ]
         },
         {
@@ -1027,6 +1241,9 @@
           "x-ign-representedFeatures": [
             "Patinoire couverte",
             "Patinoire découverte pérenne"
+          ],
+          "x-ign-parentValues": [
+            "Sport"
           ]
         },
         {
@@ -1039,6 +1256,9 @@
             "Centre aquatique",
             "Complexe aquatique",
             "Centre nautique couvert"
+          ],
+          "x-ign-parentValues": [
+            "Sport"
           ]
         },
         {
@@ -1050,6 +1270,9 @@
             "Belvédère",
             "Observatoire ornithologique",
             "Panorama aménagé"
+          ],
+          "x-ign-parentValues": [
+            "Culture et loisirs"
           ]
         },
         {
@@ -1064,6 +1287,9 @@
             "C.R.S. de montagne",
             "Police d'autoroute",
             "Police municipale"
+          ],
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
           ]
         },
         {
@@ -1074,6 +1300,9 @@
             "Bureau de poste",
             "Hôtel des postes",
             "Agence postale communale"
+          ],
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
           ]
         },
         {
@@ -1085,12 +1314,18 @@
             "Préfecture de département annexe",
             "Préfecture maritime",
             "Préfecture de police"
+          ],
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
           ]
         },
         {
           "const": "Préfecture de région",
           "title": "Préfecture de région",
-          "description": "Établissement qui abrite le siège de l’administration civile de la région."
+          "description": "Établissement qui abrite le siège de l’administration civile de la région.",
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
+          ]
         },
         {
           "const": "Refuge",
@@ -1104,12 +1339,18 @@
             "Chalet-refuge",
             "Gîte d'alpage",
             "Hôtel de montagne"
+          ],
+          "x-ign-parentValues": [
+            "Culture et loisirs"
           ]
         },
         {
           "const": "Résidence autonomie",
           "title": "Résidence autonomie",
-          "description": "Logements pour les personnes âgées autonomes ou relativement autonomes."
+          "description": "Logements pour les personnes âgées autonomes ou relativement autonomes.",
+          "x-ign-parentValues": [
+            "Santé"
+          ]
         },
         {
           "const": "Salle de danse ou de jeux",
@@ -1120,6 +1361,9 @@
             "Bowling",
             "Discothèque",
             "Salle de jeux"
+          ],
+          "x-ign-parentValues": [
+            "Culture et loisirs"
           ]
         },
         {
@@ -1139,6 +1383,9 @@
             "Maison des associations",
             "Centre culturel",
             "Maison de quartier"
+          ],
+          "x-ign-parentValues": [
+            "Culture et loisirs"
           ]
         },
         {
@@ -1155,6 +1402,9 @@
             "Centre national de la recherche scientifique (CNRS)",
             "Technopole",
             "Marégraphe"
+          ],
+          "x-ign-parentValues": [
+            "Science et enseignement"
           ]
         },
         {
@@ -1165,12 +1415,18 @@
             "Sentier botanique",
             "Sentier écologique",
             "Sentier entomologique"
+          ],
+          "x-ign-parentValues": [
+            "Culture et loisirs"
           ]
         },
         {
           "const": "Siège d'EPCI",
           "title": "Siège d'EPCI",
-          "description": "Siège d'intercommunalité."
+          "description": "Siège d'intercommunalité.",
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
+          ]
         },
         {
           "const": "Site d'escalade",
@@ -1183,6 +1439,9 @@
             "Via ferrata",
             "Site de bloc",
             "Site de falaise"
+          ],
+          "x-ign-parentValues": [
+            "Sport"
           ]
         },
         {
@@ -1197,6 +1456,9 @@
             "Aire de décollage",
             "Pente école",
             "Plate-forme de treuil"
+          ],
+          "x-ign-parentValues": [
+            "Sport"
           ]
         },
         {
@@ -1206,12 +1468,18 @@
           "x-ign-representedFeatures": [
             "Piste de ski",
             "Départ de ski de fond"
+          ],
+          "x-ign-parentValues": [
+            "Sport"
           ]
         },
         {
           "const": "Sous-préfecture",
           "title": "Sous-préfecture",
-          "description": "Établissement qui abrite les services administratifs du sous-préfet et accueil au public."
+          "description": "Établissement qui abrite les services administratifs du sous-préfet et accueil au public.",
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
+          ]
         },
         {
           "const": "Sports en eaux vives",
@@ -1222,6 +1490,9 @@
             "Hydrospeed",
             "Rafting",
             "Aviron"
+          ],
+          "x-ign-parentValues": [
+            "Sport"
           ]
         },
         {
@@ -1235,6 +1506,9 @@
             "Circuit automobile (toponyme)",
             "Circuit de moto-cross de notoriété nationale ou régionale (toponyme)",
             "Circuit divers (toponyme)"
+          ],
+          "x-ign-parentValues": [
+            "Sport"
           ]
         },
         {
@@ -1248,6 +1522,9 @@
             "Ski nautique",
             "Surf",
             "Voile"
+          ],
+          "x-ign-parentValues": [
+            "Sport"
           ]
         },
         {
@@ -1258,12 +1535,18 @@
             "Stade avec tribune",
             "Complexe sportif non couvert avec tribune",
             "Arènes"
+          ],
+          "x-ign-parentValues": [
+            "Sport"
           ]
         },
         {
           "const": "Stand de tir",
           "title": "Stand de tir",
-          "description": "Enceinte d'un stand de tir de plein air."
+          "description": "Enceinte d'un stand de tir de plein air.",
+          "x-ign-parentValues": [
+            "Sport"
+          ]
         },
         {
           "const": "Station de pompage",
@@ -1277,6 +1560,9 @@
             "Petite station de pompage",
             "Prise d’eau",
             "Pompage agricole"
+          ],
+          "x-ign-parentValues": [
+            "Gestion des eaux"
           ]
         },
         {
@@ -1288,6 +1574,9 @@
             "Station de lagunage",
             "Station d’épuration par filtre à roseaux",
             "Station d’épuration par filtre à sable"
+          ],
+          "x-ign-parentValues": [
+            "Gestion des eaux"
           ]
         },
         {
@@ -1301,6 +1590,9 @@
             "Etablissement pour enfants ou adolescents polyhandicapés",
             "Etablissement pour déficient moteur",
             "Institut pour déficients sensoriels"
+          ],
+          "x-ign-parentValues": [
+            "Science et enseignement"
           ]
         },
         {
@@ -1310,6 +1602,9 @@
           "x-ign-representedFeatures": [
             "Sémaphore",
             "Centre régional opérationnel de surveillance et de sauvetage (CROSS)"
+          ],
+          "x-ign-parentValues": [
+            "Administratif ou militaire"
           ]
         },
         {
@@ -1327,6 +1622,9 @@
             "Ossuaire",
             "Crématorium",
             "Tombe de guerre du Commonwealth"
+          ],
+          "x-ign-parentValues": [
+            "Religieux"
           ]
         },
         {
@@ -1344,6 +1642,9 @@
             "Unité de formation et de recherche (UFR)",
             "Institut national polytechnique",
             "Pôle universitaire européen"
+          ],
+          "x-ign-parentValues": [
+            "Science et enseignement"
           ]
         },
         {
@@ -1369,6 +1670,9 @@
             "Usine d'embouteillage",
             "Imprimerie",
             "Menuiserie"
+          ],
+          "x-ign-parentValues": [
+            "Industriel et commercial"
           ]
         },
         {
@@ -1378,6 +1682,9 @@
           "x-ign-representedFeatures": [
             "Usine de traitement des eaux afin de la rendre potable",
             "Usine de production d’eau potable."
+          ],
+          "x-ign-parentValues": [
+            "Gestion des eaux"
           ]
         },
         {
@@ -1399,6 +1706,9 @@
             "Motte castrale",
             "Motte féodale",
             "Hypogée"
+          ],
+          "x-ign-parentValues": [
+            "Culture et loisirs"
           ]
         },
         {
@@ -1412,6 +1722,9 @@
             "Parc d’activités",
             "Parc technologique",
             "Zone logistique"
+          ],
+          "x-ign-parentValues": [
+            "Industriel et commercial"
           ]
         }
       ]
@@ -1421,61 +1734,95 @@
       "type": "string",
       "title": "Nature détaillée",
       "description": "Cet attribut précise la 'Nature' de la . Si aucune précision n'est connue, le champ reste vide.",
+      "x-ign-parentProperty": "nature",
       "oneOf": [
         {
           "const": "Abattoir",
           "title": "Abattoir",
-          "description": "Abattoir"
+          "description": "Abattoir",
+          "x-ign-parentValues": [
+            "Divers industriel"
+          ]
         },
         {
           "const": "Abbatiale",
           "title": "Abbatiale",
-          "description": "Eglise d’une abbaye ou d’un monastère."
+          "description": "Eglise d’une abbaye ou d’un monastère.",
+          "x-ign-parentValues": [
+            "Culte chrétien"
+          ]
         },
         {
           "const": "Abbaye",
           "title": "Abbaye",
-          "description": "Monastère ou couvent catholique placé sous la direction d'un abbé ou abbesse."
+          "description": "Monastère ou couvent catholique placé sous la direction d'un abbé ou abbesse.",
+          "x-ign-parentValues": [
+            "Culte chrétien"
+          ]
         },
         {
           "const": "Aciérie",
           "title": "Aciérie",
-          "description": "Aciérie"
+          "description": "Aciérie",
+          "x-ign-parentValues": [
+            "Usine"
+          ]
         },
         {
           "const": "Agence France travail",
           "title": "Agence France travail",
-          "description": "Établissement public à caractère administratif, chargé de l'emploi en France."
+          "description": "Établissement public à caractère administratif, chargé de l'emploi en France.",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Agence postale",
           "title": "Agence postale",
-          "description": "Agence postale"
+          "description": "Agence postale",
+          "x-ign-parentValues": [
+            "Poste"
+          ]
         },
         {
           "const": "Aire d'atterrissage",
           "title": "Aire d'atterrissage",
-          "description": "Site d'atterrissage répertorié à la Fédération Française de Vol Libre."
+          "description": "Site d'atterrissage répertorié à la Fédération Française de Vol Libre.",
+          "x-ign-parentValues": [
+            "Site de vol libre"
+          ]
         },
         {
           "const": "Aire de bivouac",
           "title": "Aire de bivouac",
-          "description": "Une aire de bivouac est une zone où il est autorisé de camper pour la nuit, en général dépourvue d'installation."
+          "description": "Une aire de bivouac est une zone où il est autorisé de camper pour la nuit, en général dépourvue d'installation.",
+          "x-ign-parentValues": [
+            "Camping"
+          ]
         },
         {
           "const": "Aire de décollage",
           "title": "Aire de décollage",
-          "description": "Site de décollage répertorié à la Fédération Française de Vol Libre."
+          "description": "Site de décollage répertorié à la Fédération Française de Vol Libre.",
+          "x-ign-parentValues": [
+            "Site de vol libre"
+          ]
         },
         {
           "const": "Aire de stockage",
           "title": "Aire de stockage",
-          "description": "Aire de stockage"
+          "description": "Aire de stockage",
+          "x-ign-parentValues": [
+            "Divers industriel"
+          ]
         },
         {
           "const": "Aire naturelle",
           "title": "Aire naturelle",
-          "description": "Aire naturelle de camping"
+          "description": "Aire naturelle de camping",
+          "x-ign-parentValues": [
+            "Camping"
+          ]
         },
         {
           "const": "Allée couverte",
@@ -1484,167 +1831,266 @@
           "x-ign-representedFeatures": [
             "Allée couverte mégalithique",
             "Allée sépulcrale"
+          ],
+          "x-ign-parentValues": [
+            "Mégalithe"
           ]
         },
         {
           "const": "Ambassade",
           "title": "Ambassade",
-          "description": "Bâtiment ou ensemble de bâtiments abritant la représentation diplomatique d'un état auprès d'un autre."
+          "description": "Bâtiment ou ensemble de bâtiments abritant la représentation diplomatique d'un état auprès d'un autre.",
+          "x-ign-parentValues": [
+            "Etablissement extraterritorial"
+          ]
         },
         {
           "const": "Ancien abri militaire",
           "title": "Ancien abri militaire",
-          "description": "Ancien abri militaire"
+          "description": "Ancien abri militaire",
+          "x-ign-parentValues": [
+            "Ouvrage militaire"
+          ]
         },
         {
           "const": "Ancien couvent",
           "title": "Ancien couvent",
-          "description": "Ancien couvent"
+          "description": "Ancien couvent",
+          "x-ign-parentValues": [
+            "Construction"
+          ]
         },
         {
           "const": "Ancien monastère",
           "title": "Ancien monastère",
-          "description": "Ancien monastère"
+          "description": "Ancien monastère",
+          "x-ign-parentValues": [
+            "Construction"
+          ]
         },
         {
           "const": "Ancienne abbaye",
           "title": "Ancienne abbaye",
-          "description": "Ancienne abbaye"
+          "description": "Ancienne abbaye",
+          "x-ign-parentValues": [
+            "Construction"
+          ]
         },
         {
           "const": "Ancienne carrière",
           "title": "Ancienne carrière",
-          "description": "Ancienne carrière non nommée"
+          "description": "Ancienne carrière non nommée",
+          "x-ign-parentValues": [
+            "Carrière"
+          ]
         },
         {
           "const": "Ancienne glacière",
           "title": "Ancienne glacière",
-          "description": "Ancienne glacière"
+          "description": "Ancienne glacière",
+          "x-ign-parentValues": [
+            "Construction"
+          ]
         },
         {
           "const": "Ancienne mine",
           "title": "Ancienne mine",
-          "description": "Ancienne mine"
+          "description": "Ancienne mine",
+          "x-ign-parentValues": [
+            "Mine"
+          ]
         },
         {
           "const": "Ancien prieuré",
           "title": "Ancien prieuré",
-          "description": "Ancien prieuré"
+          "description": "Ancien prieuré",
+          "x-ign-parentValues": [
+            "Construction"
+          ]
         },
         {
           "const": "Aquarium",
           "title": "Aquarium",
-          "description": "Aquarium"
+          "description": "Aquarium",
+          "x-ign-parentValues": [
+            "Parc zoologique"
+          ]
         },
         {
           "const": "Arboretum",
           "title": "Arboretum",
-          "description": "Arboretum"
+          "description": "Arboretum",
+          "x-ign-parentValues": [
+            "Espace public"
+          ]
         },
         {
           "const": "Archives départementales",
           "title": "Archives départementales",
-          "description": "Archives départementales"
+          "description": "Archives départementales",
+          "x-ign-parentValues": [
+            "Centre de documentation"
+          ]
         },
         {
           "const": "Archives nationales",
           "title": "Archives nationales",
-          "description": "Archives nationales"
+          "description": "Archives nationales",
+          "x-ign-parentValues": [
+            "Centre de documentation"
+          ]
         },
         {
           "const": "Archives régionales",
           "title": "Archives régionales",
-          "description": "Archives régionales"
+          "description": "Archives régionales",
+          "x-ign-parentValues": [
+            "Centre de documentation"
+          ]
         },
         {
           "const": "Ardoisière",
           "title": "Ardoisière",
-          "description": "Ardoisière"
+          "description": "Ardoisière",
+          "x-ign-parentValues": [
+            "Carrière"
+          ]
         },
         {
           "const": "Arènes",
           "title": "Arènes",
-          "description": "Terrain entouré de gradins, à l'origine dévolu à des activités sportives traditionnelles, aujourd'hui parfois simplement utilisé pour des manifestations culturelles."
+          "description": "Terrain entouré de gradins, à l'origine dévolu à des activités sportives traditionnelles, aujourd'hui parfois simplement utilisé pour des manifestations culturelles.",
+          "x-ign-parentValues": [
+            "Stade"
+          ]
         },
         {
           "const": "Arènes couvertes",
           "title": "Arènes couvertes",
-          "description": "Terrain couvert entouré de gradins, à l'origine dévolu à des activités sportives traditionnelles, aujourd'hui parfois simplement utilisé pour des manifestations culturelles."
+          "description": "Terrain couvert entouré de gradins, à l'origine dévolu à des activités sportives traditionnelles, aujourd'hui parfois simplement utilisé pour des manifestations culturelles.",
+          "x-ign-parentValues": [
+            "Complexe sportif couvert"
+          ]
         },
         {
           "const": "Arsenal",
           "title": "Arsenal",
-          "description": "Lieu de fabrication d'armes et de munitions de l'armée."
+          "description": "Lieu de fabrication d'armes et de munitions de l'armée.",
+          "x-ign-parentValues": [
+            "Enceinte militaire"
+          ]
         },
         {
           "const": "Atelier",
           "title": "Atelier",
-          "description": "Atelier"
+          "description": "Atelier",
+          "x-ign-parentValues": [
+            "Usine"
+          ]
         },
         {
           "const": "Auberge de jeunesse",
           "title": "Auberge de jeunesse",
-          "description": "Auberge de jeunesse."
+          "description": "Auberge de jeunesse.",
+          "x-ign-parentValues": [
+            "Hébergement de loisirs"
+          ]
         },
         {
           "const": "Autre commerce spécialisé",
           "title": "Autre commerce spécialisé",
-          "description": "Autre commerce spécialisé"
+          "description": "Autre commerce spécialisé",
+          "x-ign-parentValues": [
+            "Divers commercial"
+          ]
         },
         {
           "const": "Ballastière",
           "title": "Ballastière",
-          "description": "Ballastière"
+          "description": "Ballastière",
+          "x-ign-parentValues": [
+            "Carrière"
+          ]
         },
         {
           "const": "Base de loisirs",
           "title": "Base de loisirs",
-          "description": "Base de loisirs"
+          "description": "Base de loisirs",
+          "x-ign-parentValues": [
+            "Parc de loisirs"
+          ]
         },
         {
           "const": "Base nautique",
           "title": "Base nautique",
-          "description": "Base nautique"
+          "description": "Base nautique",
+          "x-ign-parentValues": [
+            "Parc de loisirs"
+          ]
         },
         {
           "const": "Basilique",
           "title": "Basilique",
-          "description": "Église catholique dotée par le pape d'une dignité particulière."
+          "description": "Église catholique dotée par le pape d'une dignité particulière.",
+          "x-ign-parentValues": [
+            "Culte chrétien"
+          ]
         },
         {
           "const": "Beffroi",
           "title": "Beffroi",
-          "description": "Beffroi"
+          "description": "Beffroi",
+          "x-ign-parentValues": [
+            "Construction"
+          ]
         },
         {
           "const": "Belvédère",
           "title": "Belvédère",
-          "description": "Belvédère : Point de vue avec aménagement (banc...), sans table d’orientation."
+          "description": "Belvédère : Point de vue avec aménagement (banc...), sans table d’orientation.",
+          "x-ign-parentValues": [
+            "Point de vue"
+          ]
         },
         {
           "const": "Bergerie",
           "title": "Bergerie",
-          "description": "Bergerie"
+          "description": "Bergerie",
+          "x-ign-parentValues": [
+            "Abri de montagne"
+          ]
         },
         {
           "const": "Bibliothèque",
           "title": "Bibliothèque",
-          "description": "Bibliothèque"
+          "description": "Bibliothèque",
+          "x-ign-parentValues": [
+            "Centre de documentation"
+          ]
         },
         {
           "const": "Bibliothèque départementale",
           "title": "Bibliothèque départementale",
-          "description": "Bibliothèque départementale"
+          "description": "Bibliothèque départementale",
+          "x-ign-parentValues": [
+            "Centre de documentation"
+          ]
         },
         {
           "const": "Bibliothèque nationale",
           "title": "Bibliothèque nationale",
-          "description": "Bibliothèque nationale"
+          "description": "Bibliothèque nationale",
+          "x-ign-parentValues": [
+            "Centre de documentation"
+          ]
         },
         {
           "const": "Blockhaus",
           "title": "Blockhaus",
-          "description": "Blockhaus"
+          "description": "Blockhaus",
+          "x-ign-parentValues": [
+            "Ouvrage militaire"
+          ]
         },
         {
           "const": "Borie",
@@ -1657,111 +2103,177 @@
             "Tonne",
             "Caborde",
             "Caselle"
+          ],
+          "x-ign-parentValues": [
+            "Construction"
           ]
         },
         {
           "const": "Borne cistercienne",
-          "title": "Borne cistercienne"
+          "title": "Borne cistercienne",
+          "x-ign-parentValues": [
+            "Borne"
+          ]
         },
         {
           "const": "Borne de sauveté",
           "title": "Borne de sauveté",
-          "description": "Borne marquant les limites d'un ancien domaine de sauveté, dans le Sud-Ouest de la France (zone de refuge autour d'une église)."
+          "description": "Borne marquant les limites d'un ancien domaine de sauveté, dans le Sud-Ouest de la France (zone de refuge autour d'une église).",
+          "x-ign-parentValues": [
+            "Borne"
+          ]
         },
         {
           "const": "Borne milliaire",
           "title": "Borne milliaire",
-          "description": "Pierre généralement en forme de colonne portant une inscription et destinée à marquer les distances sur le tracé des principales voies romaines."
+          "description": "Pierre généralement en forme de colonne portant une inscription et destinée à marquer les distances sur le tracé des principales voies romaines.",
+          "x-ign-parentValues": [
+            "Borne"
+          ]
         },
         {
           "const": "Boulodrome",
           "title": "Boulodrome",
-          "description": "Lieu couvert réservé à la pratique de jeux de boules et de quilles."
+          "description": "Lieu couvert réservé à la pratique de jeux de boules et de quilles.",
+          "x-ign-parentValues": [
+            "Autre équipement sportif"
+          ]
         },
         {
           "const": "Bowling",
           "title": "Bowling",
-          "description": "Bowling"
+          "description": "Bowling",
+          "x-ign-parentValues": [
+            "Salle de danse ou de jeux"
+          ]
         },
         {
           "const": "Bureau de poste",
           "title": "Bureau de poste",
-          "description": "Bureau de poste"
+          "description": "Bureau de poste",
+          "x-ign-parentValues": [
+            "Poste"
+          ]
         },
         {
           "const": "Bureau du port",
           "title": "Bureau du port",
-          "description": "Structure administrative gérant un port. Dépendant d'une commune, d'un conseil général, d'une région... dont l'importance ne justifie pas la présence d'un officier de port, mais emploie des surveillants de port ou des maîtres de port."
+          "description": "Structure administrative gérant un port. Dépendant d'une commune, d'un conseil général, d'une région... dont l'importance ne justifie pas la présence d'un officier de port, mais emploie des surveillants de port ou des maîtres de port.",
+          "x-ign-parentValues": [
+            "Capitainerie"
+          ]
         },
         {
           "const": "Cabane",
           "title": "Cabane",
-          "description": "Cabane"
+          "description": "Cabane",
+          "x-ign-parentValues": [
+            "Abri de montagne"
+          ]
         },
         {
           "const": "Cadole",
           "title": "Cadole",
-          "description": "Cadole"
+          "description": "Cadole",
+          "x-ign-parentValues": [
+            "Construction"
+          ]
         },
         {
           "const": "CAF",
           "title": "CAF",
-          "description": "Caisse d'allocations familiales"
+          "description": "Caisse d'allocations familiales",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Cairn",
           "title": "Cairn",
-          "description": "Tumulus en pierre"
+          "description": "Tumulus en pierre",
+          "x-ign-parentValues": [
+            "Mégalithe"
+          ]
         },
         {
           "const": "Camp romain",
           "title": "Camp romain",
-          "description": "Camp romain"
+          "description": "Camp romain",
+          "x-ign-parentValues": [
+            "Vestige archéologique"
+          ]
         },
         {
           "const": "Canoë-kayak",
           "title": "Canoë-kayak",
-          "description": "Sport pratiqué avec des embarcations propulsées à la pagaie, notamment le canoë, le kayak, ou la pirogue. Pratiqué en eau vive ou sur plan d'eau."
+          "description": "Sport pratiqué avec des embarcations propulsées à la pagaie, notamment le canoë, le kayak, ou la pirogue. Pratiqué en eau vive ou sur plan d'eau.",
+          "x-ign-parentValues": [
+            "Sports en eaux vives"
+          ]
         },
         {
           "const": "Casino",
           "title": "Casino",
-          "description": "Édifice installé dans une station touristique et ayant reçu une licence pour la pratique des jeux d'argent."
+          "description": "Édifice installé dans une station touristique et ayant reçu une licence pour la pratique des jeux d'argent.",
+          "x-ign-parentValues": [
+            "Salle de danse ou de jeux"
+          ]
         },
         {
           "const": "Casse automobile",
           "title": "Casse automobile",
-          "description": "Casse automobile"
+          "description": "Casse automobile",
+          "x-ign-parentValues": [
+            "Divers commercial"
+          ]
         },
         {
           "const": "Cathédrale",
           "title": "Cathédrale",
-          "description": "Une cathédrale est, à l'origine, une église où se trouve le siège de l'évêque ayant la charge d'un diocèse."
+          "description": "Une cathédrale est, à l'origine, une église où se trouve le siège de l'évêque ayant la charge d'un diocèse.",
+          "x-ign-parentValues": [
+            "Culte chrétien"
+          ]
         },
         {
           "const": "CCAS",
           "title": "CCAS",
-          "description": "Centre communal d'action sociale"
+          "description": "Centre communal d'action sociale",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Centrale géothermique",
           "title": "Centrale géothermique",
-          "description": "Centrale électrique fonctionnant à l'énergie géothermique"
+          "description": "Centrale électrique fonctionnant à l'énergie géothermique",
+          "x-ign-parentValues": [
+            "Centrale électrique"
+          ]
         },
         {
           "const": "Centrale hydroélectrique",
           "title": "Centrale hydroélectrique",
-          "description": "Centrale hydroélectrique"
+          "description": "Centrale hydroélectrique",
+          "x-ign-parentValues": [
+            "Centrale électrique"
+          ]
         },
         {
           "const": "Centrale marémotrice",
           "title": "Centrale marémotrice",
-          "description": "Centrale électrique fonctionnant grâce à l'énergie de la marée."
+          "description": "Centrale électrique fonctionnant grâce à l'énergie de la marée.",
+          "x-ign-parentValues": [
+            "Centrale électrique"
+          ]
         },
         {
           "const": "Centrale photovoltaïque flottante",
           "title": "Centrale photovoltaïque flottante",
-          "description": "Une centrale photovoltaïque sur bâti est une installation industrielle de production d'électricité renouvelable dont les panneaux solaires sont situés sur une surface d'eau."
+          "description": "Une centrale photovoltaïque sur bâti est une installation industrielle de production d'électricité renouvelable dont les panneaux solaires sont situés sur une surface d'eau.",
+          "x-ign-parentValues": [
+            "Centrale électrique"
+          ]
         },
         {
           "const": "Centrale photovoltaïque sol ou agrivoltaïque",
@@ -1773,52 +2285,82 @@
             "Centrale agrivoltaïque",
             "Ferme solaire",
             "Parc photovoltaïque"
+          ],
+          "x-ign-parentValues": [
+            "Centrale électrique"
           ]
         },
         {
           "const": "Centrale photovoltaïque sur bâti",
           "title": "Centrale photovoltaïque sur bâti",
-          "description": "Une centrale photovoltaïque sur bâti est une installation industrielle de production d'électricité renouvelable dont les panneaux solaires sont positionnés sur des bâtiments ou des structures en sursol comme des ombrières."
+          "description": "Une centrale photovoltaïque sur bâti est une installation industrielle de production d'électricité renouvelable dont les panneaux solaires sont positionnés sur des bâtiments ou des structures en sursol comme des ombrières.",
+          "x-ign-parentValues": [
+            "Centrale électrique"
+          ]
         },
         {
           "const": "Centrale thermique",
           "title": "Centrale thermique",
-          "description": "Centrale thermique"
+          "description": "Centrale thermique",
+          "x-ign-parentValues": [
+            "Centrale électrique"
+          ]
         },
         {
           "const": "Centre aquatique",
           "title": "Centre aquatique",
-          "description": "Installation de loisirs, entièrement ou partiellement couverte et parsemée d'attractions aquatiques telles que piscines, plages naturelles ou synthétiques, toboggans aquatiques, etc."
+          "description": "Installation de loisirs, entièrement ou partiellement couverte et parsemée d'attractions aquatiques telles que piscines, plages naturelles ou synthétiques, toboggans aquatiques, etc.",
+          "x-ign-parentValues": [
+            "Piscine"
+          ]
         },
         {
           "const": "Centre commercial",
           "title": "Centre commercial",
-          "description": "Centre commercial"
+          "description": "Centre commercial",
+          "x-ign-parentValues": [
+            "Divers commercial"
+          ]
         },
         {
           "const": "Centre culturel",
           "title": "Centre culturel",
-          "description": "Lieu qui propose notamment une programmation de spectacles, des expositions, des conférences, mais aussi de l'animation socioculturelle. Un centre culturel peut contenir un cinéma ou un théâtre."
+          "description": "Lieu qui propose notamment une programmation de spectacles, des expositions, des conférences, mais aussi de l'animation socioculturelle. Un centre culturel peut contenir un cinéma ou un théâtre.",
+          "x-ign-parentValues": [
+            "Salle de spectacle ou conférence"
+          ]
         },
         {
           "const": "Centre de détention",
           "title": "Centre de détention",
-          "description": "Etablissement pénitentiaire accueillant les condamnés de deux ans et plus considérés comme présentant les perspectives de réinsertion les meilleures. Ils ont un régime de détention principalement orienté vers la socialisation des détenus."
+          "description": "Etablissement pénitentiaire accueillant les condamnés de deux ans et plus considérés comme présentant les perspectives de réinsertion les meilleures. Ils ont un régime de détention principalement orienté vers la socialisation des détenus.",
+          "x-ign-parentValues": [
+            "Etablissement pénitentiaire"
+          ]
         },
         {
           "const": "Centre de formation au sport",
           "title": "Centre de formation au sport",
-          "description": "Centre de formation au sport."
+          "description": "Centre de formation au sport.",
+          "x-ign-parentValues": [
+            "Autre établissement d'enseignement"
+          ]
         },
         {
           "const": "Centre de formation continue",
           "title": "Centre de formation continue",
-          "description": "Centre de formation continue. Structure proposant des formations destinées à des personnes ayant terminé leurs études initiales."
+          "description": "Centre de formation continue. Structure proposant des formations destinées à des personnes ayant terminé leurs études initiales.",
+          "x-ign-parentValues": [
+            "Autre établissement d'enseignement"
+          ]
         },
         {
           "const": "Centre de formation d'apprentis",
           "title": "Centre de formation d'apprentis",
-          "description": "Les CFA donnent aux apprentis une formation générale et technique qui complète la formation reçue dans les entreprises."
+          "description": "Les CFA donnent aux apprentis une formation générale et technique qui complète la formation reçue dans les entreprises.",
+          "x-ign-parentValues": [
+            "Autre établissement d'enseignement"
+          ]
         },
         {
           "const": "Centre de formation professionnelle agricole",
@@ -1827,12 +2369,18 @@
           "x-ign-representedFeatures": [
             "Centre de formation professionnelle agricole (CFPPA)",
             "Maison familiale rurale d'éducation et d'orientation (MFREO)"
+          ],
+          "x-ign-parentValues": [
+            "Autre établissement d'enseignement"
           ]
         },
         {
           "const": "Centre de loisirs",
           "title": "Centre de loisirs",
-          "description": "Centre de loisirs"
+          "description": "Centre de loisirs",
+          "x-ign-parentValues": [
+            "Autre établissement d'enseignement"
+          ]
         },
         {
           "const": "Centre d'enfouissement technique",
@@ -1843,67 +2391,106 @@
             "Centre de stockage de déchets ultimes",
             "Centre de stockage de déchets ménagers et assimilés",
             "Installation de stockage de déchets non dangereux"
+          ],
+          "x-ign-parentValues": [
+            "Déchèterie"
           ]
         },
         {
           "const": "Centre de première intervention",
           "title": "Centre de première intervention",
-          "description": "Unité de secours pouvant assurer au moins un départ en intervention. Le personnel est composé uniquement de sapeurs-pompiers volontaires d’astreinte qui ne rejoignent le centre que lors d’un départ en intervention."
+          "description": "Unité de secours pouvant assurer au moins un départ en intervention. Le personnel est composé uniquement de sapeurs-pompiers volontaires d’astreinte qui ne rejoignent le centre que lors d’un départ en intervention.",
+          "x-ign-parentValues": [
+            "Caserne de pompiers"
+          ]
         },
         {
           "const": "Centre de recherche",
           "title": "Centre de recherche",
-          "description": "Centre de recherche"
+          "description": "Centre de recherche",
+          "x-ign-parentValues": [
+            "Science"
+          ]
         },
         {
           "const": "Centre de secours",
           "title": "Centre de secours",
-          "description": "Unité de secours pouvant assurer simultanément au moins un départ en intervention pour une mission de lutte contre l'incendie ou un départ en intervention pour une mission de secours d'urgence aux personnes et un autre départ en intervention. Le personnel est composé uniquement de sapeurs-pompiers volontaires d’astreinte qui ne rejoignent le centre que lors d’un départ en intervention."
+          "description": "Unité de secours pouvant assurer simultanément au moins un départ en intervention pour une mission de lutte contre l'incendie ou un départ en intervention pour une mission de secours d'urgence aux personnes et un autre départ en intervention. Le personnel est composé uniquement de sapeurs-pompiers volontaires d’astreinte qui ne rejoignent le centre que lors d’un départ en intervention.",
+          "x-ign-parentValues": [
+            "Caserne de pompiers"
+          ]
         },
         {
           "const": "Centre de secours principal",
           "title": "Centre de secours principal",
-          "description": "Unité de secours pouvant assurer simultanément au moins un départ en intervention pour une mission de lutte contre l'incendie, deux départs en intervention pour une mission de secours d'urgence aux personnes et un autre départ en intervention. Ils disposent d’une équipe de garde permanente en caserne en mesure d’assurer des départs en intervention immédiats."
+          "description": "Unité de secours pouvant assurer simultanément au moins un départ en intervention pour une mission de lutte contre l'incendie, deux départs en intervention pour une mission de secours d'urgence aux personnes et un autre départ en intervention. Ils disposent d’une équipe de garde permanente en caserne en mesure d’assurer des départs en intervention immédiats.",
+          "x-ign-parentValues": [
+            "Caserne de pompiers"
+          ]
         },
         {
           "const": "Centre de secours privé",
           "title": "Centre de secours privé",
-          "description": "Centre de secours privé (dans un aéroport ou une raffinerie par exemple)."
+          "description": "Centre de secours privé (dans un aéroport ou une raffinerie par exemple).",
+          "x-ign-parentValues": [
+            "Caserne de pompiers"
+          ]
         },
         {
           "const": "Centre de secours renforcé",
           "title": "Centre de secours renforcé",
-          "description": "Centre de secours renforcé"
+          "description": "Centre de secours renforcé",
+          "x-ign-parentValues": [
+            "Caserne de pompiers"
+          ]
         },
         {
           "const": "Centre de semi-liberté",
           "title": "Centre de semi-liberté",
-          "description": "Etablissement pénitentiaire permettant au condamné d'exercer à l'extérieur une activité professionnelle, de suivre un enseignement, une formation professionnelle, un stage, de suivre un traitement médical, de participer à la vie de sa famille, tout autre temps disponible étant nécessairement passé à l'intérieur de la prison."
+          "description": "Etablissement pénitentiaire permettant au condamné d'exercer à l'extérieur une activité professionnelle, de suivre un enseignement, une formation professionnelle, un stage, de suivre un traitement médical, de participer à la vie de sa famille, tout autre temps disponible étant nécessairement passé à l'intérieur de la prison.",
+          "x-ign-parentValues": [
+            "Etablissement pénitentiaire"
+          ]
         },
         {
           "const": "Centre des finances publiques",
           "title": "Centre des finances publiques",
-          "description": "Centre dans lequel sont installés les différents services de la DGFiP."
+          "description": "Centre dans lequel sont installés les différents services de la DGFiP.",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Centre de tri postal",
           "title": "Centre de tri postal",
-          "description": "Centre de tri postal"
+          "description": "Centre de tri postal",
+          "x-ign-parentValues": [
+            "Divers industriel"
+          ]
         },
         {
           "const": "Centre de vacances",
           "title": "Centre de vacances",
-          "description": "Centre de vacances"
+          "description": "Centre de vacances",
+          "x-ign-parentValues": [
+            "Hébergement de loisirs"
+          ]
         },
         {
           "const": "Centre d'incendie et de secours",
           "title": "Centre d'incendie et de secours",
-          "description": "Unité territoriale chargée des missions de secours regroupant de manière indifférenciée les centres de secours d'un département."
+          "description": "Unité territoriale chargée des missions de secours regroupant de manière indifférenciée les centres de secours d'un département.",
+          "x-ign-parentValues": [
+            "Caserne de pompiers"
+          ]
         },
         {
           "const": "Centre d'information et d'orientation",
           "title": "Centre d'information et d'orientation",
-          "description": "Service public régional pour l'orientation répondant aux besoins des élèves, étudiants et adultes en matière d'orientation."
+          "description": "Service public régional pour l'orientation répondant aux besoins des élèves, étudiants et adultes en matière d'orientation.",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Centre dramatique",
@@ -1912,12 +2499,18 @@
           "x-ign-representedFeatures": [
             "Centre dramatique régional",
             "Centre dramatique national"
+          ],
+          "x-ign-parentValues": [
+            "Salle de spectacle ou conférence"
           ]
         },
         {
           "const": "Centre hospitalier régional",
           "title": "Centre hospitalier régional",
-          "description": "Centre hospitalier régional (CHR)"
+          "description": "Centre hospitalier régional (CHR)",
+          "x-ign-parentValues": [
+            "Hôpital"
+          ]
         },
         {
           "const": "Centre informatique",
@@ -1926,526 +2519,841 @@
           "x-ign-representedFeatures": [
             "Data center",
             "Centre de données"
+          ],
+          "x-ign-parentValues": [
+            "Divers industriel"
           ]
         },
         {
           "const": "Centre médical",
           "title": "Centre médical",
-          "description": "Centre médical"
+          "description": "Centre médical",
+          "x-ign-parentValues": [
+            "Etablissement hospitalier"
+          ]
         },
         {
           "const": "Centre médico-social",
           "title": "Centre médico-social",
-          "description": "Centre médico-social"
+          "description": "Centre médico-social",
+          "x-ign-parentValues": [
+            "Etablissement hospitalier"
+          ]
         },
         {
           "const": "Centre pénitentiaire",
           "title": "Centre pénitentiaire",
-          "description": "Établissement pénitentiaire regroupant plusieurs types de régimes de détention."
+          "description": "Établissement pénitentiaire regroupant plusieurs types de régimes de détention.",
+          "x-ign-parentValues": [
+            "Etablissement pénitentiaire"
+          ]
         },
         {
           "const": "Centre pénitentiaire pour mineurs",
           "title": "Centre pénitentiaire pour mineurs",
-          "description": "Etablissement pénitentiaire réservé aux mineurs de 13 à 18 ans."
+          "description": "Etablissement pénitentiaire réservé aux mineurs de 13 à 18 ans.",
+          "x-ign-parentValues": [
+            "Etablissement pénitentiaire"
+          ]
         },
         {
           "const": "Centre régional des œuvres universitaires et scolaires",
           "title": "Centre régional des œuvres universitaires et scolaires",
-          "description": "Établissements publics à caractère administratif chargé principalement de l'aide sociale, de l'accueil des étudiants internationaux, du logement pour étudiants, de la restauration universitaire et de la vie culturelle étudiante."
+          "description": "Établissements publics à caractère administratif chargé principalement de l'aide sociale, de l'accueil des étudiants internationaux, du logement pour étudiants, de la restauration universitaire et de la vie culturelle étudiante.",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Centre régional opérationnel de surveillance et de sauvetage",
           "title": "Centre régional opérationnel de surveillance et de sauvetage",
-          "description": "Centre régional opérationnel de surveillance et de sauvetage"
+          "description": "Centre régional opérationnel de surveillance et de sauvetage",
+          "x-ign-parentValues": [
+            "Surveillance maritime"
+          ]
         },
         {
           "const": "Chambre d'agriculture",
           "title": "Chambre d'agriculture",
-          "description": "Établissement chargées de représenter l'ensemble des différents agents économiques de l'agriculture et d'accompagner les exploitants agricoles dans leur développement."
+          "description": "Établissement chargées de représenter l'ensemble des différents agents économiques de l'agriculture et d'accompagner les exploitants agricoles dans leur développement.",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Chambre de commerce et d'industrie",
           "title": "Chambre de commerce et d'industrie",
-          "description": "Établissement chargé de représenter les intérêts des entreprises commerciales, industrielles et de service."
+          "description": "Établissement chargé de représenter les intérêts des entreprises commerciales, industrielles et de service.",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Chambre de métiers et de l'artisanat",
           "title": "Chambre de métiers et de l'artisanat",
-          "description": "Établissement chargé des questions intéressant l'artisanat. Ces chambres assurent, pour les artisans, les apprentis et les organisations professionnelles de l'artisanat, une mission de formation, de conseil, d'immatriculation des entreprises et de représentation auprès des pouvoirs publics."
+          "description": "Établissement chargé des questions intéressant l'artisanat. Ces chambres assurent, pour les artisans, les apprentis et les organisations professionnelles de l'artisanat, une mission de formation, de conseil, d'immatriculation des entreprises et de représentation auprès des pouvoirs publics.",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Champignonnière",
           "title": "Champignonnière",
-          "description": "Champignonnière"
+          "description": "Champignonnière",
+          "x-ign-parentValues": [
+            "Divers agricole"
+          ]
         },
         {
           "const": "Chapelle",
           "title": "Chapelle",
-          "description": "Petit édifice religieux chrétien de forme caractéristique."
+          "description": "Petit édifice religieux chrétien de forme caractéristique.",
+          "x-ign-parentValues": [
+            "Culte chrétien"
+          ]
         },
         {
           "const": "Chapelle funéraire",
           "title": "Chapelle funéraire",
-          "description": "Chapelle funéraire"
+          "description": "Chapelle funéraire",
+          "x-ign-parentValues": [
+            "Tombeau"
+          ]
         },
         {
           "const": "Char à voile",
           "title": "Char à voile",
-          "description": "Sport de conduite d'un véhicule sur roues ou patins à glace, à voile, propulsé par la force du vent. Il est pratiqué sur les grandes plages de sable ou sur glace."
+          "description": "Sport de conduite d'un véhicule sur roues ou patins à glace, à voile, propulsé par la force du vent. Il est pratiqué sur les grandes plages de sable ou sur glace.",
+          "x-ign-parentValues": [
+            "Sports nautiques"
+          ]
         },
         {
           "const": "Chaufferie",
           "title": "Chaufferie",
-          "description": "Chaufferie"
+          "description": "Chaufferie",
+          "x-ign-parentValues": [
+            "Divers industriel"
+          ]
         },
         {
           "const": "Cimenterie",
           "title": "Cimenterie",
-          "description": "Cimenterie"
+          "description": "Cimenterie",
+          "x-ign-parentValues": [
+            "Usine"
+          ]
         },
         {
           "const": "Cimetière animalier",
           "title": "Cimetière animalier",
-          "description": "Cimetière animalier"
+          "description": "Cimetière animalier",
+          "x-ign-parentValues": [
+            "Tombeau"
+          ]
         },
         {
           "const": "Cinéma",
           "title": "Cinéma",
-          "description": "Cinéma"
+          "description": "Cinéma",
+          "x-ign-parentValues": [
+            "Salle de spectacle ou conférence"
+          ]
         },
         {
           "const": "Circuit automobile",
           "title": "Circuit automobile",
-          "description": "Aménagement routier formé d'une boucle, dédié aux courses automobiles."
+          "description": "Aménagement routier formé d'une boucle, dédié aux courses automobiles.",
+          "x-ign-parentValues": [
+            "Sports mécaniques"
+          ]
         },
         {
           "const": "Circuit de karting",
           "title": "Circuit de karting",
-          "description": "Circuit de karting"
+          "description": "Circuit de karting",
+          "x-ign-parentValues": [
+            "Sports mécaniques"
+          ]
         },
         {
           "const": "Circuit divers",
           "title": "Circuit divers",
-          "description": "Aménagement routier formé d'une boucle utilisé pour les courses motorisées autre que les courses automobiles."
+          "description": "Aménagement routier formé d'une boucle utilisé pour les courses motorisées autre que les courses automobiles.",
+          "x-ign-parentValues": [
+            "Sports mécaniques"
+          ]
         },
         {
           "const": "Cirque",
           "title": "Cirque",
-          "description": "Cirque"
+          "description": "Cirque",
+          "x-ign-parentValues": [
+            "Salle de spectacle ou conférence"
+          ]
         },
         {
           "const": "Citadelle",
           "title": "Citadelle",
-          "description": "Citadelle"
+          "description": "Citadelle",
+          "x-ign-parentValues": [
+            "Ouvrage militaire"
+          ]
         },
         {
           "const": "Cité administrative",
           "title": "Cité administrative",
-          "description": "Bâtiment ou un ensemble de bâtiments qui regroupent plusieurs administrations."
+          "description": "Bâtiment ou un ensemble de bâtiments qui regroupent plusieurs administrations.",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Cité scolaire",
           "title": "Cité scolaire",
-          "description": "Cité scolaire"
+          "description": "Cité scolaire",
+          "x-ign-parentValues": [
+            "Lycée"
+          ]
         },
         {
           "const": "Collège annexe",
           "title": "Collège annexe",
-          "description": "Collège annexe"
+          "description": "Collège annexe",
+          "x-ign-parentValues": [
+            "Collège"
+          ]
         },
         {
           "const": "Collège spécialisé",
           "title": "Collège spécialisé",
-          "description": "Collège spécialisé"
+          "description": "Collège spécialisé",
+          "x-ign-parentValues": [
+            "Collège"
+          ]
         },
         {
           "const": "Collégiale",
           "title": "Collégiale",
-          "description": "Eglise qui a été confiée à un collège de clercs ou chapitre collégial, c'est-à-dire à un groupe de chanoines."
+          "description": "Eglise qui a été confiée à un collège de clercs ou chapitre collégial, c'est-à-dire à un groupe de chanoines.",
+          "x-ign-parentValues": [
+            "Culte chrétien"
+          ]
         },
         {
           "const": "Colombier",
           "title": "Colombier",
-          "description": "Colombier"
+          "description": "Colombier",
+          "x-ign-parentValues": [
+            "Construction"
+          ]
         },
         {
           "const": "Commerce réparation véhicules",
           "title": "Commerce réparation véhicules",
-          "description": "Commerce de réparation de véhicules"
+          "description": "Commerce de réparation de véhicules",
+          "x-ign-parentValues": [
+            "Divers commercial"
+          ]
         },
         {
           "const": "Commissariat",
           "title": "Commissariat",
-          "description": "Commissariat de police nationale. Les commissariats de police sont dirigés par des commissaires de police ou des commandants de police à l'échelon/emploi fonctionnel. Le commissaire ou commandant en question est le chef de toutes les forces de police de la circonscription. Dans les grandes villes, il dépend d'un Commissariat principal."
+          "description": "Commissariat de police nationale. Les commissariats de police sont dirigés par des commissaires de police ou des commandants de police à l'échelon/emploi fonctionnel. Le commissaire ou commandant en question est le chef de toutes les forces de police de la circonscription. Dans les grandes villes, il dépend d'un Commissariat principal.",
+          "x-ign-parentValues": [
+            "Police"
+          ]
         },
         {
           "const": "Commissariat central",
           "title": "Commissariat central",
-          "description": "Dans les grandes villes, commissariat central ou principal, dirigé par un commissaire divisionnaire."
+          "description": "Dans les grandes villes, commissariat central ou principal, dirigé par un commissaire divisionnaire.",
+          "x-ign-parentValues": [
+            "Police"
+          ]
         },
         {
           "const": "Complexe sportif",
           "title": "Complexe sportif",
-          "description": "Ensemble d'équipements sportifs de plein air liés à des sports divers et installés sur un même site, comprenant un stade."
+          "description": "Ensemble d'équipements sportifs de plein air liés à des sports divers et installés sur un même site, comprenant un stade.",
+          "x-ign-parentValues": [
+            "Stade"
+          ]
         },
         {
           "const": "Conseil de prud'hommes",
           "title": "Conseil de prud'hommes",
-          "description": "Conseil de prud'hommes. Le conseil de prud’hommes règle les litiges individuels qui surviennent entre salariés ou apprentis et employeurs."
+          "description": "Conseil de prud'hommes. Le conseil de prud’hommes règle les litiges individuels qui surviennent entre salariés ou apprentis et employeurs.",
+          "x-ign-parentValues": [
+            "Palais de justice"
+          ]
         },
         {
           "const": "Conservatoire",
           "title": "Conservatoire",
-          "description": "Conservatoire à rayonnement régional, départemental ou intercommunal."
+          "description": "Conservatoire à rayonnement régional, départemental ou intercommunal.",
+          "x-ign-parentValues": [
+            "Autre établissement d'enseignement"
+          ]
         },
         {
           "const": "Conservatoire national",
           "title": "Conservatoire national",
-          "description": "Conservatoire national"
+          "description": "Conservatoire national",
+          "x-ign-parentValues": [
+            "Enseignement supérieur"
+          ]
         },
         {
           "const": "Consulat",
           "title": "Consulat",
-          "description": "Bâtiment ou ensemble de bâtiments abritant les services diplomatiques d'un pays étranger en France, chargé de la protection et du suivi administratif des ressortissants du pays dont il dépend."
+          "description": "Bâtiment ou ensemble de bâtiments abritant les services diplomatiques d'un pays étranger en France, chargé de la protection et du suivi administratif des ressortissants du pays dont il dépend.",
+          "x-ign-parentValues": [
+            "Etablissement extraterritorial"
+          ]
         },
         {
           "const": "Consulat honoraire",
           "title": "Consulat honoraire",
-          "description": "Bâtiment abritant un bureau délégué d'un Consulat et ayant certaines compétences administratives, situé dans une ville autre que celle où se situe le Consulat."
+          "description": "Bâtiment abritant un bureau délégué d'un Consulat et ayant certaines compétences administratives, situé dans une ville autre que celle où se situe le Consulat.",
+          "x-ign-parentValues": [
+            "Etablissement extraterritorial"
+          ]
         },
         {
           "const": "Coopérative",
           "title": "Coopérative",
-          "description": "Coopérative"
+          "description": "Coopérative",
+          "x-ign-parentValues": [
+            "Divers industriel"
+          ]
         },
         {
           "const": "Cour criminelle départementale",
           "title": "Cour criminelle départementale",
-          "description": "La cour criminelle départementale est compétente pour juger des personnes majeures accusées d'un crime puni de 15 ou 20 ans de réclusion lorsque l'état de récidive légale n'est pas retenu."
+          "description": "La cour criminelle départementale est compétente pour juger des personnes majeures accusées d'un crime puni de 15 ou 20 ans de réclusion lorsque l'état de récidive légale n'est pas retenu.",
+          "x-ign-parentValues": [
+            "Palais de justice"
+          ]
         },
         {
           "const": "Cour d'appel",
           "title": "Cour d'appel",
-          "description": "Juridiction du second degré qui connait par la voie de l'appel des demandes tendant à la réformation partielle ou à l'infirmation des jugements rendus par les juridictions du premier degré (tribunal judiciaire, tribunal de proximité, tribunal de commerce, conseil de Prud'hommes)."
+          "description": "Juridiction du second degré qui connait par la voie de l'appel des demandes tendant à la réformation partielle ou à l'infirmation des jugements rendus par les juridictions du premier degré (tribunal judiciaire, tribunal de proximité, tribunal de commerce, conseil de Prud'hommes).",
+          "x-ign-parentValues": [
+            "Palais de justice"
+          ]
         },
         {
           "const": "Couvent",
           "title": "Couvent",
-          "description": "Établissement religieux, généralement chrétien, où des clercs mènent une vie religieuse en communauté. Le couvent n'a pas de vocation monastique. Contrairement à l'abbaye, le couvent n'est pas placé sous la responsabilité d'un abbé, mais d'un(e) supérieur(e)."
+          "description": "Établissement religieux, généralement chrétien, où des clercs mènent une vie religieuse en communauté. Le couvent n'a pas de vocation monastique. Contrairement à l'abbaye, le couvent n'est pas placé sous la responsabilité d'un abbé, mais d'un(e) supérieur(e).",
+          "x-ign-parentValues": [
+            "Culte chrétien"
+          ]
         },
         {
           "const": "CPAM",
           "title": "CPAM",
-          "description": "Caisse primaire d'assurance maladie"
+          "description": "Caisse primaire d'assurance maladie",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Crèche",
           "title": "Crèche",
-          "description": "Crèche"
+          "description": "Crèche",
+          "x-ign-parentValues": [
+            "Autre établissement d'enseignement"
+          ]
         },
         {
           "const": "Crématorium",
           "title": "Crématorium",
-          "description": "Crématorium"
+          "description": "Crématorium",
+          "x-ign-parentValues": [
+            "Tombeau"
+          ]
         },
         {
           "const": "Cressonnière",
           "title": "Cressonnière",
-          "description": "Cressonnière"
+          "description": "Cressonnière",
+          "x-ign-parentValues": [
+            "Divers agricole"
+          ]
         },
         {
           "const": "Criée",
           "title": "Criée",
-          "description": "Criée, lieu de vente de produits de la mer."
+          "description": "Criée, lieu de vente de produits de la mer.",
+          "x-ign-parentValues": [
+            "Marché"
+          ]
         },
         {
           "const": "Croix de Lorraine",
           "title": "Croix de Lorraine",
-          "description": "Croix de Lorraine"
+          "description": "Croix de Lorraine",
+          "x-ign-parentValues": [
+            "Monument"
+          ]
         },
         {
           "const": "Cromlech",
           "title": "Cromlech",
-          "description": "Pierres verticales disposées généralement en arc de cercle autour d’une autre plus grande. Le menhir central n’existe pas toujours."
+          "description": "Pierres verticales disposées généralement en arc de cercle autour d’une autre plus grande. Le menhir central n’existe pas toujours.",
+          "x-ign-parentValues": [
+            "Mégalithe"
+          ]
         },
         {
           "const": "Départ de ski de fond",
           "title": "Départ de ski de fond",
-          "description": "Départ des pistes de ski de fond, qui peut être un bâtiment de vente des forfaits, un portique, ou un panneau du plan des pistes."
+          "description": "Départ des pistes de ski de fond, qui peut être un bâtiment de vente des forfaits, un portique, ou un panneau du plan des pistes.",
+          "x-ign-parentValues": [
+            "Site skiable"
+          ]
         },
         {
           "const": "Dépôt de matériels",
           "title": "Dépôt de matériels",
-          "description": "Lieu de dépôt de matériel militaire."
+          "description": "Lieu de dépôt de matériel militaire.",
+          "x-ign-parentValues": [
+            "Enceinte militaire"
+          ]
         },
         {
           "const": "Dépôt de véhicules",
           "title": "Dépôt de véhicules",
-          "description": "Dépôt de véhicules"
+          "description": "Dépôt de véhicules",
+          "x-ign-parentValues": [
+            "Divers industriel"
+          ]
         },
         {
           "const": "Dépôt d'hydrocarbures",
           "title": "Dépôt d'hydrocarbures",
-          "description": "Dépôt d'hydrocarbures"
+          "description": "Dépôt d'hydrocarbures",
+          "x-ign-parentValues": [
+            "Divers industriel"
+          ]
         },
         {
           "const": "Discothèque",
           "title": "Discothèque",
-          "description": "Discothèque"
+          "description": "Discothèque",
+          "x-ign-parentValues": [
+            "Salle de danse ou de jeux"
+          ]
         },
         {
           "const": "Distillerie",
           "title": "Distillerie",
-          "description": "Distillerie"
+          "description": "Distillerie",
+          "x-ign-parentValues": [
+            "Usine"
+          ]
         },
         {
           "const": "Dolmen",
           "title": "Dolmen",
-          "description": "Monument mégalithique formé d’une grande pierre plate posée sur d’autres pierres dressées verticalement."
+          "description": "Monument mégalithique formé d’une grande pierre plate posée sur d’autres pierres dressées verticalement.",
+          "x-ign-parentValues": [
+            "Mégalithe"
+          ]
         },
         {
           "const": "Donjon",
           "title": "Donjon",
-          "description": "Donjon"
+          "description": "Donjon",
+          "x-ign-parentValues": [
+            "Construction"
+          ]
         },
         {
           "const": "Echelle",
           "title": "Echelle",
-          "description": "Passage en échelle nommé sur un site d'escalade."
+          "description": "Passage en échelle nommé sur un site d'escalade.",
+          "x-ign-parentValues": [
+            "Site d'escalade"
+          ]
         },
         {
           "const": "Ecole de gendarmerie",
           "title": "Ecole de gendarmerie",
-          "description": "Ecole de gendarmerie"
+          "description": "Ecole de gendarmerie",
+          "x-ign-parentValues": [
+            "Autre établissement d'enseignement"
+          ]
         },
         {
           "const": "Ecole de musique, danse ou arts plastiques",
           "title": "Ecole de musique, danse ou arts plastiques",
-          "description": "Ecole de musique, de danse ou d'arts plastiques"
+          "description": "Ecole de musique, de danse ou d'arts plastiques",
+          "x-ign-parentValues": [
+            "Autre établissement d'enseignement"
+          ]
         },
         {
           "const": "Ecole de plein air",
           "title": "Ecole de plein air",
-          "description": "Les écoles de plein air sont des écoles publiques accueillant pour une durée limitée des enfants dont l'état de santé rend souhaitable la mise en œuvre de précautions particulières. Elles correspondent à des écoles primaires (elles accueillent des enfants âgés entre 5 et 11 ans)."
+          "description": "Les écoles de plein air sont des écoles publiques accueillant pour une durée limitée des enfants dont l'état de santé rend souhaitable la mise en œuvre de précautions particulières. Elles correspondent à des écoles primaires (elles accueillent des enfants âgés entre 5 et 11 ans).",
+          "x-ign-parentValues": [
+            "Enseignement primaire"
+          ]
         },
         {
           "const": "Ecole de police",
           "title": "Ecole de police",
-          "description": "Ecole de police"
+          "description": "Ecole de police",
+          "x-ign-parentValues": [
+            "Autre établissement d'enseignement"
+          ]
         },
         {
           "const": "Ecole d'ingénieurs",
           "title": "Ecole d'ingénieurs",
-          "description": "École d'ingénieurs. Une école d'ingénieur est une école d'enseignement supérieure délivrant une formation ayant pour objectif de former des ingénieurs et délivrer des diplômes d'ingénieurs ou équivalents."
+          "description": "École d'ingénieurs. Une école d'ingénieur est une école d'enseignement supérieure délivrant une formation ayant pour objectif de former des ingénieurs et délivrer des diplômes d'ingénieurs ou équivalents.",
+          "x-ign-parentValues": [
+            "Enseignement supérieur"
+          ]
         },
         {
           "const": "Ecole élémentaire",
           "title": "Ecole élémentaire",
-          "description": "Ecole d'enseignement primaire destiné aux enfants âgés de 6 à 11 ans."
+          "description": "Ecole d'enseignement primaire destiné aux enfants âgés de 6 à 11 ans.",
+          "x-ign-parentValues": [
+            "Enseignement primaire"
+          ]
         },
         {
           "const": "Ecole maternelle",
           "title": "Ecole maternelle",
-          "description": "L’école maternelle est destinée aux enfants âgés de 3 à 6 ans."
+          "description": "L’école maternelle est destinée aux enfants âgés de 3 à 6 ans.",
+          "x-ign-parentValues": [
+            "Enseignement primaire"
+          ]
         },
         {
           "const": "Ecole primaire",
           "title": "Ecole primaire",
-          "description": "Établissement consacré au premier degré de l'enseignement (école élémentaire ou maternelle)."
+          "description": "Établissement consacré au premier degré de l'enseignement (école élémentaire ou maternelle).",
+          "x-ign-parentValues": [
+            "Enseignement primaire"
+          ]
         },
         {
           "const": "Eglise",
           "title": "Eglise",
-          "description": "Eglise où est célébré un culte catholique."
+          "description": "Eglise où est célébré un culte catholique.",
+          "x-ign-parentValues": [
+            "Culte chrétien"
+          ]
         },
         {
           "const": "Eglise orthodoxe",
           "title": "Eglise orthodoxe",
-          "description": "Lieu de culte orthodoxe."
+          "description": "Lieu de culte orthodoxe.",
+          "x-ign-parentValues": [
+            "Culte chrétien"
+          ]
         },
         {
           "const": "Eglise simultanée",
           "title": "Eglise simultanée",
-          "description": "Lieu où est célébré un culte catholique et protestant en alternance."
+          "description": "Lieu où est célébré un culte catholique et protestant en alternance.",
+          "x-ign-parentValues": [
+            "Culte chrétien"
+          ]
         },
         {
           "const": "Elevage avicole",
           "title": "Elevage avicole",
-          "description": "Elevage avicole."
+          "description": "Elevage avicole.",
+          "x-ign-parentValues": [
+            "Elevage"
+          ]
         },
         {
           "const": "Elevage canin",
           "title": "Elevage canin",
-          "description": "Elevage canin."
+          "description": "Elevage canin.",
+          "x-ign-parentValues": [
+            "Elevage"
+          ]
         },
         {
           "const": "Elevage piscicole",
           "title": "Elevage piscicole",
-          "description": "Site d'élevage piscicole."
+          "description": "Site d'élevage piscicole.",
+          "x-ign-parentValues": [
+            "Aquaculture"
+          ]
         },
         {
           "const": "Elevage porcin",
           "title": "Elevage porcin",
-          "description": "Elevage porcin."
+          "description": "Elevage porcin.",
+          "x-ign-parentValues": [
+            "Elevage"
+          ]
         },
         {
           "const": "Enclos paroissial",
           "title": "Enclos paroissial",
-          "description": "Un enclos paroissial est au sens strict une église entourée d'un placître voué ou non à un cimetière, que borne un mur d'enceinte. Les enclos paroissiaux sont caractéristiques de l'architecture religieuse rurale de la Basse-Bretagne et datent pour la plupart des XVIè et XVIIè siècles."
+          "description": "Un enclos paroissial est au sens strict une église entourée d'un placître voué ou non à un cimetière, que borne un mur d'enceinte. Les enclos paroissiaux sont caractéristiques de l'architecture religieuse rurale de la Basse-Bretagne et datent pour la plupart des XVIè et XVIIè siècles.",
+          "x-ign-parentValues": [
+            "Culte chrétien"
+          ]
         },
         {
           "const": "Entrepôt",
           "title": "Entrepôt",
-          "description": "Entrepôt"
+          "description": "Entrepôt",
+          "x-ign-parentValues": [
+            "Divers industriel"
+          ]
         },
         {
           "const": "Esplanade",
           "title": "Esplanade",
-          "description": "Esplanade nommée"
+          "description": "Esplanade nommée",
+          "x-ign-parentValues": [
+            "Espace public"
+          ]
         },
         {
           "const": "Etablissement de convalescence",
           "title": "Etablissement de convalescence",
-          "description": "Établissement de convalescence après des soins médicaux."
+          "description": "Établissement de convalescence après des soins médicaux.",
+          "x-ign-parentValues": [
+            "Etablissement hospitalier"
+          ]
         },
         {
           "const": "Etablissement de réadaptation fonctionnelle",
           "title": "Etablissement de réadaptation fonctionnelle",
-          "description": "Établissement de réadaptation fonctionnelle. Ce sont des établissements de soins de suite qui dispensent des soins de rééducation et de réadaptation."
+          "description": "Établissement de réadaptation fonctionnelle. Ce sont des établissements de soins de suite qui dispensent des soins de rééducation et de réadaptation.",
+          "x-ign-parentValues": [
+            "Etablissement hospitalier"
+          ]
         },
         {
           "const": "Etablissement et service d'aide par le travail",
           "title": "Etablissement et service d'aide par le travail",
-          "description": "Ces établissements permettent aux personnes handicapées qui n'ont pas acquis suffisamment d'autonomie pour travailler en milieu ordinaire, y compris en entreprise adaptée ou de façon indépendante, d'exercer une activité dans un milieu protégé. Ces personnes bénéficient, en fonction de leurs besoins, d'un suivi médico-social et éducatif. Les ESAT remplacent les C.A.T. ou Centre d’Aide par le Travail."
+          "description": "Ces établissements permettent aux personnes handicapées qui n'ont pas acquis suffisamment d'autonomie pour travailler en milieu ordinaire, y compris en entreprise adaptée ou de façon indépendante, d'exercer une activité dans un milieu protégé. Ces personnes bénéficient, en fonction de leurs besoins, d'un suivi médico-social et éducatif. Les ESAT remplacent les C.A.T. ou Centre d’Aide par le Travail.",
+          "x-ign-parentValues": [
+            "Structure d'accueil pour personnes handicapées"
+          ]
         },
         {
           "const": "Etablissement pour déficient moteur",
           "title": "Etablissement pour déficient moteur",
-          "description": "Etablissement pour déficient moteur"
+          "description": "Etablissement pour déficient moteur",
+          "x-ign-parentValues": [
+            "Structure d'accueil pour personnes handicapées"
+          ]
         },
         {
           "const": "Etablissement pour enfants ou adolescents polyhandicapés",
           "title": "Etablissement pour enfants ou adolescents polyhandicapés",
-          "description": "Les Établissements et services pour enfants et adolescents polyhandicapés accueillent et accompagnent des enfants qui souffrent d'un polyhandicap association d'une déficience mentale grave à une déficience motrice importante) entraînant une réduction notable de leur autonomie. L'accueil se fait le plus souvent en internat ou en semi-internat."
+          "description": "Les Établissements et services pour enfants et adolescents polyhandicapés accueillent et accompagnent des enfants qui souffrent d'un polyhandicap association d'une déficience mentale grave à une déficience motrice importante) entraînant une réduction notable de leur autonomie. L'accueil se fait le plus souvent en internat ou en semi-internat.",
+          "x-ign-parentValues": [
+            "Structure d'accueil pour personnes handicapées"
+          ]
         },
         {
           "const": "Fabrique",
           "title": "Fabrique",
-          "description": "Fabrique artisanale"
+          "description": "Fabrique artisanale",
+          "x-ign-parentValues": [
+            "Usine"
+          ]
         },
         {
           "const": "Faré",
           "title": "Faré",
-          "description": "Faré"
+          "description": "Faré",
+          "x-ign-parentValues": [
+            "Construction"
+          ]
         },
         {
           "const": "Ferme hydrolienne",
           "title": "Ferme hydrolienne",
-          "description": "Ensemble d'hydroliennes affleurant dans un fleuve."
+          "description": "Ensemble d'hydroliennes affleurant dans un fleuve.",
+          "x-ign-parentValues": [
+            "Centrale électrique"
+          ]
         },
         {
           "const": "Ferme pédagogique",
           "title": "Ferme pédagogique",
-          "description": "Ferme à vocation pédagogique"
+          "description": "Ferme à vocation pédagogique",
+          "x-ign-parentValues": [
+            "Ecomusée"
+          ]
         },
         {
           "const": "Fonderie",
           "title": "Fonderie",
-          "description": "Fonderie"
+          "description": "Fonderie",
+          "x-ign-parentValues": [
+            "Usine"
+          ]
         },
         {
           "const": "Forestiers sapeurs",
           "title": "Forestiers sapeurs",
-          "description": "Unité chargée d'entretenir les espaces naturels et d'intervenir sur les feux de forêts en première intention avant l'arrivée des sapeurs-pompiers."
+          "description": "Unité chargée d'entretenir les espaces naturels et d'intervenir sur les feux de forêts en première intention avant l'arrivée des sapeurs-pompiers.",
+          "x-ign-parentValues": [
+            "Caserne de pompiers"
+          ]
         },
         {
           "const": "Fort",
           "title": "Fort",
-          "description": "Fort"
+          "description": "Fort",
+          "x-ign-parentValues": [
+            "Ouvrage militaire"
+          ]
         },
         {
           "const": "Four à chanvre",
           "title": "Four à chanvre",
-          "description": "Four à chanvre"
+          "description": "Four à chanvre",
+          "x-ign-parentValues": [
+            "Construction"
+          ]
         },
         {
           "const": "Four à chaux",
           "title": "Four à chaux",
-          "description": "Four à chaux"
+          "description": "Four à chaux",
+          "x-ign-parentValues": [
+            "Construction"
+          ]
         },
         {
           "const": "Foyer d'accueil médicalisé",
           "title": "Foyer d'accueil médicalisé",
-          "description": "Foyer d'accueil médicalisé"
+          "description": "Foyer d'accueil médicalisé",
+          "x-ign-parentValues": [
+            "Etablissement hospitalier"
+          ]
         },
         {
           "const": "France services",
           "title": "France services",
-          "description": "Les Maisons de services au public et les maison France services sont des lieux d’accueil du public délivrant une offre de proximité. En un lieu unique, les usagers sont accompagnés par des agents dans leurs démarches de la vie quotidienne à travers un accueil et la mise à disposition d'outils numériques."
+          "description": "Les Maisons de services au public et les maison France services sont des lieux d’accueil du public délivrant une offre de proximité. En un lieu unique, les usagers sont accompagnés par des agents dans leurs démarches de la vie quotidienne à travers un accueil et la mise à disposition d'outils numériques.",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Fromagerie",
           "title": "Fromagerie",
-          "description": "Usine de production de fromages"
+          "description": "Usine de production de fromages",
+          "x-ign-parentValues": [
+            "Usine"
+          ]
         },
         {
           "const": "Gendarmerie aérienne",
           "title": "Gendarmerie aérienne",
-          "description": "Bureaux d'une unité de gendarmerie de l'air."
+          "description": "Bureaux d'une unité de gendarmerie de l'air.",
+          "x-ign-parentValues": [
+            "Gendarmerie"
+          ]
         },
         {
           "const": "Gendarmerie d'autoroute",
           "title": "Gendarmerie d'autoroute",
-          "description": "Bureaux d'une unité de gendarmerie d’autoroute."
+          "description": "Bureaux d'une unité de gendarmerie d’autoroute.",
+          "x-ign-parentValues": [
+            "Gendarmerie"
+          ]
         },
         {
           "const": "Gendarmerie de montagne",
           "title": "Gendarmerie de montagne",
-          "description": "Bureaux d'une unité de gendarmerie de montagne"
+          "description": "Bureaux d'une unité de gendarmerie de montagne",
+          "x-ign-parentValues": [
+            "Gendarmerie"
+          ]
         },
         {
           "const": "Gendarmerie mobile",
           "title": "Gendarmerie mobile",
-          "description": "Bureaux d'une unité de gendarmerie mobile."
+          "description": "Bureaux d'une unité de gendarmerie mobile.",
+          "x-ign-parentValues": [
+            "Gendarmerie"
+          ]
         },
         {
           "const": "Gendarmerie motorisée",
-          "title": "Gendarmerie motorisée"
+          "title": "Gendarmerie motorisée",
+          "x-ign-parentValues": [
+            "Gendarmerie"
+          ]
         },
         {
           "const": "Gendarmerie nautique",
           "title": "Gendarmerie nautique",
-          "description": "Bureaux d'une unité de gendarmerie nautique."
+          "description": "Bureaux d'une unité de gendarmerie nautique.",
+          "x-ign-parentValues": [
+            "Gendarmerie"
+          ]
         },
         {
           "const": "Gîte d'étape",
           "title": "Gîte d'étape",
-          "description": "Le gîte d'étape est un mode d’hébergement collectif à la nuitée conçu pour accueillir des randonneurs, des cyclotouristes ou des cavaliers. Il est accessible en voiture et reste ouvert toute l’année. En principe, les gîtes d’étape se situent sur un itinéraire de randonnée reconnu (sentier de randonnée à moins de 2 km, circuit cyclo/VTT/équestre à moins de 3 à 5 km…)."
+          "description": "Le gîte d'étape est un mode d’hébergement collectif à la nuitée conçu pour accueillir des randonneurs, des cyclotouristes ou des cavaliers. Il est accessible en voiture et reste ouvert toute l’année. En principe, les gîtes d’étape se situent sur un itinéraire de randonnée reconnu (sentier de randonnée à moins de 2 km, circuit cyclo/VTT/équestre à moins de 3 à 5 km…).",
+          "x-ign-parentValues": [
+            "Hébergement de loisirs"
+          ]
         },
         {
           "const": "Gîte équestre",
           "title": "Gîte équestre",
-          "description": "Les relais équestres ou gîtes équestres se trouvent généralement à proximité des itinéraires de randonnée équestre. Cavaliers et chevaux y trouvent hébergement."
+          "description": "Les relais équestres ou gîtes équestres se trouvent généralement à proximité des itinéraires de randonnée équestre. Cavaliers et chevaux y trouvent hébergement.",
+          "x-ign-parentValues": [
+            "Hébergement de loisirs"
+          ]
         },
         {
           "const": "Gravière",
           "title": "Gravière",
-          "description": "Gravière"
+          "description": "Gravière",
+          "x-ign-parentValues": [
+            "Carrière"
+          ]
         },
         {
           "const": "Groupement de coopération sanitaire",
           "title": "Groupement de coopération sanitaire",
-          "description": "Un groupement de coopération sanitaire est une personne morale regroupant plusieurs établissements hospitaliers."
+          "description": "Un groupement de coopération sanitaire est une personne morale regroupant plusieurs établissements hospitaliers.",
+          "x-ign-parentValues": [
+            "Etablissement hospitalier"
+          ]
         },
         {
           "const": "Groupement d'hélicoptères de la sécurité civile",
           "title": "Groupement d'hélicoptères de la sécurité civile",
-          "description": "Base d'envol d'un groupement d'hélicoptères de la sécurité civile."
+          "description": "Base d'envol d'un groupement d'hélicoptères de la sécurité civile.",
+          "x-ign-parentValues": [
+            "Gendarmerie"
+          ]
         },
         {
           "const": "Groupe scolaire",
           "title": "Groupe scolaire",
-          "description": "Le groupe scolaire est composé de deux établissements, maternelle et élémentaire, chacun dirigé par un chef d’établissement. Il est souvent composé de plusieurs bâtiments avec des infrastructures communes."
+          "description": "Le groupe scolaire est composé de deux établissements, maternelle et élémentaire, chacun dirigé par un chef d’établissement. Il est souvent composé de plusieurs bâtiments avec des infrastructures communes.",
+          "x-ign-parentValues": [
+            "Enseignement primaire"
+          ]
         },
         {
           "const": "Gymnase",
@@ -2455,22 +3363,34 @@
             "Gymnase (toponyme)",
             "Gymnase polyvalent (toponyme)",
             "Complexe sportif évolutif couvert (COSEC)"
+          ],
+          "x-ign-parentValues": [
+            "Complexe sportif couvert"
           ]
         },
         {
           "const": "Halle",
           "title": "Halle",
-          "description": "Marché couvert avec une architecture en halle."
+          "description": "Marché couvert avec une architecture en halle.",
+          "x-ign-parentValues": [
+            "Marché"
+          ]
         },
         {
           "const": "Haras national",
           "title": "Haras national",
-          "description": "Haras national. Les Haras nationaux sont des anciens établissements publics administratifs français. La plupart sont désormais devenus des pôles patrimoniaux, culturels et touristiques lié au cheval."
+          "description": "Haras national. Les Haras nationaux sont des anciens établissements publics administratifs français. La plupart sont désormais devenus des pôles patrimoniaux, culturels et touristiques lié au cheval.",
+          "x-ign-parentValues": [
+            "Haras"
+          ]
         },
         {
           "const": "Hôpital militaire",
           "title": "Hôpital militaire",
-          "description": "Hôpital d'instruction des armées, dépendant du ministère des armées."
+          "description": "Hôpital d'instruction des armées, dépendant du ministère des armées.",
+          "x-ign-parentValues": [
+            "Hôpital"
+          ]
         },
         {
           "const": "Hôpital spécialisé",
@@ -2479,37 +3399,58 @@
           "x-ign-representedFeatures": [
             "Hôpital psychiatrique",
             "Centre hospitalier spécialisé pour la lutte des maladies mentales"
+          ],
+          "x-ign-parentValues": [
+            "Hôpital"
           ]
         },
         {
           "const": "Hôtel de département annexe",
           "title": "Hôtel de département annexe",
-          "description": "Hôtel de département annexe"
+          "description": "Hôtel de département annexe",
+          "x-ign-parentValues": [
+            "Hôtel de département"
+          ]
         },
         {
           "const": "Hôtel de région annexe",
           "title": "Hôtel de région annexe",
-          "description": "Hôtel de région annexe"
+          "description": "Hôtel de région annexe",
+          "x-ign-parentValues": [
+            "Hôtel de région"
+          ]
         },
         {
           "const": "Hôtel de ville",
           "title": "Hôtel de ville",
-          "description": "Hôtel de ville, bâtiment principal ou emblématique accueillant généralement une partie des services municipaux d'une commune."
+          "description": "Hôtel de ville, bâtiment principal ou emblématique accueillant généralement une partie des services municipaux d'une commune.",
+          "x-ign-parentValues": [
+            "Mairie"
+          ]
         },
         {
           "const": "Hydrospeed",
           "title": "Hydrospeed",
-          "description": "Sport d'eaux vives qui consiste à descendre des sections de rivière comportant des rapides en l’hydrospeed (planche en forme de coque en mousse ou en plastique, protégeant les bras)."
+          "description": "Sport d'eaux vives qui consiste à descendre des sections de rivière comportant des rapides en l’hydrospeed (planche en forme de coque en mousse ou en plastique, protégeant les bras).",
+          "x-ign-parentValues": [
+            "Sports en eaux vives"
+          ]
         },
         {
           "const": "Imprimerie",
           "title": "Imprimerie",
-          "description": "Imprimerie"
+          "description": "Imprimerie",
+          "x-ign-parentValues": [
+            "Usine"
+          ]
         },
         {
           "const": "Institution européenne",
           "title": "Institution européenne",
-          "description": "Bâtiment ou ensemble de bâtiments abritant une institution dépendante de l'Union européenne."
+          "description": "Bâtiment ou ensemble de bâtiments abritant une institution dépendante de l'Union européenne.",
+          "x-ign-parentValues": [
+            "Etablissement extraterritorial"
+          ]
         },
         {
           "const": "Institution internationale",
@@ -2521,127 +3462,202 @@
             "Comité international de Croix-Rouge",
             "Ordre de Malte",
             "Pavillon de Breteuil à Saint-Cloud"
+          ],
+          "x-ign-parentValues": [
+            "Etablissement extraterritorial"
           ]
         },
         {
           "const": "Institut médico-éducatif",
           "title": "Institut médico-éducatif",
-          "description": "Ces établissements accueillent des enfants et adolescents déficients intellectuels quel que soit le degré de leur déficience. Ils ont tendance à remplacer les anciens Instituts Médico-Pédagogiques (IMP), les Institut Médico-Professionnels (IMPro), les Instituts Thérapeutiques Educatifs et Pédagogiques (ITEP) qui sont eux-mêm les anciens Instituts de Rééducation (IR) ou Instituts de Rééducation Psychothérapeutique (IRP)."
+          "description": "Ces établissements accueillent des enfants et adolescents déficients intellectuels quel que soit le degré de leur déficience. Ils ont tendance à remplacer les anciens Instituts Médico-Pédagogiques (IMP), les Institut Médico-Professionnels (IMPro), les Instituts Thérapeutiques Educatifs et Pédagogiques (ITEP) qui sont eux-mêm les anciens Instituts de Rééducation (IR) ou Instituts de Rééducation Psychothérapeutique (IRP).",
+          "x-ign-parentValues": [
+            "Structure d'accueil pour personnes handicapées"
+          ]
         },
         {
           "const": "Institut pour déficients sensoriels",
           "title": "Institut pour déficients sensoriels",
-          "description": "Établissement de soins et d'éducation spécialisés pour déficients sensoriels (auditifs et visuels) et enfants porteurs de troubles spécifiques du langage."
+          "description": "Établissement de soins et d'éducation spécialisés pour déficients sensoriels (auditifs et visuels) et enfants porteurs de troubles spécifiques du langage.",
+          "x-ign-parentValues": [
+            "Structure d'accueil pour personnes handicapées"
+          ]
         },
         {
           "const": "Institut thérapeutique éducatif et pédagogique",
           "title": "Institut thérapeutique éducatif et pédagogique",
-          "description": "Structure médico-sociale accueillant des enfants et adolescents présentant des difficultés psychologiques perturbant la socialisation et l'accès aux apprentissages."
+          "description": "Structure médico-sociale accueillant des enfants et adolescents présentant des difficultés psychologiques perturbant la socialisation et l'accès aux apprentissages.",
+          "x-ign-parentValues": [
+            "Structure d'accueil pour personnes handicapées"
+          ]
         },
         {
           "const": "Institut universitaire de technologie",
           "title": "Institut universitaire de technologie",
-          "description": "Institut interne d’une université qui dispense en formation initiale et continue un enseignement supérieur intermédiaire entre celui de technicien et d'ingénieur."
+          "description": "Institut interne d’une université qui dispense en formation initiale et continue un enseignement supérieur intermédiaire entre celui de technicien et d'ingénieur.",
+          "x-ign-parentValues": [
+            "Université"
+          ]
         },
         {
           "const": "Institut universitaire professionnalisé",
           "title": "Institut universitaire professionnalisé",
-          "description": "Composante d'une université qui assure une formation à caractère technologique et professionnel. Les IUP sont souvent devenus des master."
+          "description": "Composante d'une université qui assure une formation à caractère technologique et professionnel. Les IUP sont souvent devenus des master.",
+          "x-ign-parentValues": [
+            "Université"
+          ]
         },
         {
           "const": "Jardin botanique",
           "title": "Jardin botanique",
-          "description": "Jardin botanique"
+          "description": "Jardin botanique",
+          "x-ign-parentValues": [
+            "Espace public"
+          ]
         },
         {
           "const": "Jardin du souvenir",
           "title": "Jardin du souvenir",
-          "description": "Jardin du souvenir"
+          "description": "Jardin du souvenir",
+          "x-ign-parentValues": [
+            "Tombeau"
+          ]
         },
         {
           "const": "Jardin public",
           "title": "Jardin public",
-          "description": "Espace vert aménagé à caractère de loisir accessible au public, souvent plus petit qu’un parc, avec des compositions végétales élaborées (fleurs, arbustes, allées organisées), pouvant inclure des éléments d’agrément (bassin, fontaine, terrasse, statue, …). Moins vaste, moins feuillu et plus structuré que le parc, le jardin public tient une position intermédiaire entre le parc et le square, qui, lui, n'est qu'une place plantée d'herbe, de fleurs, d'arbustes et de quelques arbres."
+          "description": "Espace vert aménagé à caractère de loisir accessible au public, souvent plus petit qu’un parc, avec des compositions végétales élaborées (fleurs, arbustes, allées organisées), pouvant inclure des éléments d’agrément (bassin, fontaine, terrasse, statue, …). Moins vaste, moins feuillu et plus structuré que le parc, le jardin public tient une position intermédiaire entre le parc et le square, qui, lui, n'est qu'une place plantée d'herbe, de fleurs, d'arbustes et de quelques arbres.",
+          "x-ign-parentValues": [
+            "Espace public"
+          ]
         },
         {
           "const": "Jardins familiaux",
           "title": "Jardins familiaux",
-          "description": "Les jardins familiaux ou jardins ouvriers constituent des terrains divisés en parcelles, affectées par les collectivités territoriales ou par les associations de jardins familiaux à des particuliers y pratiquant le jardinage pour leurs propres besoins et ceux de leur famille, à l'exclusion de tout usage commercial."
+          "description": "Les jardins familiaux ou jardins ouvriers constituent des terrains divisés en parcelles, affectées par les collectivités territoriales ou par les associations de jardins familiaux à des particuliers y pratiquant le jardinage pour leurs propres besoins et ceux de leur famille, à l'exclusion de tout usage commercial.",
+          "x-ign-parentValues": [
+            "Espace public"
+          ]
         },
         {
           "const": "Kiosque",
           "title": "Kiosque",
-          "description": "Kiosque"
+          "description": "Kiosque",
+          "x-ign-parentValues": [
+            "Construction"
+          ]
         },
         {
           "const": "Laboratoire",
           "title": "Laboratoire",
-          "description": "Laboratoire"
+          "description": "Laboratoire",
+          "x-ign-parentValues": [
+            "Science"
+          ]
         },
         {
           "const": "Laiterie",
           "title": "Laiterie",
-          "description": "Usine de production de lait et de produits laitiers."
+          "description": "Usine de production de lait et de produits laitiers.",
+          "x-ign-parentValues": [
+            "Usine"
+          ]
         },
         {
           "const": "Lycée agricole",
           "title": "Lycée agricole",
-          "description": "Lycée agricole"
+          "description": "Lycée agricole",
+          "x-ign-parentValues": [
+            "Lycée"
+          ]
         },
         {
           "const": "Lycée professionnel",
           "title": "Lycée professionnel",
-          "description": "Lycée professionnel"
+          "description": "Lycée professionnel",
+          "x-ign-parentValues": [
+            "Lycée"
+          ]
         },
         {
           "const": "Mairie annexe",
           "title": "Mairie annexe",
-          "description": "Mairie annexe d'une commune de plein droit."
+          "description": "Mairie annexe d'une commune de plein droit.",
+          "x-ign-parentValues": [
+            "Mairie"
+          ]
         },
         {
           "const": "Mairie d'arrondissement",
           "title": "Mairie d'arrondissement",
-          "description": "Mairie d'arrondissement"
+          "description": "Mairie d'arrondissement",
+          "x-ign-parentValues": [
+            "Mairie"
+          ]
         },
         {
           "const": "Mairie de commune associée ou déléguée",
           "title": "Mairie de commune associée ou déléguée",
-          "description": "Mairie de commune associée ou déléguée."
+          "description": "Mairie de commune associée ou déléguée.",
+          "x-ign-parentValues": [
+            "Mairie"
+          ]
         },
         {
           "const": "Maison centrale",
           "title": "Maison centrale",
-          "description": "Établissement pénitentiaire prenant en charge les détenus condamnés à de longues peines et accueillant également les détenus les plus difficiles, ou ceux dont on estime qu'ils ont peu de chances de réinsertion sociale."
+          "description": "Établissement pénitentiaire prenant en charge les détenus condamnés à de longues peines et accueillant également les détenus les plus difficiles, ou ceux dont on estime qu'ils ont peu de chances de réinsertion sociale.",
+          "x-ign-parentValues": [
+            "Etablissement pénitentiaire"
+          ]
         },
         {
           "const": "Maison d'arrêt",
           "title": "Maison d'arrêt",
-          "description": "Établissement pénitentiaire où sont détenus les prévenus en attente de jugement, les condamnés à de courtes peines (inférieures à deux ans) ou les condamnés en attente d’affectation dans un établissement pour peines."
+          "description": "Établissement pénitentiaire où sont détenus les prévenus en attente de jugement, les condamnés à de courtes peines (inférieures à deux ans) ou les condamnés en attente d’affectation dans un établissement pour peines.",
+          "x-ign-parentValues": [
+            "Etablissement pénitentiaire"
+          ]
         },
         {
           "const": "Maison de justice et du droit",
           "title": "Maison de justice et du droit",
-          "description": "Établissement de quartier de grandes agglomérations assurant une présence judiciaire de proximité qui permet de concourir à la prévention de la délinquance et à l’aide aux victimes, de garantir aux citoyens un accès au droit, et de favoriser les modes alternatifs de règlement des litiges du quotidien."
+          "description": "Établissement de quartier de grandes agglomérations assurant une présence judiciaire de proximité qui permet de concourir à la prévention de la délinquance et à l’aide aux victimes, de garantir aux citoyens un accès au droit, et de favoriser les modes alternatifs de règlement des litiges du quotidien.",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Maison de la réserve",
           "title": "Maison de la réserve",
-          "description": "Maison d'accueil d'une réserve naturelle."
+          "description": "Maison d'accueil d'une réserve naturelle.",
+          "x-ign-parentValues": [
+            "Maison du parc"
+          ]
         },
         {
           "const": "Maison de l'Etat",
           "title": "Maison de l'Etat",
-          "description": "Créées dans le cadre de la loi NOTRe, les Maisons de l’État permettent une rationalisation et une meilleure visibilité de la présence de l’État dans des territoires ruraux, urbains ou périurbains, reposant sur le principe de mutualisation des locaux et de certaines fonctions support."
+          "description": "Créées dans le cadre de la loi NOTRe, les Maisons de l’État permettent une rationalisation et une meilleure visibilité de la présence de l’État dans des territoires ruraux, urbains ou périurbains, reposant sur le principe de mutualisation des locaux et de certaines fonctions support.",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Maison d'enfants à caractère social",
           "title": "Maison d'enfants à caractère social",
-          "description": "Établissement social ou médico-social dédié à l'accueil temporaire d'enfants en difficulté."
+          "description": "Établissement social ou médico-social dédié à l'accueil temporaire d'enfants en difficulté.",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Maison départementale des personnes handicapées",
           "title": "Maison départementale des personnes handicapées",
-          "description": "Établissement à la structure de GIP (Groupement d’intérêt public) présent dans chaque département français et dont les missions couvrent l’accueil et de l’accompagnement des personnes handicapées et de leurs proches, mais aussi la sensibilisation au handicap."
+          "description": "Établissement à la structure de GIP (Groupement d’intérêt public) présent dans chaque département français et dont les missions couvrent l’accueil et de l’accompagnement des personnes handicapées et de leurs proches, mais aussi la sensibilisation au handicap.",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Maison de quartier",
@@ -2652,167 +3668,266 @@
             "Maison du Peuple",
             "Foyer Socio-Culturel",
             "MJC"
+          ],
+          "x-ign-parentValues": [
+            "Salle de spectacle ou conférence"
           ]
         },
         {
           "const": "Maison de santé pour maladies mentales",
           "title": "Maison de santé pour maladies mentales",
-          "description": "Les Maison de santé pour maladies mentales (MSMM) sont une forme d'établissement psychiatrique sanitaire non sectorisé, ayant pour vocation d'offrir un soin et un accueil pour des périodes de moyen séjour."
+          "description": "Les Maison de santé pour maladies mentales (MSMM) sont une forme d'établissement psychiatrique sanitaire non sectorisé, ayant pour vocation d'offrir un soin et un accueil pour des périodes de moyen séjour.",
+          "x-ign-parentValues": [
+            "Etablissement hospitalier"
+          ]
         },
         {
           "const": "Maison des associations",
           "title": "Maison des associations",
-          "description": "Maison des associations"
+          "description": "Maison des associations",
+          "x-ign-parentValues": [
+            "Salle de spectacle ou conférence"
+          ]
         },
         {
           "const": "Maison de site",
           "title": "Maison de site",
-          "description": "Maisons de grand site ou centre d’interprétation de la nature ou du paysage d’importance régionale."
+          "description": "Maisons de grand site ou centre d’interprétation de la nature ou du paysage d’importance régionale.",
+          "x-ign-parentValues": [
+            "Maison du parc"
+          ]
         },
         {
           "const": "Maison du parc national",
           "title": "Maison du parc national",
-          "description": "Maison du parc national"
+          "description": "Maison du parc national",
+          "x-ign-parentValues": [
+            "Maison du parc"
+          ]
         },
         {
           "const": "Maison du parc naturel marin",
           "title": "Maison du parc naturel marin",
-          "description": "Maison du parc naturel marin"
+          "description": "Maison du parc naturel marin",
+          "x-ign-parentValues": [
+            "Maison du parc"
+          ]
         },
         {
           "const": "Maison du parc naturel régional",
           "title": "Maison du parc naturel régional",
-          "description": "Maison du parc naturel régional"
+          "description": "Maison du parc naturel régional",
+          "x-ign-parentValues": [
+            "Maison du parc"
+          ]
         },
         {
           "const": "Marché d'intérêt national",
           "title": "Marché d'intérêt national",
-          "description": "Marché d'intérêt national. Il s'agit de marchés de gros auquel les pouvoirs publics ont accordé un statut particulier."
+          "description": "Marché d'intérêt national. Il s'agit de marchés de gros auquel les pouvoirs publics ont accordé un statut particulier.",
+          "x-ign-parentValues": [
+            "Marché"
+          ]
         },
         {
           "const": "Marché d'intérêt régional",
           "title": "Marché d'intérêt régional",
-          "description": "Marché d'intérêt régional"
+          "description": "Marché d'intérêt régional",
+          "x-ign-parentValues": [
+            "Marché"
+          ]
         },
         {
           "const": "Marégraphe",
           "title": "Marégraphe",
-          "description": "Bâtiment abritant un marégraphe."
+          "description": "Bâtiment abritant un marégraphe.",
+          "x-ign-parentValues": [
+            "Science"
+          ]
         },
         {
           "const": "Médiathèque",
           "title": "Médiathèque",
-          "description": "Médiathèque"
+          "description": "Médiathèque",
+          "x-ign-parentValues": [
+            "Centre de documentation"
+          ]
         },
         {
           "const": "Mémorial",
           "title": "Mémorial",
-          "description": "Mémorial"
+          "description": "Mémorial",
+          "x-ign-parentValues": [
+            "Monument"
+          ]
         },
         {
           "const": "Menhir",
           "title": "Menhir",
-          "description": "Pierre allongée dressée verticalement."
+          "description": "Pierre allongée dressée verticalement.",
+          "x-ign-parentValues": [
+            "Mégalithe"
+          ]
         },
         {
           "const": "Menuiserie",
           "title": "Menuiserie",
-          "description": "Menuiserie"
+          "description": "Menuiserie",
+          "x-ign-parentValues": [
+            "Usine"
+          ]
         },
         {
           "const": "Mine souterraine",
           "title": "Mine souterraine",
-          "description": "Mine souterraine"
+          "description": "Mine souterraine",
+          "x-ign-parentValues": [
+            "Mine"
+          ]
         },
         {
           "const": "Mini-golf",
           "title": "Mini-golf",
-          "description": "Mini-golf, version miniature du jeu de golf."
+          "description": "Mini-golf, version miniature du jeu de golf.",
+          "x-ign-parentValues": [
+            "Golf"
+          ]
         },
         {
           "const": "Minoterie",
           "title": "Minoterie",
-          "description": "Minoterie"
+          "description": "Minoterie",
+          "x-ign-parentValues": [
+            "Usine"
+          ]
         },
         {
           "const": "Mission locale",
           "title": "Mission locale",
-          "description": "Missions locales pour l'insertion professionnelle et sociale des jeunes. Les missions locales sont des organismes publics de statut associatif chargés d’aider les citoyens de 16 à 25 ans dans leur insertion professionnelle et sociale."
+          "description": "Missions locales pour l'insertion professionnelle et sociale des jeunes. Les missions locales sont des organismes publics de statut associatif chargés d’aider les citoyens de 16 à 25 ans dans leur insertion professionnelle et sociale.",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Monastère",
           "title": "Monastère",
-          "description": "Ensemble de bâtiments où habite une communauté de moines et moniales. Les monastères des ordres militaires du Moyen-Âge sont appelés commanderie. On parle de couvent pour les monastères franciscains et dominicains. On parle d’abbaye ou de prieuré pour les monastères bénédictins ou de prémontrés (ordre des chanoines de Prémontré)."
+          "description": "Ensemble de bâtiments où habite une communauté de moines et moniales. Les monastères des ordres militaires du Moyen-Âge sont appelés commanderie. On parle de couvent pour les monastères franciscains et dominicains. On parle d’abbaye ou de prieuré pour les monastères bénédictins ou de prémontrés (ordre des chanoines de Prémontré).",
+          "x-ign-parentValues": [
+            "Culte chrétien"
+          ]
         },
         {
           "const": "Monument aux morts",
           "title": "Monument aux morts",
-          "description": "Monument aux morts"
+          "description": "Monument aux morts",
+          "x-ign-parentValues": [
+            "Monument"
+          ]
         },
         {
           "const": "Mosquée",
           "title": "Mosquée",
-          "description": "Lieu voué à la célébration du culte musulman."
+          "description": "Lieu voué à la célébration du culte musulman.",
+          "x-ign-parentValues": [
+            "Culte musulman"
+          ]
         },
         {
           "const": "Motte castrale",
           "title": "Motte castrale",
-          "description": "Fortifications de terre, généralement médiévales, composées d'un rehaussement important de terre rapportée de forme circulaire, appelé tertre."
+          "description": "Fortifications de terre, généralement médiévales, composées d'un rehaussement important de terre rapportée de forme circulaire, appelé tertre.",
+          "x-ign-parentValues": [
+            "Vestige archéologique"
+          ]
         },
         {
           "const": "Motte féodale",
           "title": "Motte féodale",
-          "description": "Construction visant à défendre une terre au début du Moyen-Âge. Il s'agit d'une tour de guêt entourée d'une palissade et construite en hauteur sur une motte de terre, elle-même protégée par un fossé. La motte féodale est l'ancêtre du château fort."
+          "description": "Construction visant à défendre une terre au début du Moyen-Âge. Il s'agit d'une tour de guêt entourée d'une palissade et construite en hauteur sur une motte de terre, elle-même protégée par un fossé. La motte féodale est l'ancêtre du château fort.",
+          "x-ign-parentValues": [
+            "Vestige archéologique"
+          ]
         },
         {
           "const": "Moulin à vent",
           "title": "Moulin à vent",
-          "description": "Moulin à vent"
+          "description": "Moulin à vent",
+          "x-ign-parentValues": [
+            "Construction"
+          ]
         },
         {
           "const": "Mutualité sociale agricole",
           "title": "Mutualité sociale agricole",
-          "description": "Établissement abritant la MSA, régime de protection sociale obligatoire des personnes salariées et non salariées des professions agricoles"
+          "description": "Établissement abritant la MSA, régime de protection sociale obligatoire des personnes salariées et non salariées des professions agricoles",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Observatoire",
           "title": "Observatoire",
-          "description": "Établissement scientifique destiné à l'astronomie et à l'observation du ciel."
+          "description": "Établissement scientifique destiné à l'astronomie et à l'observation du ciel.",
+          "x-ign-parentValues": [
+            "Science"
+          ]
         },
         {
           "const": "Observatoire ornithologique",
           "title": "Observatoire ornithologique",
-          "description": "Observatoire destiné notamment à l'observation de l'avifaune."
+          "description": "Observatoire destiné notamment à l'observation de l'avifaune.",
+          "x-ign-parentValues": [
+            "Point de vue"
+          ]
         },
         {
           "const": "Opéra",
           "title": "Opéra",
-          "description": "Édifice comprenant une salle de spectacle de grande taille aux caractéristiques acoustiques soignées où sont jouées des représentations lyriques : opéras, ballets..."
+          "description": "Édifice comprenant une salle de spectacle de grande taille aux caractéristiques acoustiques soignées où sont jouées des représentations lyriques : opéras, ballets...",
+          "x-ign-parentValues": [
+            "Salle de spectacle ou conférence"
+          ]
         },
         {
           "const": "Oppidum",
           "title": "Oppidum",
-          "description": "Lieu élevé, généralement situé sur une colline ou sur un plateau, dont les défenses naturelles ont été renforcées par la main de l'homme. Il se caractérise par des murs de terre et de pierres, renforcés par des traverses de bois assemblées perpendiculairement."
+          "description": "Lieu élevé, généralement situé sur une colline ou sur un plateau, dont les défenses naturelles ont été renforcées par la main de l'homme. Il se caractérise par des murs de terre et de pierres, renforcés par des traverses de bois assemblées perpendiculairement.",
+          "x-ign-parentValues": [
+            "Vestige archéologique"
+          ]
         },
         {
           "const": "Oratoire",
           "title": "Oratoire",
-          "description": "Petit monument (chapelle) voué au culte d'un saint."
+          "description": "Petit monument (chapelle) voué au culte d'un saint.",
+          "x-ign-parentValues": [
+            "Culte chrétien"
+          ]
         },
         {
           "const": "Ossuaire",
           "title": "Ossuaire",
-          "description": "Ossuaire"
+          "description": "Ossuaire",
+          "x-ign-parentValues": [
+            "Tombeau"
+          ]
         },
         {
           "const": "Palais des congrès",
           "title": "Palais des congrès",
-          "description": "Palais des congrès"
+          "description": "Palais des congrès",
+          "x-ign-parentValues": [
+            "Parc des expositions"
+          ]
         },
         {
           "const": "Papeterie",
           "title": "Papeterie",
-          "description": "Papeterie"
+          "description": "Papeterie",
+          "x-ign-parentValues": [
+            "Usine"
+          ]
         },
         {
           "const": "Parc",
@@ -2822,221 +3937,353 @@
             "Parc communal",
             "Parc départemental",
             "Parc intercommunal interdépartemental"
+          ],
+          "x-ign-parentValues": [
+            "Espace public"
           ]
         },
         {
           "const": "Parc animalier",
           "title": "Parc animalier",
-          "description": "Parc animalier"
+          "description": "Parc animalier",
+          "x-ign-parentValues": [
+            "Parc zoologique"
+          ]
         },
         {
           "const": "Parc d'activités tertiaires",
           "title": "Parc d'activités tertiaires",
-          "description": "Parc d'activités tertiaires"
+          "description": "Parc d'activités tertiaires",
+          "x-ign-parentValues": [
+            "Zone industrielle"
+          ]
         },
         {
           "const": "Parc d'attractions",
           "title": "Parc d'attractions",
-          "description": "Parc d'attractions"
+          "description": "Parc d'attractions",
+          "x-ign-parentValues": [
+            "Parc de loisirs"
+          ]
         },
         {
           "const": "Parc éolien",
           "title": "Parc éolien",
-          "description": "Parc éolien"
+          "description": "Parc éolien",
+          "x-ign-parentValues": [
+            "Centrale électrique"
+          ]
         },
         {
           "const": "Parc résidentiel de loisirs",
           "title": "Parc résidentiel de loisirs",
-          "description": "Terrain accueillant uniquement des habitations légères de loisirs (cabane, chalet, bungalow), des résidences mobiles de loisirs (mobil-homes, camping-car) et des caravanes."
+          "description": "Terrain accueillant uniquement des habitations légères de loisirs (cabane, chalet, bungalow), des résidences mobiles de loisirs (mobil-homes, camping-car) et des caravanes.",
+          "x-ign-parentValues": [
+            "Camping"
+          ]
         },
         {
           "const": "Parvis",
           "title": "Parvis",
-          "description": "Parvis remarquable nommé. Un parvis est une place sis devant un bâtiments particuliers, le plus souvent un édifice religieux, mais pas uniquement."
+          "description": "Parvis remarquable nommé. Un parvis est une place sis devant un bâtiments particuliers, le plus souvent un édifice religieux, mais pas uniquement.",
+          "x-ign-parentValues": [
+            "Espace public"
+          ]
         },
         {
           "const": "Pêcherie",
           "title": "Pêcherie",
-          "description": "Pêcherie"
+          "description": "Pêcherie",
+          "x-ign-parentValues": [
+            "Aquaculture"
+          ]
         },
         {
           "const": "Pelote basque",
           "title": "Pelote basque",
-          "description": "Terrain de pelote basque extérieur nommé"
+          "description": "Terrain de pelote basque extérieur nommé",
+          "x-ign-parentValues": [
+            "Autre équipement sportif"
+          ]
         },
         {
           "const": "Pente école",
           "title": "Pente école",
-          "description": "Pente-école répertoriée à la Fédération Française de Vol Libre."
+          "description": "Pente-école répertoriée à la Fédération Française de Vol Libre.",
+          "x-ign-parentValues": [
+            "Site de vol libre"
+          ]
         },
         {
           "const": "Pépinière",
           "title": "Pépinière",
-          "description": "Pépinière"
+          "description": "Pépinière",
+          "x-ign-parentValues": [
+            "Divers agricole"
+          ]
         },
         {
           "const": "Pigeonnier",
           "title": "Pigeonnier",
-          "description": "Pigeonnier"
+          "description": "Pigeonnier",
+          "x-ign-parentValues": [
+            "Construction"
+          ]
         },
         {
           "const": "Piste de bicross",
           "title": "Piste de bicross",
-          "description": "La piste de bicross est un équipement destiné à la pratique du BMX."
+          "description": "La piste de bicross est un équipement destiné à la pratique du BMX.",
+          "x-ign-parentValues": [
+            "Equipement de cyclisme"
+          ]
         },
         {
           "const": "Piste de ski",
           "title": "Piste de ski",
-          "description": "Piste de ski."
+          "description": "Piste de ski.",
+          "x-ign-parentValues": [
+            "Site skiable"
+          ]
         },
         {
           "const": "Place",
           "title": "Place",
-          "description": "Place"
+          "description": "Place",
+          "x-ign-parentValues": [
+            "Espace public"
+          ]
         },
         {
           "const": "Plage concédée",
           "title": "Plage concédée",
-          "description": "Plage concédée, encadrée par un décret d'application de la loi littoral, régie par des règles d’occupation qui veillent à la fois au libre accès des plages, à la protection du patrimoine naturel et des paysages et au renforcement de l’attractivité."
+          "description": "Plage concédée, encadrée par un décret d'application de la loi littoral, régie par des règles d’occupation qui veillent à la fois au libre accès des plages, à la protection du patrimoine naturel et des paysages et au renforcement de l’attractivité.",
+          "x-ign-parentValues": [
+            "Aire de détente"
+          ]
         },
         {
           "const": "Planche à voile",
           "title": "Planche à voile",
-          "description": "Sport de glisse pratiqué sur une étendue d'eau à l'aide d'une flotteur (planche) muni d'une voile."
+          "description": "Sport de glisse pratiqué sur une étendue d'eau à l'aide d'une flotteur (planche) muni d'une voile.",
+          "x-ign-parentValues": [
+            "Sports nautiques"
+          ]
         },
         {
           "const": "Plate-forme de compostage",
           "title": "Plate-forme de compostage",
-          "description": "Plate-forme de compostage"
+          "description": "Plate-forme de compostage",
+          "x-ign-parentValues": [
+            "Déchèterie"
+          ]
         },
         {
           "const": "Plate-forme de treuil",
           "title": "Plate-forme de treuil",
-          "description": "Zone permettant le décollage de parapente en plaine, à l'aide d'un treuil."
+          "description": "Zone permettant le décollage de parapente en plaine, à l'aide d'un treuil.",
+          "x-ign-parentValues": [
+            "Site de vol libre"
+          ]
         },
         {
           "const": "Plongée sous-marine",
           "title": "Plongée sous-marine",
-          "description": "Sport qui consiste à s'immerger sous la surface de l'eau, équipé d'un matériel comme un masque et un tuba, ou des bouteilles d'oxygène permettant une plus grande autonomie de plongée."
+          "description": "Sport qui consiste à s'immerger sous la surface de l'eau, équipé d'un matériel comme un masque et un tuba, ou des bouteilles d'oxygène permettant une plus grande autonomie de plongée.",
+          "x-ign-parentValues": [
+            "Sports nautiques"
+          ]
         },
         {
           "const": "Point d'information famille",
           "title": "Point d'information famille",
-          "description": "Lieu d'information et d'orientation des familles. On y informe et conseille dans tous les domaines ayant trait à la famille, de la naissance à la prise en charge des ascendants."
+          "description": "Lieu d'information et d'orientation des familles. On y informe et conseille dans tous les domaines ayant trait à la famille, de la naissance à la prise en charge des ascendants.",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Point d'information jeunesse",
           "title": "Point d'information jeunesse",
-          "description": "Espace d'accueil et d'information où les jeunes ont accès à une information complète, pratique et actualisée dans tous les domaines."
+          "description": "Espace d'accueil et d'information où les jeunes ont accès à une information complète, pratique et actualisée dans tous les domaines.",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Point d'information touristique",
           "title": "Point d'information touristique",
-          "description": "Point d'information touristique saisonnier ou pas, antenne saisonnière d’un office de tourisme (près d’un lac, dans un hameau…), syndicat d'initiative"
+          "description": "Point d'information touristique saisonnier ou pas, antenne saisonnière d’un office de tourisme (près d’un lac, dans un hameau…), syndicat d'initiative",
+          "x-ign-parentValues": [
+            "Office de tourisme"
+          ]
         },
         {
           "const": "Police d'autoroute",
           "title": "Police d'autoroute",
-          "description": "Brigade de police d'autoroute, composé, d'officiers de statut civil."
+          "description": "Brigade de police d'autoroute, composé, d'officiers de statut civil.",
+          "x-ign-parentValues": [
+            "Police"
+          ]
         },
         {
           "const": "Police municipale",
           "title": "Police municipale",
-          "description": "Police municipale."
+          "description": "Police municipale.",
+          "x-ign-parentValues": [
+            "Police"
+          ]
         },
         {
           "const": "Pont génois",
-          "title": "Pont génois"
+          "title": "Pont génois",
+          "x-ign-parentValues": [
+            "Vestige archéologique"
+          ]
         },
         {
           "const": "Pont romain",
           "title": "Pont romain",
-          "description": "Pont romain"
+          "description": "Pont romain",
+          "x-ign-parentValues": [
+            "Vestige archéologique"
+          ]
         },
         {
           "const": "Porte",
           "title": "Porte",
-          "description": "Porte remarquable (entrée de ville...)"
+          "description": "Porte remarquable (entrée de ville...)",
+          "x-ign-parentValues": [
+            "Construction"
+          ]
         },
         {
           "const": "Poste de gaz",
           "title": "Poste de gaz",
-          "description": "Poste de gaz"
+          "description": "Poste de gaz",
+          "x-ign-parentValues": [
+            "Divers industriel"
+          ]
         },
         {
           "const": "Poste de pompage d'hydrocarbures",
           "title": "Poste de pompage d'hydrocarbures",
-          "description": "Poste de pompage d'hydrocarbures"
+          "description": "Poste de pompage d'hydrocarbures",
+          "x-ign-parentValues": [
+            "Divers industriel"
+          ]
         },
         {
           "const": "Poste saisonnier de gendarmerie",
           "title": "Poste saisonnier de gendarmerie",
-          "description": "Poste de gendarmerie ouvert certaines périodes de l'année."
+          "description": "Poste de gendarmerie ouvert certaines périodes de l'année.",
+          "x-ign-parentValues": [
+            "Gendarmerie"
+          ]
         },
         {
           "const": "Practice",
           "title": "Practice",
-          "description": "Terrain d'entrainement au golf."
+          "description": "Terrain d'entrainement au golf.",
+          "x-ign-parentValues": [
+            "Golf"
+          ]
         },
         {
           "const": "Préfecture de département",
           "title": "Préfecture de département",
-          "description": "Préfecture de département"
+          "description": "Préfecture de département",
+          "x-ign-parentValues": [
+            "Préfecture"
+          ]
         },
         {
           "const": "Préfecture de département annexe",
           "title": "Préfecture de département annexe",
-          "description": "Préfecture de département annexe"
+          "description": "Préfecture de département annexe",
+          "x-ign-parentValues": [
+            "Préfecture"
+          ]
         },
         {
           "const": "Préfecture de police",
           "title": "Préfecture de police",
-          "description": "Préfecture de police"
+          "description": "Préfecture de police",
+          "x-ign-parentValues": [
+            "Préfecture"
+          ]
         },
         {
           "const": "Préfecture maritime",
           "title": "Préfecture maritime",
-          "description": "Préfecture maritime"
+          "description": "Préfecture maritime",
+          "x-ign-parentValues": [
+            "Préfecture"
+          ]
         },
         {
           "const": "Prieuré",
           "title": "Prieuré",
-          "description": "Monastère généralement subordonné à une abbaye plus importante ; il est placé sous l'autorité d'un prieur, lui-même dépendant d'un abbé plus important."
+          "description": "Monastère généralement subordonné à une abbaye plus importante ; il est placé sous l'autorité d'un prieur, lui-même dépendant d'un abbé plus important.",
+          "x-ign-parentValues": [
+            "Culte chrétien"
+          ]
         },
         {
           "const": "Promenade",
           "title": "Promenade",
-          "description": "Promenade"
+          "description": "Promenade",
+          "x-ign-parentValues": [
+            "Espace public"
+          ]
         },
         {
           "const": "Protection maternelle et infantile",
           "title": "Protection maternelle et infantile",
-          "description": "Protection maternelle et infantile"
+          "description": "Protection maternelle et infantile",
+          "x-ign-parentValues": [
+            "Etablissement hospitalier"
+          ]
         },
         {
           "const": "Puits de mine",
           "title": "Puits de mine",
-          "description": "Puits de mine"
+          "description": "Puits de mine",
+          "x-ign-parentValues": [
+            "Mine"
+          ]
         },
         {
           "const": "Pumptrack",
           "title": "Pumptrack",
-          "description": "Piste en boucle, constituée d'une succession de bosses et de virages relevés, qui peut être utilisée avec différents équipements sportifs, dont les VTT ou les BMX."
+          "description": "Piste en boucle, constituée d'une succession de bosses et de virages relevés, qui peut être utilisée avec différents équipements sportifs, dont les VTT ou les BMX.",
+          "x-ign-parentValues": [
+            "Equipement de cyclisme"
+          ]
         },
         {
           "const": "Raffinerie",
           "title": "Raffinerie",
-          "description": "Raffinerie"
+          "description": "Raffinerie",
+          "x-ign-parentValues": [
+            "Divers industriel"
+          ]
         },
         {
           "const": "Rafting",
           "title": "Rafting",
-          "description": "Sport d'eaux vives qui consiste à descendre des sections de rivière comportant des rapides en raft, airboat ou canoraft ."
+          "description": "Sport d'eaux vives qui consiste à descendre des sections de rivière comportant des rapides en raft, airboat ou canoraft .",
+          "x-ign-parentValues": [
+            "Sports en eaux vives"
+          ]
         },
         {
           "const": "Refuge gardé",
           "title": "Refuge gardé",
-          "description": "Refuge de montagne gardé en permanence."
+          "description": "Refuge de montagne gardé en permanence.",
+          "x-ign-parentValues": [
+            "Refuge"
+          ]
         },
         {
           "const": "Refuge non gardé",
@@ -3046,61 +4293,97 @@
             "Refuge d’hiver",
             "Refuge-bivouac",
             "Refuge ouvert sur réservation"
+          ],
+          "x-ign-parentValues": [
+            "Refuge"
           ]
         },
         {
           "const": "Relais équestre",
           "title": "Relais équestre",
-          "description": "Relais équestre"
+          "description": "Relais équestre",
+          "x-ign-parentValues": [
+            "Hébergement de loisirs"
+          ]
         },
         {
           "const": "Résidence universitaire",
           "title": "Résidence universitaire",
-          "description": "Résidence universitaire"
+          "description": "Résidence universitaire",
+          "x-ign-parentValues": [
+            "Autre établissement d'enseignement"
+          ]
         },
         {
           "const": "Restaurant scolaire",
-          "title": "Restaurant scolaire"
+          "title": "Restaurant scolaire",
+          "x-ign-parentValues": [
+            "Autre établissement d'enseignement"
+          ]
         },
         {
           "const": "Restaurant universitaire",
           "title": "Restaurant universitaire",
-          "description": "Restaurant universitaire"
+          "description": "Restaurant universitaire",
+          "x-ign-parentValues": [
+            "Autre établissement d'enseignement"
+          ]
         },
         {
           "const": "Restauration",
           "title": "Restauration",
-          "description": "Commerce de restauration"
+          "description": "Commerce de restauration",
+          "x-ign-parentValues": [
+            "Divers commercial"
+          ]
         },
         {
           "const": "Rhumerie",
           "title": "Rhumerie",
-          "description": "Rhumerie"
+          "description": "Rhumerie",
+          "x-ign-parentValues": [
+            "Usine"
+          ]
         },
         {
           "const": "Sablière",
           "title": "Sablière",
-          "description": "Site d'extraction de sables"
+          "description": "Site d'extraction de sables",
+          "x-ign-parentValues": [
+            "Carrière"
+          ]
         },
         {
           "const": "Salle de spectacle",
           "title": "Salle de spectacle",
-          "description": "Salle de spectacle destinée à recevoir des représentations de spectacles vivants."
+          "description": "Salle de spectacle destinée à recevoir des représentations de spectacles vivants.",
+          "x-ign-parentValues": [
+            "Salle de spectacle ou conférence"
+          ]
         },
         {
           "const": "Salle polyvalente",
           "title": "Salle polyvalente",
-          "description": "Salle polyvalente | Salle des fêtes | Salle municipale"
+          "description": "Salle polyvalente | Salle des fêtes | Salle municipale",
+          "x-ign-parentValues": [
+            "Salle de spectacle ou conférence"
+          ]
         },
         {
           "const": "Sanatorium",
           "title": "Sanatorium",
-          "description": "Sanatorium ou ancien sanatorium, établissement de convalescence pour personne atteintes d'affections respiratoire, historiquement de tuberculose."
+          "description": "Sanatorium ou ancien sanatorium, établissement de convalescence pour personne atteintes d'affections respiratoire, historiquement de tuberculose.",
+          "x-ign-parentValues": [
+            "Etablissement hospitalier"
+          ]
         },
         {
           "const": "Scierie",
           "title": "Scierie",
-          "description": "Scierie"
+          "description": "Scierie",
+          "x-ign-parentValues": [
+            "Usine"
+          ]
         },
         {
           "const": "Section spécialisée",
@@ -3110,102 +4393,162 @@
             "Section d'enseignement général et professionnel adapté (SEGPA)",
             "Centre régional d'éducation spécialisée pour déficients auditifs (CRESDA)",
             "Etablissement régional d'enseignement adapté (EREA)"
+          ],
+          "x-ign-parentValues": [
+            "Autre établissement d'enseignement"
           ]
         },
         {
           "const": "Sémaphore",
           "title": "Sémaphore",
-          "description": "Sémaphore"
+          "description": "Sémaphore",
+          "x-ign-parentValues": [
+            "Surveillance maritime"
+          ]
         },
         {
           "const": "Sentier botanique",
           "title": "Sentier botanique",
-          "description": "Sentier botanique"
+          "description": "Sentier botanique",
+          "x-ign-parentValues": [
+            "Sentier de découverte"
+          ]
         },
         {
           "const": "Sentier écologique",
           "title": "Sentier écologique",
-          "description": "Sentier écologique"
+          "description": "Sentier écologique",
+          "x-ign-parentValues": [
+            "Sentier de découverte"
+          ]
         },
         {
           "const": "Sentier entomologique",
           "title": "Sentier entomologique",
-          "description": "Sentier entomologique"
+          "description": "Sentier entomologique",
+          "x-ign-parentValues": [
+            "Sentier de découverte"
+          ]
         },
         {
           "const": "Sentier sous-marin",
           "title": "Sentier sous-marin",
-          "description": "Sentier sous-marin"
+          "description": "Sentier sous-marin",
+          "x-ign-parentValues": [
+            "Sentier de découverte"
+          ]
         },
         {
           "const": "Service départemental d'incendie et de secours",
           "title": "Service départemental d'incendie et de secours",
-          "description": "Établissement public administratif départemental, composé de sapeurs-pompiers professionnels, de sapeurs-pompiers volontaires et de personnels administratifs et techniques. Il est chargé de mettre à disposition des maires et du préfet les moyens d’intervention nécessaires à assurer leurs pouvoirs respectifs de police en matière de : - Prévention et évaluation des risques de sécurité civile, - Préparation des mesures de sauvegarde et organisation des moyens de secours - Protection des personnes, des biens et de l'environnement - Secours d'urgence aux personnes victimes d'accidents, de sinistres ou de catastrophes, ainsi que leur évacuation."
+          "description": "Établissement public administratif départemental, composé de sapeurs-pompiers professionnels, de sapeurs-pompiers volontaires et de personnels administratifs et techniques. Il est chargé de mettre à disposition des maires et du préfet les moyens d’intervention nécessaires à assurer leurs pouvoirs respectifs de police en matière de : - Prévention et évaluation des risques de sécurité civile, - Préparation des mesures de sauvegarde et organisation des moyens de secours - Protection des personnes, des biens et de l'environnement - Secours d'urgence aux personnes victimes d'accidents, de sinistres ou de catastrophes, ainsi que leur évacuation.",
+          "x-ign-parentValues": [
+            "Caserne de pompiers"
+          ]
         },
         {
           "const": "Service Local d'Incendie et de Secours",
           "title": "Service Local d'Incendie et de Secours",
-          "description": "Un service local d'incendie et de secours est un corps communal ou intercommunal de sapeurs-pompiers, organisé en centre de première intervention, qui relève des communes ou des établissements publics de coopération intercommunale."
+          "description": "Un service local d'incendie et de secours est un corps communal ou intercommunal de sapeurs-pompiers, organisé en centre de première intervention, qui relève des communes ou des établissements publics de coopération intercommunale.",
+          "x-ign-parentValues": [
+            "Caserne de pompiers"
+          ]
         },
         {
           "const": "Service technique municipal",
           "title": "Service technique municipal",
-          "description": "Service technique municipal"
+          "description": "Service technique municipal",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Siège annexe d'EPCI",
           "title": "Siège annexe d'EPCI",
-          "description": "Siège annexe d'EPCI, généralement ancien siège d'EPCI ayant fusionné."
+          "description": "Siège annexe d'EPCI, généralement ancien siège d'EPCI ayant fusionné.",
+          "x-ign-parentValues": [
+            "Siège d'EPCI"
+          ]
         },
         {
           "const": "Site de bloc",
           "title": "Site de bloc",
-          "description": "Site de bloc d'escalade."
+          "description": "Site de bloc d'escalade.",
+          "x-ign-parentValues": [
+            "Site d'escalade"
+          ]
         },
         {
           "const": "Site de falaise",
           "title": "Site de falaise",
-          "description": "Site d'escalade de falaise"
+          "description": "Site d'escalade de falaise",
+          "x-ign-parentValues": [
+            "Site d'escalade"
+          ]
         },
         {
           "const": "Skatepark",
           "title": "Skatepark",
-          "description": "Lieu aménagé pour la pratique du skateboard."
+          "description": "Lieu aménagé pour la pratique du skateboard.",
+          "x-ign-parentValues": [
+            "Equipement de cyclisme"
+          ]
         },
         {
           "const": "Ski nautique",
           "title": "Ski nautique",
-          "description": "Sport où l'on glisse sur l'eau, tiré par un canot à moteur ou un câble tracteur et chaussé d'un ou deux longs patins."
+          "description": "Sport où l'on glisse sur l'eau, tiré par un canot à moteur ou un câble tracteur et chaussé d'un ou deux longs patins.",
+          "x-ign-parentValues": [
+            "Sports nautiques"
+          ]
         },
         {
           "const": "Sous-préfecture annexe",
           "title": "Sous-préfecture annexe",
-          "description": "Sous-préfecture annexe"
+          "description": "Sous-préfecture annexe",
+          "x-ign-parentValues": [
+            "Sous-préfecture"
+          ]
         },
         {
           "const": "Square",
           "title": "Square",
-          "description": "Petit espace vert en milieu urbain à caractère de loisir accessible au public, souvent situé dans un quartier résidentiel ou près d’une place publique, conçu comme un îlot de verdure accessible aux habitants, souvent aménagé pour la détente (bancs, jeux pour enfants)."
+          "description": "Petit espace vert en milieu urbain à caractère de loisir accessible au public, souvent situé dans un quartier résidentiel ou près d’une place publique, conçu comme un îlot de verdure accessible aux habitants, souvent aménagé pour la détente (bancs, jeux pour enfants).",
+          "x-ign-parentValues": [
+            "Espace public"
+          ]
         },
         {
           "const": "Station d'épuration par filtre à roseaux",
           "title": "Station d'épuration par filtre à roseaux",
-          "description": "Station d'épuration par filtre à roseaux"
+          "description": "Station d'épuration par filtre à roseaux",
+          "x-ign-parentValues": [
+            "Station d'épuration"
+          ]
         },
         {
           "const": "Station d'épuration par filtre à sable",
           "title": "Station d'épuration par filtre à sable",
-          "description": "Station d'épuration par filtre à sable"
+          "description": "Station d'épuration par filtre à sable",
+          "x-ign-parentValues": [
+            "Station d'épuration"
+          ]
         },
         {
           "const": "Station d'épuration par lagunage",
           "title": "Station d'épuration par lagunage",
-          "description": "Station d'épuration par lagunage"
+          "description": "Station d'épuration par lagunage",
+          "x-ign-parentValues": [
+            "Station d'épuration"
+          ]
         },
         {
           "const": "Statue",
           "title": "Statue",
-          "description": "Statue"
+          "description": "Statue",
+          "x-ign-parentValues": [
+            "Monument"
+          ]
         },
         {
           "const": "Stèle",
@@ -3214,52 +4557,82 @@
           "x-ign-representedFeatures": [
             "Stèle celtique",
             "Stèle gauloise"
+          ],
+          "x-ign-parentValues": [
+            "Monument"
           ]
         },
         {
           "const": "Stockage de gaz",
           "title": "Stockage de gaz",
-          "description": "Stockage de gaz"
+          "description": "Stockage de gaz",
+          "x-ign-parentValues": [
+            "Divers industriel"
+          ]
         },
         {
           "const": "Stockage d'électricité",
           "title": "Stockage d'électricité",
-          "description": "Site dédié au stockage d'électricité."
+          "description": "Site dédié au stockage d'électricité.",
+          "x-ign-parentValues": [
+            "Divers industriel"
+          ]
         },
         {
           "const": "Sucrerie",
           "title": "Sucrerie",
-          "description": "Sucrerie"
+          "description": "Sucrerie",
+          "x-ign-parentValues": [
+            "Usine"
+          ]
         },
         {
           "const": "Surf",
           "title": "Surf",
-          "description": "Sport qui consiste à se laisser porter, sur une planche, par une vague déferlante."
+          "description": "Sport qui consiste à se laisser porter, sur une planche, par une vague déferlante.",
+          "x-ign-parentValues": [
+            "Sports nautiques"
+          ]
         },
         {
           "const": "Synagogue",
           "title": "Synagogue",
-          "description": "Lieu voué à la célébration du culte israélite."
+          "description": "Lieu voué à la célébration du culte israélite.",
+          "x-ign-parentValues": [
+            "Culte israélite"
+          ]
         },
         {
           "const": "Table d'orientation",
           "title": "Table d'orientation",
-          "description": "Point de vue avec table d'orientation."
+          "description": "Point de vue avec table d'orientation.",
+          "x-ign-parentValues": [
+            "Point de vue"
+          ]
         },
         {
           "const": "Télégraphe Chappe",
           "title": "Télégraphe Chappe",
-          "description": "Télégraphe Chappe"
+          "description": "Télégraphe Chappe",
+          "x-ign-parentValues": [
+            "Construction"
+          ]
         },
         {
           "const": "Temple bouddhiste",
           "title": "Temple bouddhiste",
-          "description": "Temple voué au culte bouddhiste."
+          "description": "Temple voué au culte bouddhiste.",
+          "x-ign-parentValues": [
+            "Culte divers"
+          ]
         },
         {
           "const": "Temple hindouiste",
           "title": "Temple hindouiste",
-          "description": "Temple voué au culte hindouiste."
+          "description": "Temple voué au culte hindouiste.",
+          "x-ign-parentValues": [
+            "Culte divers"
+          ]
         },
         {
           "const": "Temple protestant",
@@ -3268,12 +4641,18 @@
           "x-ign-representedFeatures": [
             "Eglise protestante",
             "Temple adventiste"
+          ],
+          "x-ign-parentValues": [
+            "Culte chrétien"
           ]
         },
         {
           "const": "Terrain de manœuvre",
           "title": "Terrain de manœuvre",
-          "description": "Espace réservé aux exercices militaires de grande ampleur."
+          "description": "Espace réservé aux exercices militaires de grande ampleur.",
+          "x-ign-parentValues": [
+            "Camp militaire non clos"
+          ]
         },
         {
           "const": "Terrain de sport",
@@ -3282,117 +4661,186 @@
           "x-ign-representedFeatures": [
             "Terrain de sport de plein air nommé de petite taille ou sans installation pérenne",
             "Stade nommé de petite taille ou sans installation pérenne."
+          ],
+          "x-ign-parentValues": [
+            "Autre équipement sportif"
           ]
         },
         {
           "const": "Terrain militaire",
           "title": "Terrain militaire",
-          "description": "Surface spécifiquement désignée comme telle sur le terrain."
+          "description": "Surface spécifiquement désignée comme telle sur le terrain.",
+          "x-ign-parentValues": [
+            "Enceinte militaire"
+          ]
         },
         {
           "const": "Terrasse",
           "title": "Terrasse",
-          "description": "Terrasse"
+          "description": "Terrasse",
+          "x-ign-parentValues": [
+            "Espace public"
+          ]
         },
         {
           "const": "Théâtre",
           "title": "Théâtre",
-          "description": "Théâtre"
+          "description": "Théâtre",
+          "x-ign-parentValues": [
+            "Salle de spectacle ou conférence"
+          ]
         },
         {
           "const": "Théâtre de plein air",
           "title": "Théâtre de plein air",
-          "description": "Théâtre de plein air"
+          "description": "Théâtre de plein air",
+          "x-ign-parentValues": [
+            "Construction"
+          ]
         },
         {
           "const": "Théâtre national",
           "title": "Théâtre national",
-          "description": "Théâtre national"
+          "description": "Théâtre national",
+          "x-ign-parentValues": [
+            "Salle de spectacle ou conférence"
+          ]
         },
         {
           "const": "Théâtre romain",
           "title": "Théâtre romain",
-          "description": "Théâtre romain"
+          "description": "Théâtre romain",
+          "x-ign-parentValues": [
+            "Vestige archéologique"
+          ]
         },
         {
           "const": "Tombe",
           "title": "Tombe",
-          "description": "Tombe"
+          "description": "Tombe",
+          "x-ign-parentValues": [
+            "Tombeau"
+          ]
         },
         {
           "const": "Tombe de guerre du Commonwealth",
           "title": "Tombe de guerre du Commonwealth",
-          "description": "Tombe ou groupe de tombes, isolés on au cœur d'un cimetière, ayant appartenu aux combattants du Commonwealth."
+          "description": "Tombe ou groupe de tombes, isolés on au cœur d'un cimetière, ayant appartenu aux combattants du Commonwealth.",
+          "x-ign-parentValues": [
+            "Tombeau"
+          ]
         },
         {
           "const": "Tribunal administratif",
           "title": "Tribunal administratif",
-          "description": "Les tribunaux administratifs sont les juridictions compétentes de droit commun en première instance. Ils sont notamment compétents en cas de contestation d’un acte administratif ou d’une action en responsabilité dirigée contre les services publics."
+          "description": "Les tribunaux administratifs sont les juridictions compétentes de droit commun en première instance. Ils sont notamment compétents en cas de contestation d’un acte administratif ou d’une action en responsabilité dirigée contre les services publics.",
+          "x-ign-parentValues": [
+            "Palais de justice"
+          ]
         },
         {
           "const": "Tribunal de commerce",
           "title": "Tribunal de commerce",
-          "description": "Le tribunal de commerce tranche, de manière générale, les litiges entre commerçants ou entre commerçants et sociétés commerciales, et ceux qui portent sur les actes de commerce."
+          "description": "Le tribunal de commerce tranche, de manière générale, les litiges entre commerçants ou entre commerçants et sociétés commerciales, et ceux qui portent sur les actes de commerce.",
+          "x-ign-parentValues": [
+            "Palais de justice"
+          ]
         },
         {
           "const": "Tribunal de proximité",
           "title": "Tribunal de proximité",
-          "description": "Le tribunal de proximité dépend du tribunal judiciaire. Il est situé dans une autre ville que celle où siège le tribunal judiciaire. Comme le tribunal judiciaire, le tribunal de proximité peut être compétent pour juger les litiges dont le montant n'excède pas 10 000 €."
+          "description": "Le tribunal de proximité dépend du tribunal judiciaire. Il est situé dans une autre ville que celle où siège le tribunal judiciaire. Comme le tribunal judiciaire, le tribunal de proximité peut être compétent pour juger les litiges dont le montant n'excède pas 10 000 €.",
+          "x-ign-parentValues": [
+            "Palais de justice"
+          ]
         },
         {
           "const": "Tribunal judiciaire",
           "title": "Tribunal judiciaire",
-          "description": "Le tribunal judiciaire est issu de la fusion du tribunal d'instance et du tribunal de grande instance. Il est compétent pour tous les litiges qui ne sont pas confiés à un autre tribunal (par exemple, au tribunal de commerce ou au conseil de prud'hommes) quelle que soit la valeur du litige."
+          "description": "Le tribunal judiciaire est issu de la fusion du tribunal d'instance et du tribunal de grande instance. Il est compétent pour tous les litiges qui ne sont pas confiés à un autre tribunal (par exemple, au tribunal de commerce ou au conseil de prud'hommes) quelle que soit la valeur du litige.",
+          "x-ign-parentValues": [
+            "Palais de justice"
+          ]
         },
         {
           "const": "Tribunal pour enfants",
           "title": "Tribunal pour enfants",
-          "description": "Tribunal pour enfants. Formation du tribunal judiciaire, le tribunal pour enfants juge les auteurs de contraventions de cinquième classe, de délits et de crimes, qui étaient mineurs au moment des faits."
+          "description": "Tribunal pour enfants. Formation du tribunal judiciaire, le tribunal pour enfants juge les auteurs de contraventions de cinquième classe, de délits et de crimes, qui étaient mineurs au moment des faits.",
+          "x-ign-parentValues": [
+            "Palais de justice"
+          ]
         },
         {
           "const": "Trinquet",
           "title": "Trinquet",
-          "description": "Salle de pratique de la pelote basque sous toutes ses formes (chistera, ...)."
+          "description": "Salle de pratique de la pelote basque sous toutes ses formes (chistera, ...).",
+          "x-ign-parentValues": [
+            "Complexe sportif couvert"
+          ]
         },
         {
           "const": "Tuilerie",
           "title": "Tuilerie",
-          "description": "Tuilerie"
+          "description": "Tuilerie",
+          "x-ign-parentValues": [
+            "Usine"
+          ]
         },
         {
           "const": "Tumulus",
           "title": "Tumulus",
-          "description": "Éminence artificielle, circulaire ou non, recouvrant une sépulture. Un tertre n'est fait que de terre, un tumulus de terre et de pierres."
+          "description": "Éminence artificielle, circulaire ou non, recouvrant une sépulture. Un tertre n'est fait que de terre, un tumulus de terre et de pierres.",
+          "x-ign-parentValues": [
+            "Mégalithe"
+          ]
         },
         {
           "const": "Unité de formation et de recherche",
           "title": "Unité de formation et de recherche",
-          "description": "Composante d'une université qui associe des départements de formation et des laboratoires de recherche."
+          "description": "Composante d'une université qui associe des départements de formation et des laboratoires de recherche.",
+          "x-ign-parentValues": [
+            "Université"
+          ]
         },
         {
           "const": "Unité de méthanisation",
           "title": "Unité de méthanisation",
-          "description": "Usine ou plate-forme de méthanisation"
+          "description": "Usine ou plate-forme de méthanisation",
+          "x-ign-parentValues": [
+            "Divers industriel"
+          ]
         },
         {
           "const": "Unité d'instruction et d'intervention de la sécurité civile",
           "title": "Unité d'instruction et d'intervention de la sécurité civile",
-          "description": "Bâtiment ou ensemble de bâtiment abritant le corps militaire des unités d'instruction et d'intervention de la sécurité civile (UIISC)."
+          "description": "Bâtiment ou ensemble de bâtiment abritant le corps militaire des unités d'instruction et d'intervention de la sécurité civile (UIISC).",
+          "x-ign-parentValues": [
+            "Enceinte militaire"
+          ]
         },
         {
           "const": "URSSAF",
           "title": "URSSAF",
-          "description": "Union de Recouvrement des cotisations de Sécurité Sociale et d'Allocations Familiales. Organisme privé chargé d'une mission de service public, relevant de la branche « recouvrement » du régime général de la sécurité sociale."
+          "description": "Union de Recouvrement des cotisations de Sécurité Sociale et d'Allocations Familiales. Organisme privé chargé d'une mission de service public, relevant de la branche « recouvrement » du régime général de la sécurité sociale.",
+          "x-ign-parentValues": [
+            "Divers public ou administratif"
+          ]
         },
         {
           "const": "Usine d'incinération",
           "title": "Usine d'incinération",
-          "description": "Usine où sont incinérés les déchets aptes à l'être."
+          "description": "Usine où sont incinérés les déchets aptes à l'être.",
+          "x-ign-parentValues": [
+            "Divers industriel"
+          ]
         },
         {
           "const": "Usine élévatrice",
           "title": "Usine élévatrice",
-          "description": "Usine élévatrice"
+          "description": "Usine élévatrice",
+          "x-ign-parentValues": [
+            "Station de pompage"
+          ]
         },
         {
           "const": "Vélodrome",
@@ -3401,37 +4849,58 @@
           "x-ign-representedFeatures": [
             "Vélodrome découvert (toponyme)",
             "Vélodrome couvert (toponyme)"
+          ],
+          "x-ign-parentValues": [
+            "Equipement de cyclisme"
           ]
         },
         {
           "const": "Via ferrata",
           "title": "Via ferrata",
-          "description": "Sport empruntant un itinéraire aménagé dans une paroi rocheuse, équipé d'éléments métalliques spécifiques (câbles, échelles, rampes, etc.) destinés à faciliter la progression et optimiser la sécurité des personnes qui l'utilisent."
+          "description": "Sport empruntant un itinéraire aménagé dans une paroi rocheuse, équipé d'éléments métalliques spécifiques (câbles, échelles, rampes, etc.) destinés à faciliter la progression et optimiser la sécurité des personnes qui l'utilisent.",
+          "x-ign-parentValues": [
+            "Site d'escalade"
+          ]
         },
         {
           "const": "Village de vacances",
           "title": "Village de vacances",
-          "description": "Village de vacances"
+          "description": "Village de vacances",
+          "x-ign-parentValues": [
+            "Hébergement de loisirs"
+          ]
         },
         {
           "const": "Voile",
           "title": "Voile",
-          "description": "Sport de glisse sur l'eau consistant à naviguer sur une embarcation allant du dériveur au multi-coque, à l'aide du vent."
+          "description": "Sport de glisse sur l'eau consistant à naviguer sur une embarcation allant du dériveur au multi-coque, à l'aide du vent.",
+          "x-ign-parentValues": [
+            "Sports nautiques"
+          ]
         },
         {
           "const": "Zone artisanale",
           "title": "Zone artisanale",
-          "description": "Zone artisanale"
+          "description": "Zone artisanale",
+          "x-ign-parentValues": [
+            "Zone industrielle"
+          ]
         },
         {
           "const": "Zone commerciale",
           "title": "Zone commerciale",
-          "description": "Zone commerciale"
+          "description": "Zone commerciale",
+          "x-ign-parentValues": [
+            "Divers commercial"
+          ]
         },
         {
           "const": "Zone d'activités",
           "title": "Zone d'activités",
-          "description": "Zone d'activités"
+          "description": "Zone d'activités",
+          "x-ign-parentValues": [
+            "Zone industrielle"
+          ]
         }
       ]
     },

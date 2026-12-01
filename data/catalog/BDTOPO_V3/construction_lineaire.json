@@ -163,16 +163,23 @@
       "type": "string",
       "title": "Nature détaillée",
       "description": "Cet attribut précise la valeur du champ 'Nature' de la construction.",
+      "x-ign-parentProperty": "nature",
       "oneOf": [
         {
           "const": "Aqueduc",
           "title": "Aqueduc",
-          "description": "Pont aqueduc"
+          "description": "Pont aqueduc",
+          "x-ign-parentValues": [
+            "Pont"
+          ]
         },
         {
           "const": "Brise-lames",
           "title": "Brise-lames",
-          "description": "Ouvrage de maçonnerie (non forcément étanche) destiné à protéger la côte ou un port des vents et marées, on ne codera dans cette catégorie que les brise-lames parallèles à la côte, souvent entourés d’eau, destinés à ce seul usage (à la différence d’un môle ou d’une jetée qui peut être un lieu de promenade -> Voir Nature détaillée=\"Jetée\")."
+          "description": "Ouvrage de maçonnerie (non forcément étanche) destiné à protéger la côte ou un port des vents et marées, on ne codera dans cette catégorie que les brise-lames parallèles à la côte, souvent entourés d’eau, destinés à ce seul usage (à la différence d’un môle ou d’une jetée qui peut être un lieu de promenade -> Voir Nature détaillée=\"Jetée\").",
+          "x-ign-parentValues": [
+            "Quai"
+          ]
         },
         {
           "const": "Cale",
@@ -181,147 +188,234 @@
           "x-ign-representedFeatures": [
             "Slip",
             "Cale d'accostage"
+          ],
+          "x-ign-parentValues": [
+            "Quai"
           ]
         },
         {
           "const": "Cale réservée aux secours",
           "title": "Cale réservée aux secours",
-          "description": "cale de mise à l'eau susceptible d'être réservée au secours et de ne pas être accessible à tous les publics."
+          "description": "cale de mise à l'eau susceptible d'être réservée au secours et de ne pas être accessible à tous les publics.",
+          "x-ign-parentValues": [
+            "Quai"
+          ]
         },
         {
           "const": "Culture en terrasse",
           "title": "Culture en terrasse",
-          "description": "Surfaces horizontales aménagées sur un terrain en pente, étagées et soutenues par des murs de pierres sèches ou des levées de terre."
+          "description": "Surfaces horizontales aménagées sur un terrain en pente, étagées et soutenues par des murs de pierres sèches ou des levées de terre.",
+          "x-ign-parentValues": [
+            "Mur de soutènement"
+          ]
         },
         {
           "const": "Débarcadère",
           "title": "Débarcadère",
-          "description": "Quai ou une portion de quai où accostent les navires pour charger ou décharger les passagers (transport régulier ou touristique, maritime ou fluvial). Dans la pratique il doit être le départ d’une liaison maritime régulière ou touristique. Pour le trafic de fret : Nature détaillée=\"Quai\"."
+          "description": "Quai ou une portion de quai où accostent les navires pour charger ou décharger les passagers (transport régulier ou touristique, maritime ou fluvial). Dans la pratique il doit être le départ d’une liaison maritime régulière ou touristique. Pour le trafic de fret : Nature détaillée=\"Quai\".",
+          "x-ign-parentValues": [
+            "Quai"
+          ]
         },
         {
           "const": "Digue",
           "title": "Digue",
-          "description": "Ouvrage généralement parallèle à la côte destiné à protéger la côte ou le rivage (fluvial, lacustre) de la submersion par inondation des terres situées au-delà. Une digue est étanche, et sépare des endroits de hauteur différente. Elle n'est pas prévue pour l'accostage de navires. Synonyme : mur de défense. La digue d’un lac artificiel est codée en Nature=\"Barrage\"."
+          "description": "Ouvrage généralement parallèle à la côte destiné à protéger la côte ou le rivage (fluvial, lacustre) de la submersion par inondation des terres situées au-delà. Une digue est étanche, et sépare des endroits de hauteur différente. Elle n'est pas prévue pour l'accostage de navires. Synonyme : mur de défense. La digue d’un lac artificiel est codée en Nature=\"Barrage\".",
+          "x-ign-parentValues": [
+            "Quai"
+          ]
         },
         {
           "const": "Epi",
           "title": "Epi",
-          "description": "Une des digues basses transversales au rivage faisant partie d’un dispositif de défense d'une côte exposée au transport littoral ou fluvial de matériaux (sable,…) par les houles obliques. Un épi est rarement isolé."
+          "description": "Une des digues basses transversales au rivage faisant partie d’un dispositif de défense d'une côte exposée au transport littoral ou fluvial de matériaux (sable,…) par les houles obliques. Un épi est rarement isolé.",
+          "x-ign-parentValues": [
+            "Quai"
+          ]
         },
         {
           "const": "Grue portuaire",
           "title": "Grue portuaire",
-          "description": "Grue portuaire"
+          "description": "Grue portuaire",
+          "x-ign-parentValues": [
+            "Portique portuaire"
+          ]
         },
         {
           "const": "Jetée",
           "title": "Jetée",
-          "description": "Structure rigide construite, s'avançant dans la mer, un lac ou un fleuve."
+          "description": "Structure rigide construite, s'avançant dans la mer, un lac ou un fleuve.",
+          "x-ign-parentValues": [
+            "Quai"
+          ]
         },
         {
           "const": "Jetée de dérivation",
           "title": "Jetée de dérivation",
-          "description": "Murs construits à l’embouchure d’un fleuve pour en canaliser l’écoulement et éviter l’ensablement local de l’estuaire."
+          "description": "Murs construits à l’embouchure d’un fleuve pour en canaliser l’écoulement et éviter l’ensablement local de l’estuaire.",
+          "x-ign-parentValues": [
+            "Quai"
+          ]
         },
         {
           "const": "Mur de pierres sèches",
           "title": "Mur de pierres sèches",
-          "description": "Mur de pierres édifié sans mortier et présent le plus souvent dans les régions méditerranéennes."
+          "description": "Mur de pierres édifié sans mortier et présent le plus souvent dans les régions méditerranéennes.",
+          "x-ign-parentValues": [
+            "Mur"
+          ]
         },
         {
           "const": "Paravalanche",
           "title": "Paravalanche",
-          "description": "Paravalanche"
+          "description": "Paravalanche",
+          "x-ign-parentValues": [
+            "Mur"
+          ]
         },
         {
           "const": "Passerelle",
           "title": "Passerelle",
-          "description": "Passerelle piétonne destinée au franchissement d'une infrastructure."
+          "description": "Passerelle piétonne destinée au franchissement d'une infrastructure.",
+          "x-ign-parentValues": [
+            "Pont"
+          ]
         },
         {
           "const": "Pêche au carrelet",
           "title": "Pêche au carrelet",
-          "description": "Sur la côte atlantique, ponton permettant l'accès aux équipements de pêche au carrelet."
+          "description": "Sur la côte atlantique, ponton permettant l'accès aux équipements de pêche au carrelet.",
+          "x-ign-parentValues": [
+            "Quai"
+          ]
         },
         {
           "const": "Pêcherie",
           "title": "Pêcherie",
-          "description": "Lieu aménagé pour une entreprise de pêche. Il s'agit ici des pêcheries linéaires : rangées de parcs à moules, bouchots (installation concernant l’élevage de moules et qui se présente sous forme d’alignements parallèles de pieux en bois)."
+          "description": "Lieu aménagé pour une entreprise de pêche. Il s'agit ici des pêcheries linéaires : rangées de parcs à moules, bouchots (installation concernant l’élevage de moules et qui se présente sous forme d’alignements parallèles de pieux en bois).",
+          "x-ign-parentValues": [
+            "Autre ligne descriptive"
+          ]
         },
         {
           "const": "Piste de bobsleigh",
           "title": "Piste de bobsleigh",
-          "description": "Piste de bobsleigh"
+          "description": "Piste de bobsleigh",
+          "x-ign-parentValues": [
+            "Sport de montagne"
+          ]
         },
         {
           "const": "Piste de luge",
           "title": "Piste de luge",
-          "description": "Piste de luge"
+          "description": "Piste de luge",
+          "x-ign-parentValues": [
+            "Sport de montagne"
+          ]
         },
         {
           "const": "Pont isolé",
           "title": "Pont isolé",
-          "description": "Pont isolé, non relié à une voie de communication (sentier, ...)."
+          "description": "Pont isolé, non relié à une voie de communication (sentier, ...).",
+          "x-ign-parentValues": [
+            "Pont"
+          ]
         },
         {
           "const": "Pont mobile",
           "title": "Pont mobile",
-          "description": "Pont mobile"
+          "description": "Pont mobile",
+          "x-ign-parentValues": [
+            "Pont"
+          ]
         },
         {
           "const": "Ponton",
           "title": "Ponton",
-          "description": "Ouvrage le plus souvent sur pilotis ou flottant permettant l’accostage des bateaux de plaisance ou de pêche de taille modeste ; un ponton est entouré d’eau sur les deux côtés."
+          "description": "Ouvrage le plus souvent sur pilotis ou flottant permettant l’accostage des bateaux de plaisance ou de pêche de taille modeste ; un ponton est entouré d’eau sur les deux côtés.",
+          "x-ign-parentValues": [
+            "Quai"
+          ]
         },
         {
           "const": "Pont submersible",
           "title": "Pont submersible",
-          "description": "Pont submersible en cas de fortes pluies."
+          "description": "Pont submersible en cas de fortes pluies.",
+          "x-ign-parentValues": [
+            "Pont"
+          ]
         },
         {
           "const": "Pont tournant",
           "title": "Pont tournant",
-          "description": "Pont mobile tournant"
+          "description": "Pont mobile tournant",
+          "x-ign-parentValues": [
+            "Pont"
+          ]
         },
         {
           "const": "Pont transbordeur",
           "title": "Pont transbordeur",
-          "description": "Pont permettant de transporter des marchandises au-dessus d'un fleuve à l'aide d'un charriot roulant suspendu sous le tablier."
+          "description": "Pont permettant de transporter des marchandises au-dessus d'un fleuve à l'aide d'un charriot roulant suspendu sous le tablier.",
+          "x-ign-parentValues": [
+            "Pont"
+          ]
         },
         {
           "const": "Rempart",
           "title": "Rempart",
-          "description": "Rempart"
+          "description": "Rempart",
+          "x-ign-parentValues": [
+            "Mur"
+          ]
         },
         {
           "const": "Seuil",
           "title": "Seuil",
-          "description": "ouvrage, fixe ou mobile, qui barre tout ou partie du lit mineur contrairement au barrage qui, lui, barre plus que le lit mineur."
+          "description": "ouvrage, fixe ou mobile, qui barre tout ou partie du lit mineur contrairement au barrage qui, lui, barre plus que le lit mineur.",
+          "x-ign-parentValues": [
+            "Barrage"
+          ]
         },
         {
           "const": "Tranchée",
           "title": "Tranchée",
-          "description": "Vestiges de la Première Guerre mondiale"
+          "description": "Vestiges de la Première Guerre mondiale",
+          "x-ign-parentValues": [
+            "Autre ligne descriptive"
+          ]
         },
         {
           "const": "Tremplin de ski",
           "title": "Tremplin de ski",
-          "description": "Tremplin de ski"
+          "description": "Tremplin de ski",
+          "x-ign-parentValues": [
+            "Sport de montagne"
+          ]
         },
         {
           "const": "Vanne",
           "title": "Vanne",
-          "description": "Vanne"
+          "description": "Vanne",
+          "x-ign-parentValues": [
+            "Barrage"
+          ]
         },
         {
           "const": "Viaduc",
           "title": "Viaduc",
-          "description": "Viaduc. Pont de longueur supérieure à celle nécessaire au franchissement d'un obstacle."
+          "description": "Viaduc. Pont de longueur supérieure à celle nécessaire au franchissement d'un obstacle.",
+          "x-ign-parentValues": [
+            "Pont"
+          ]
         },
         {
           "const": "Voie ferrée déposée",
           "title": "Voie ferrée déposée",
-          "description": "Voie ferrée déposée"
+          "description": "Voie ferrée déposée",
+          "x-ign-parentValues": [
+            "Autre ligne descriptive"
+          ]
         }
       ]
     },

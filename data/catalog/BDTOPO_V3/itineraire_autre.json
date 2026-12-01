@@ -45,41 +45,63 @@
       "type": "string",
       "title": "Nature détaillée",
       "description": "Cet attribut précise la valeur de la 'Nature' de l'itinéraire. Si aucune précision n'est connue ou nécessaire, le champ reste vide.",
+      "x-ign-parentProperty": "nature",
       "oneOf": [
         {
           "const": "Itinéraire VTT",
           "title": "Itinéraire VTT",
-          "description": "Itinéraire cyclable réservé aux VTT."
+          "description": "Itinéraire cyclable réservé aux VTT.",
+          "x-ign-parentValues": [
+            "Itinéraire cyclable"
+          ]
         },
         {
           "const": "Parcours sportif",
           "title": "Parcours sportif",
-          "description": "Circuit de course, entrecoupé d'exercices physiques divers, généralement équipé d'agrès."
+          "description": "Circuit de course, entrecoupé d'exercices physiques divers, généralement équipé d'agrès.",
+          "x-ign-parentValues": [
+            "Itinéraire de randonnée pédestre"
+          ]
         },
         {
           "const": "Sentier botanique",
           "title": "Sentier botanique",
-          "description": "Sentier botanique"
+          "description": "Sentier botanique",
+          "x-ign-parentValues": [
+            "Itinéraire de randonnée pédestre"
+          ]
         },
         {
           "const": "Sentier de découverte",
           "title": "Sentier de découverte",
-          "description": "Itinéraire généralement court, équipé de panneaux d'informations pour permettre aux usagers de connaître et surtout de décrypter les milieux qu'ils traversent, en donnant des clés scientifiques, historiques, culturelles voire politiques pour comprendre l'aspect des lieux."
+          "description": "Itinéraire généralement court, équipé de panneaux d'informations pour permettre aux usagers de connaître et surtout de décrypter les milieux qu'ils traversent, en donnant des clés scientifiques, historiques, culturelles voire politiques pour comprendre l'aspect des lieux.",
+          "x-ign-parentValues": [
+            "Itinéraire de randonnée pédestre"
+          ]
         },
         {
           "const": "Sentier écologique",
           "title": "Sentier écologique",
-          "description": "Sentier écologique"
+          "description": "Sentier écologique",
+          "x-ign-parentValues": [
+            "Itinéraire de randonnée pédestre"
+          ]
         },
         {
           "const": "Sentier entomologique",
           "title": "Sentier entomologique",
-          "description": "Sentier entomologique"
+          "description": "Sentier entomologique",
+          "x-ign-parentValues": [
+            "Itinéraire de randonnée pédestre"
+          ]
         },
         {
           "const": "Voie verte",
           "title": "Voie verte",
-          "description": "Itinéraire nommé conçu pour la circulation non motorisée. Il peut être composé de voies vertes, de chemins, de routes empierrées ou de routes à 1 chaussée de faible fréquentation."
+          "description": "Itinéraire nommé conçu pour la circulation non motorisée. Il peut être composé de voies vertes, de chemins, de routes empierrées ou de routes à 1 chaussée de faible fréquentation.",
+          "x-ign-parentValues": [
+            "Itinéraire cyclable"
+          ]
         }
       ]
     },

@@ -90,16 +90,23 @@
       "type": "string",
       "title": "Nature détaillée",
       "description": "Cet attribut précise la 'Nature' du terrain de sport.",
+      "x-ign-parentProperty": "nature",
       "oneOf": [
         {
           "const": "City-stade",
           "title": "City-stade",
-          "description": "Petit terrain entouré par des protections physiques localement élevées pour éviter au maximum la sortie des ballons vers la voirie. Sa surface n’excède généralement pas 800 m²."
+          "description": "Petit terrain entouré par des protections physiques localement élevées pour éviter au maximum la sortie des ballons vers la voirie. Sa surface n’excède généralement pas 800 m².",
+          "x-ign-parentValues": [
+            "Petit terrain multi-sports"
+          ]
         },
         {
           "const": "Piste de cynodrome",
           "title": "Piste de cynodrome",
-          "description": "Piste de cynodrome."
+          "description": "Piste de cynodrome.",
+          "x-ign-parentValues": [
+            "Piste de sport"
+          ]
         },
         {
           "const": "Piste de sports mécaniques",
@@ -108,61 +115,97 @@
           "x-ign-representedFeatures": [
             "Autodrome (piste)",
             "Circuit auto-moto (piste)"
+          ],
+          "x-ign-parentValues": [
+            "Piste de sport"
           ]
         },
         {
           "const": "Piste de vélodrome",
           "title": "Piste de vélodrome",
-          "description": "Piste de vélodrome découvert."
+          "description": "Piste de vélodrome découvert.",
+          "x-ign-parentValues": [
+            "Piste de sport"
+          ]
         },
         {
           "const": "Piste d'hippodrome",
           "title": "Piste d'hippodrome",
-          "description": "Piste d'hippodrome."
+          "description": "Piste d'hippodrome.",
+          "x-ign-parentValues": [
+            "Piste de sport"
+          ]
         },
         {
           "const": "Stade d'athlétisme",
           "title": "Stade d'athlétisme",
-          "description": "Piste de course circulaire d'un stade d'athlétisme."
+          "description": "Piste de course circulaire d'un stade d'athlétisme.",
+          "x-ign-parentValues": [
+            "Piste de sport"
+          ]
         },
         {
           "const": "Terrain de basket-ball",
           "title": "Terrain de basket-ball",
-          "description": "Terrain extérieur dédié à la pratique du basket-ball."
+          "description": "Terrain extérieur dédié à la pratique du basket-ball.",
+          "x-ign-parentValues": [
+            "Petit terrain multi-sports"
+          ]
         },
         {
           "const": "Terrain de football",
           "title": "Terrain de football",
-          "description": "Grand terrain extérieur dédié à la pratique du football."
+          "description": "Grand terrain extérieur dédié à la pratique du football.",
+          "x-ign-parentValues": [
+            "Grand terrain de sport"
+          ]
         },
         {
           "const": "Terrain de handball",
           "title": "Terrain de handball",
-          "description": "Terrain extérieur dédié à la pratique du handball."
+          "description": "Terrain extérieur dédié à la pratique du handball.",
+          "x-ign-parentValues": [
+            "Petit terrain multi-sports"
+          ]
         },
         {
           "const": "Terrain de padel",
           "title": "Terrain de padel",
-          "description": "Le padel est un sport de raquette qui se joue sur un court encadré de vitres et grillages et divisé par un filet. Le terrain mesure 20 m de long pour 10 m de large."
+          "description": "Le padel est un sport de raquette qui se joue sur un court encadré de vitres et grillages et divisé par un filet. Le terrain mesure 20 m de long pour 10 m de large.",
+          "x-ign-parentValues": [
+            "Terrain de tennis"
+          ]
         },
         {
           "const": "Terrain de pelote basque",
           "title": "Terrain de pelote basque",
-          "description": "Terrain extérieur dédié à la pratique de la pelote basque et sports associés."
+          "description": "Terrain extérieur dédié à la pratique de la pelote basque et sports associés.",
+          "x-ign-parentValues": [
+            "Petit terrain multi-sports"
+          ]
         },
         {
           "const": "Terrain de polo",
-          "title": "Terrain de polo"
+          "title": "Terrain de polo",
+          "x-ign-parentValues": [
+            "Grand terrain de sport"
+          ]
         },
         {
           "const": "Terrain de rugby",
           "title": "Terrain de rugby",
-          "description": "Grand terrain extérieur dédié à la pratique du rugby."
+          "description": "Grand terrain extérieur dédié à la pratique du rugby.",
+          "x-ign-parentValues": [
+            "Grand terrain de sport"
+          ]
         },
         {
           "const": "Terrain de volley-ball",
           "title": "Terrain de volley-ball",
-          "description": "Terrain extérieur dédié à la pratique du volley-ball."
+          "description": "Terrain extérieur dédié à la pratique du volley-ball.",
+          "x-ign-parentValues": [
+            "Petit terrain multi-sports"
+          ]
         }
       ]
     },

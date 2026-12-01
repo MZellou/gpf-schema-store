@@ -62,16 +62,23 @@
       "type": "string",
       "title": "Nature détaillée",
       "description": "Attribut précisant la 'Nature' d'un point particulier situé sur un réseau de communication.",
+      "x-ign-parentProperty": "nature",
       "oneOf": [
         {
           "const": "Barrière de douane",
           "title": "Barrière de douane",
-          "description": "Barrière de douane située au niveau des frontières avec la Suisse et Andorre."
+          "description": "Barrière de douane située au niveau des frontières avec la Suisse et Andorre.",
+          "x-ign-parentValues": [
+            "Autre point du réseau"
+          ]
         },
         {
           "const": "Gué ou radier",
           "title": "Gué ou radier",
-          "description": "Franchissement d'un cours d'eau par une route ou un chemin"
+          "description": "Franchissement d'un cours d'eau par une route ou un chemin",
+          "x-ign-parentValues": [
+            "Autre point du réseau"
+          ]
         }
       ]
     },

@@ -200,51 +200,79 @@
       "type": "string",
       "title": "Nature détaillée",
       "description": "Nature particulière du détail orographique",
+      "x-ign-parentProperty": "nature",
       "oneOf": [
         {
           "const": "Ancien glacier",
           "title": "Ancien glacier",
-          "description": "Zone de moraines ou ancien glacier portant un toponyme."
+          "description": "Zone de moraines ou ancien glacier portant un toponyme.",
+          "x-ign-parentValues": [
+            "Vallée"
+          ]
         },
         {
           "const": "Atoll",
           "title": "Atoll",
-          "description": "Île en forme d'anneau constituée de récifs coralliens entourant un lagon."
+          "description": "Île en forme d'anneau constituée de récifs coralliens entourant un lagon.",
+          "x-ign-parentValues": [
+            "Ile"
+          ]
         },
         {
           "const": "Aven",
           "title": "Aven",
-          "description": "Abîme, formation géologique caractéristique des régions karstiques des Causses et vallées de l'Aveyron et de la Lozère dans le Massif Central."
+          "description": "Abîme, formation géologique caractéristique des régions karstiques des Causses et vallées de l'Aveyron et de la Lozère dans le Massif Central.",
+          "x-ign-parentValues": [
+            "Gouffre"
+          ]
         },
         {
           "const": "Bloc rocheux isolé",
           "title": "Bloc rocheux isolé",
-          "description": "Bloc rocheux caractéristique faisant office de point de repère, généralement dans un paysage dégagé."
+          "description": "Bloc rocheux caractéristique faisant office de point de repère, généralement dans un paysage dégagé.",
+          "x-ign-parentValues": [
+            "Rochers"
+          ]
         },
         {
           "const": "Cave",
           "title": "Cave",
-          "description": "Grotte naturelle utilisée pour le vieillissement, la conservation ou la culture de produits alimentaires."
+          "description": "Grotte naturelle utilisée pour le vieillissement, la conservation ou la culture de produits alimentaires.",
+          "x-ign-parentValues": [
+            "Grotte"
+          ]
         },
         {
           "const": "Cheminée de fée",
           "title": "Cheminée de fée",
-          "description": "Grande colonne naturelle faite de roches friables, le plus souvent sédimentaires, et dont le sommet est constitué d'une roche résistant mieux à l'érosion."
+          "description": "Grande colonne naturelle faite de roches friables, le plus souvent sédimentaires, et dont le sommet est constitué d'une roche résistant mieux à l'érosion.",
+          "x-ign-parentValues": [
+            "Rochers"
+          ]
         },
         {
           "const": "Fenêtre",
           "title": "Fenêtre",
-          "description": "Accès à une conduite forcée ou à un canal souterrain (à flanc de colline). Les trappes de visite ne sont pas saisies."
+          "description": "Accès à une conduite forcée ou à un canal souterrain (à flanc de colline). Les trappes de visite ne sont pas saisies.",
+          "x-ign-parentValues": [
+            "Grotte"
+          ]
         },
         {
           "const": "Inselberg",
           "title": "Inselberg",
-          "description": "Relief isolé (colline ou un petit massif) qui, en Guyane, domine significativement une plaine ou un plateau."
+          "description": "Relief isolé (colline ou un petit massif) qui, en Guyane, domine significativement une plaine ou un plateau.",
+          "x-ign-parentValues": [
+            "Sommet"
+          ]
         },
         {
           "const": "Presqu'île",
           "title": "Presqu'île",
-          "description": "Partie saillante d'une côte, reliée à la terre par un isthme."
+          "description": "Partie saillante d'une côte, reliée à la terre par un isthme.",
+          "x-ign-parentValues": [
+            "Ile"
+          ]
         }
       ]
     },

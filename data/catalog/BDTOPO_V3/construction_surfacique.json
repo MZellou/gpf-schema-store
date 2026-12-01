@@ -69,36 +69,55 @@
       "type": "string",
       "title": "Nature détaillée",
       "description": "Cet attribut précise la 'Nature' de la construction.",
+      "x-ign-parentProperty": "nature",
       "oneOf": [
         {
           "const": "Ascenseur à bateaux",
           "title": "Ascenseur à bateaux",
-          "description": "Ascenseur à bateau."
+          "description": "Ascenseur à bateau.",
+          "x-ign-parentValues": [
+            "Ecluse"
+          ]
         },
         {
           "const": "Dalle de protection",
           "title": "Dalle de protection",
-          "description": "Dalle horizontale protégeant une voie de communication des chutes de pierres, des coulées de neige, ou protégeant le voisinage du bruit."
+          "description": "Dalle horizontale protégeant une voie de communication des chutes de pierres, des coulées de neige, ou protégeant le voisinage du bruit.",
+          "x-ign-parentValues": [
+            "Dalle"
+          ]
         },
         {
           "const": "Dalle urbaine",
           "title": "Dalle urbaine",
-          "description": "Dalle en sursol sur laquelle est établi un quartier."
+          "description": "Dalle en sursol sur laquelle est établi un quartier.",
+          "x-ign-parentValues": [
+            "Dalle"
+          ]
         },
         {
           "const": "Pont-canal",
           "title": "Pont-canal",
-          "description": "Pont supportant le passage d'un canal large."
+          "description": "Pont supportant le passage d'un canal large.",
+          "x-ign-parentValues": [
+            "Pont"
+          ]
         },
         {
           "const": "Pont mobile",
           "title": "Pont mobile",
-          "description": "Pont de grande largeur dont le tablier est mobile en partie ou en totalité."
+          "description": "Pont de grande largeur dont le tablier est mobile en partie ou en totalité.",
+          "x-ign-parentValues": [
+            "Pont"
+          ]
         },
         {
           "const": "Viaduc",
           "title": "Viaduc",
-          "description": "Viaduc"
+          "description": "Viaduc",
+          "x-ign-parentValues": [
+            "Pont"
+          ]
         }
       ]
     },

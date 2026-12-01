@@ -139,101 +139,159 @@
       "type": "string",
       "title": "Nature détaillée",
       "description": "Cet attribut précise la 'Nature' de l'emprise réglementée. Si aucune précision n'est connue, le champ reste vide.",
+      "x-ign-parentProperty": "nature",
       "oneOf": [
         {
           "const": "Aire d'adhésion",
           "title": "Aire d'adhésion",
-          "description": "Cette zone qui entoure le cœur du parc résulte de la libre adhésion à la charte du parc national des communes situées à l’intérieur d’un périmètre optimal fixé par le décret de création du Parc."
+          "description": "Cette zone qui entoure le cœur du parc résulte de la libre adhésion à la charte du parc national des communes situées à l’intérieur d’un périmètre optimal fixé par le décret de création du Parc.",
+          "x-ign-parentValues": [
+            "Parc national"
+          ]
         },
         {
           "const": "Arrêté de protection de biotope",
           "title": "Arrêté de protection de biotope",
-          "description": "L'arrêté de protection de biotope a pour vocation la conservation de l'habitat d'espèces protégées. C'est un outil de protection réglementaire de niveau départemental, dont la mise en œuvre est relativement souple (source MNHN (https://inpn.mnhn.fr/programme/espaces-proteges/protections-reglementaires))."
+          "description": "L'arrêté de protection de biotope a pour vocation la conservation de l'habitat d'espèces protégées. C'est un outil de protection réglementaire de niveau départemental, dont la mise en œuvre est relativement souple (source MNHN (https://inpn.mnhn.fr/programme/espaces-proteges/protections-reglementaires)).",
+          "x-ign-parentValues": [
+            "Arrêté de protection"
+          ]
         },
         {
           "const": "Arrêté de protection de géotope",
           "title": "Arrêté de protection de géotope",
-          "description": "L'arrêté préfectoral fixant la liste départementale de sites d'intérêt géologique est un outil règlementaire qui vise à protéger, par des mesures générales, les sites géologiques qui sont mentionnés en son sein (source MNHN (https://inpn.mnhn.fr/programme/espaces-proteges/protections-reglementaires))."
+          "description": "L'arrêté préfectoral fixant la liste départementale de sites d'intérêt géologique est un outil règlementaire qui vise à protéger, par des mesures générales, les sites géologiques qui sont mentionnés en son sein (source MNHN (https://inpn.mnhn.fr/programme/espaces-proteges/protections-reglementaires)).",
+          "x-ign-parentValues": [
+            "Arrêté de protection"
+          ]
         },
         {
           "const": "Arrêté de protection des habitats naturels",
           "title": "Arrêté de protection des habitats naturels",
-          "description": "L'arrêté de protection des habitats naturels (APHN) est un outil de protection réglementaire protégeant spécifiquement des habitats naturels en tant que tels (source MNHN (https://inpn.mnhn.fr/programme/espaces-proteges/protections-reglementaires))."
+          "description": "L'arrêté de protection des habitats naturels (APHN) est un outil de protection réglementaire protégeant spécifiquement des habitats naturels en tant que tels (source MNHN (https://inpn.mnhn.fr/programme/espaces-proteges/protections-reglementaires)).",
+          "x-ign-parentValues": [
+            "Arrêté de protection"
+          ]
         },
         {
           "const": "Périmètre de protection d'une réserve naturelle nationale",
           "title": "Périmètre de protection d'une réserve naturelle nationale",
-          "description": "Un périmètre de protection est un outil réglementaire qui peut être institué à proximité d'une réserve naturelle. Son objectif est de limiter les impacts des activités périphériques sur la réserve naturelle par une réglementation spécifique. En fonction des enjeux locaux, cette réglementation peut être identique, plus faible ou plus forte que celle mise en place au sein de la réserve naturelle associée."
+          "description": "Un périmètre de protection est un outil réglementaire qui peut être institué à proximité d'une réserve naturelle. Son objectif est de limiter les impacts des activités périphériques sur la réserve naturelle par une réglementation spécifique. En fonction des enjeux locaux, cette réglementation peut être identique, plus faible ou plus forte que celle mise en place au sein de la réserve naturelle associée.",
+          "x-ign-parentValues": [
+            "Réserve naturelle"
+          ]
         },
         {
           "const": "Périmètre de protection d'une réserve naturelle régionale",
           "title": "Périmètre de protection d'une réserve naturelle régionale",
-          "description": "Un périmètre de protection peut être mis en place en périphérie d’une réserve naturelle. Cet espace constitue une zone tampon autour de l’espace classé, améliorant les échanges écologiques entre la réserve et sa périphérie."
+          "description": "Un périmètre de protection peut être mis en place en périphérie d’une réserve naturelle. Cet espace constitue une zone tampon autour de l’espace classé, améliorant les échanges écologiques entre la réserve et sa périphérie.",
+          "x-ign-parentValues": [
+            "Réserve naturelle"
+          ]
         },
         {
           "const": "Réserve biologique dirigée",
           "title": "Réserve biologique dirigée",
-          "description": "Une réserve biologique dirigée est un espace protégé en milieu forestier, ou en milieu associé à la forêt (landes, mares, tourbières, dunes), dans lequel une gestion conservatoire visant la protection d'espèces et d'habitats remarquables ou menacés est mise en place."
+          "description": "Une réserve biologique dirigée est un espace protégé en milieu forestier, ou en milieu associé à la forêt (landes, mares, tourbières, dunes), dans lequel une gestion conservatoire visant la protection d'espèces et d'habitats remarquables ou menacés est mise en place.",
+          "x-ign-parentValues": [
+            "Réserve biologique"
+          ]
         },
         {
           "const": "Réserve biologique intégrale",
           "title": "Réserve biologique intégrale",
-          "description": "Une réserve biologique intégrale est un espace protégé en milieu forestier, ou en milieu associé à la forêt (landes, mares, tourbières, dunes), laissé en libre évolution pour y étudier la dynamique spontanée des écosystèmes."
+          "description": "Une réserve biologique intégrale est un espace protégé en milieu forestier, ou en milieu associé à la forêt (landes, mares, tourbières, dunes), laissé en libre évolution pour y étudier la dynamique spontanée des écosystèmes.",
+          "x-ign-parentValues": [
+            "Réserve biologique"
+          ]
         },
         {
           "const": "Réserve intégrale",
           "title": "Réserve intégrale",
-          "description": "Une réserve intégrale peut être instituée dans le cœur d’un parc national afin d’assurer, dans un but scientifique, une protection plus grande de certains éléments de la faune et de la flore."
+          "description": "Une réserve intégrale peut être instituée dans le cœur d’un parc national afin d’assurer, dans un but scientifique, une protection plus grande de certains éléments de la faune et de la flore.",
+          "x-ign-parentValues": [
+            "Parc national"
+          ]
         },
         {
           "const": "Réserve naturelle de Corse",
           "title": "Réserve naturelle de Corse",
-          "description": "Réserve naturelle gérée par la collectivité territoriale de Corse"
+          "description": "Réserve naturelle gérée par la collectivité territoriale de Corse",
+          "x-ign-parentValues": [
+            "Réserve naturelle"
+          ]
         },
         {
           "const": "Réserve naturelle nationale",
           "title": "Réserve naturelle nationale",
-          "description": "Espaces remarquables protégés par une réglementation adaptée tenant compte du contexte local."
+          "description": "Espaces remarquables protégés par une réglementation adaptée tenant compte du contexte local.",
+          "x-ign-parentValues": [
+            "Réserve naturelle"
+          ]
         },
         {
           "const": "Réserve naturelle régionale",
           "title": "Réserve naturelle régionale",
-          "description": "Espaces dont la conservation de la faune, de la flore ou du patrimoine géologique présente une importance particulière. La compétence de classement des RNR est confiée aux conseils régionaux."
+          "description": "Espaces dont la conservation de la faune, de la flore ou du patrimoine géologique présente une importance particulière. La compétence de classement des RNR est confiée aux conseils régionaux.",
+          "x-ign-parentValues": [
+            "Réserve naturelle"
+          ]
         },
         {
           "const": "Site inscrit au titre de la Directive Habitats",
           "title": "Site inscrit au titre de la Directive Habitats",
-          "description": "Zones désignées au titre de la Directive Habitats de 1992 visant à assurer le bon état de conservation de certains habitats et espèces (animales et végétales), considérés comme menacés, vulnérables ou rares."
+          "description": "Zones désignées au titre de la Directive Habitats de 1992 visant à assurer le bon état de conservation de certains habitats et espèces (animales et végétales), considérés comme menacés, vulnérables ou rares.",
+          "x-ign-parentValues": [
+            "Site Natura 2000"
+          ]
         },
         {
           "const": "Site inscrit au titre de la Directive Oiseaux",
           "title": "Site inscrit au titre de la Directive Oiseaux",
-          "description": "Zones mises en place dans le cadre de la Directive Oiseaux de 1979 visant à désigner des territoires permettant d’assurer le bon état de conservation d’espèces d’oiseaux menacées, vulnérables ou rares."
+          "description": "Zones mises en place dans le cadre de la Directive Oiseaux de 1979 visant à désigner des territoires permettant d’assurer le bon état de conservation d’espèces d’oiseaux menacées, vulnérables ou rares.",
+          "x-ign-parentValues": [
+            "Site Natura 2000"
+          ]
         },
         {
           "const": "Zone centrale",
           "title": "Zone centrale",
-          "description": "L’aire centrale des réserves de biosphère comprend une zone strictement protégée qui contribue à la conservation des paysages, des écosystèmes, des espèces et de la variation génétique."
+          "description": "L’aire centrale des réserves de biosphère comprend une zone strictement protégée qui contribue à la conservation des paysages, des écosystèmes, des espèces et de la variation génétique.",
+          "x-ign-parentValues": [
+            "Réserve de biosphère"
+          ]
         },
         {
           "const": "Zone cœur",
           "title": "Zone cœur",
-          "description": "Afin de préserver le caractère du parc, ce territoire est soumis à une réglementation particulière qui encadre plus ou moins fortement certaines activités afin de s’assurer de leur compatibilité avec la préservation du patrimoine naturel, culturel et paysager."
+          "description": "Afin de préserver le caractère du parc, ce territoire est soumis à une réglementation particulière qui encadre plus ou moins fortement certaines activités afin de s’assurer de leur compatibilité avec la préservation du patrimoine naturel, culturel et paysager.",
+          "x-ign-parentValues": [
+            "Parc national"
+          ]
         },
         {
           "const": "Zone de transition",
           "title": "Zone de transition",
-          "description": "L’aire de transition des réserves de biosphère est la zone où les communautés encouragent des activités économiques et humaines durables des points de vue socioculturel et écologique."
+          "description": "L’aire de transition des réserves de biosphère est la zone où les communautés encouragent des activités économiques et humaines durables des points de vue socioculturel et écologique.",
+          "x-ign-parentValues": [
+            "Réserve de biosphère"
+          ]
         },
         {
           "const": "Zone protégée",
           "title": "Zone protégée",
-          "description": "Zone protégée."
+          "description": "Zone protégée.",
+          "x-ign-parentValues": [
+            "Zone naturelle"
+          ]
         },
         {
           "const": "Zone tampon",
           "title": "Zone tampon",
-          "description": "La zone tampon des réserves de biosphère entoure ou jouxte l’aire (les aires) centrale(s) et est utilisée pour des activités compatibles avec des pratiques écologiquement viables susceptibles de renforcer la recherche, le suivi, la formation et l’éducation scientifiques."
+          "description": "La zone tampon des réserves de biosphère entoure ou jouxte l’aire (les aires) centrale(s) et est utilisée pour des activités compatibles avec des pratiques écologiquement viables susceptibles de renforcer la recherche, le suivi, la formation et l’éducation scientifiques.",
+          "x-ign-parentValues": [
+            "Réserve de biosphère"
+          ]
         }
       ]
     },

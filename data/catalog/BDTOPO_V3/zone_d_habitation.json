@@ -105,46 +105,71 @@
       "type": "string",
       "title": "Nature détaillée",
       "description": "Précise la 'Nature' de la zone d'habitation.",
+      "x-ign-parentProperty": "nature",
       "oneOf": [
         {
           "const": "Bergerie",
           "title": "Bergerie",
-          "description": "Toponyme de bergerie."
+          "description": "Toponyme de bergerie.",
+          "x-ign-parentValues": [
+            "Grange"
+          ]
         },
         {
           "const": "Cabane",
           "title": "Cabane",
-          "description": "Toponyme de cabane isolée."
+          "description": "Toponyme de cabane isolée.",
+          "x-ign-parentValues": [
+            "Grange"
+          ]
         },
         {
           "const": "Carbet",
           "title": "Carbet",
-          "description": "Habitat communautaire temporaire, en forêt guyannaise."
+          "description": "Habitat communautaire temporaire, en forêt guyannaise.",
+          "x-ign-parentValues": [
+            "Habitat temporaire"
+          ]
         },
         {
           "const": "Chalet",
           "title": "Chalet",
-          "description": "Toponyme de chalet isolé."
+          "description": "Toponyme de chalet isolé.",
+          "x-ign-parentValues": [
+            "Quartier"
+          ]
         },
         {
           "const": "Château fort",
           "title": "Château fort",
-          "description": "Toponyme de château fort."
+          "description": "Toponyme de château fort.",
+          "x-ign-parentValues": [
+            "Château"
+          ]
         },
         {
           "const": "Château ruiné",
           "title": "Château ruiné",
-          "description": "Château ruiné nommé ou important (hors château fort)."
+          "description": "Château ruiné nommé ou important (hors château fort).",
+          "x-ign-parentValues": [
+            "Ruines"
+          ]
         },
         {
           "const": "Eglise ruinée",
           "title": "Eglise ruinée",
-          "description": "Église ruinée."
+          "description": "Église ruinée.",
+          "x-ign-parentValues": [
+            "Ruines"
+          ]
         },
         {
           "const": "Hôtel particulier",
           "title": "Hôtel particulier",
-          "description": "Toponyme d'hôtel particulier célèbre."
+          "description": "Toponyme d'hôtel particulier célèbre.",
+          "x-ign-parentValues": [
+            "Quartier"
+          ]
         },
         {
           "const": "Immeuble",
@@ -153,32 +178,50 @@
           "x-ign-representedFeatures": [
             "Immeuble nommé",
             "Tour d'habitation nommée"
+          ],
+          "x-ign-parentValues": [
+            "Quartier"
           ]
         },
         {
           "const": "Lotissement",
           "title": "Lotissement",
-          "description": "Toponyme de lotissement."
+          "description": "Toponyme de lotissement.",
+          "x-ign-parentValues": [
+            "Quartier"
+          ]
         },
         {
           "const": "Quartier urbain",
           "title": "Quartier urbain",
-          "description": "Quartier d'une ville importante défini par la mairie avec des contours précis, et généralement des conseils de quartier."
+          "description": "Quartier d'une ville importante défini par la mairie avec des contours précis, et généralement des conseils de quartier.",
+          "x-ign-parentValues": [
+            "Quartier"
+          ]
         },
         {
           "const": "Résidence",
           "title": "Résidence",
-          "description": "Toponyme de résidence."
+          "description": "Toponyme de résidence.",
+          "x-ign-parentValues": [
+            "Quartier"
+          ]
         },
         {
           "const": "Tour",
           "title": "Tour",
-          "description": "Toponyme de tour."
+          "description": "Toponyme de tour.",
+          "x-ign-parentValues": [
+            "Château"
+          ]
         },
         {
           "const": "Tour ruinée",
           "title": "Tour ruinée",
-          "description": "Tour ruinée."
+          "description": "Tour ruinée.",
+          "x-ign-parentValues": [
+            "Ruines"
+          ]
         },
         {
           "const": "Village détruit",

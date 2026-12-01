@@ -72,81 +72,127 @@
       "type": "string",
       "title": "Nature détaillée",
       "description": "Cet attribut précise la 'Nature' du cimetière. Si aucune précision n'est connue ou nécessaire, le champ reste vide.",
+      "x-ign-parentProperty": "nature",
       "oneOf": [
         {
           "const": "Cimetière militaire allemand",
           "title": "Cimetière militaire allemand",
-          "description": "Cimetière militaire allemand"
+          "description": "Cimetière militaire allemand",
+          "x-ign-parentValues": [
+            "Militaire étranger"
+          ]
         },
         {
           "const": "Cimetière militaire américain",
           "title": "Cimetière militaire américain",
-          "description": "Cimetière militaire américain"
+          "description": "Cimetière militaire américain",
+          "x-ign-parentValues": [
+            "Militaire étranger"
+          ]
         },
         {
           "const": "Cimetière militaire australien",
           "title": "Cimetière militaire australien",
-          "description": "Cimetière militaire australien"
+          "description": "Cimetière militaire australien",
+          "x-ign-parentValues": [
+            "Militaire étranger"
+          ]
         },
         {
           "const": "Cimetière militaire britannique",
           "title": "Cimetière militaire britannique",
-          "description": "Cimetière militaire britannique"
+          "description": "Cimetière militaire britannique",
+          "x-ign-parentValues": [
+            "Militaire étranger"
+          ]
         },
         {
           "const": "Cimetière militaire canadien",
           "title": "Cimetière militaire canadien",
-          "description": "Cimetière militaire canadien"
+          "description": "Cimetière militaire canadien",
+          "x-ign-parentValues": [
+            "Militaire étranger"
+          ]
         },
         {
           "const": "Cimetière militaire chinois",
           "title": "Cimetière militaire chinois",
-          "description": "Cimetière militaire chinois"
+          "description": "Cimetière militaire chinois",
+          "x-ign-parentValues": [
+            "Militaire étranger"
+          ]
         },
         {
           "const": "Cimetière militaire danois",
           "title": "Cimetière militaire danois",
-          "description": "Cimetière militaire danois"
+          "description": "Cimetière militaire danois",
+          "x-ign-parentValues": [
+            "Militaire étranger"
+          ]
         },
         {
           "const": "Cimetière militaire italien",
           "title": "Cimetière militaire italien",
-          "description": "Cimetière militaire italien"
+          "description": "Cimetière militaire italien",
+          "x-ign-parentValues": [
+            "Militaire étranger"
+          ]
         },
         {
           "const": "Cimetière militaire néerlandais",
           "title": "Cimetière militaire néerlandais",
-          "description": "Cimetière militaire néerlandais"
+          "description": "Cimetière militaire néerlandais",
+          "x-ign-parentValues": [
+            "Militaire étranger"
+          ]
         },
         {
           "const": "Cimetière militaire polonais",
           "title": "Cimetière militaire polonais",
-          "description": "Cimetière militaire polonais"
+          "description": "Cimetière militaire polonais",
+          "x-ign-parentValues": [
+            "Militaire étranger"
+          ]
         },
         {
           "const": "Cimetière militaire portugais",
           "title": "Cimetière militaire portugais",
-          "description": "Cimetière militaire portugais"
+          "description": "Cimetière militaire portugais",
+          "x-ign-parentValues": [
+            "Militaire étranger"
+          ]
         },
         {
           "const": "Cimetière militaire roumain",
           "title": "Cimetière militaire roumain",
-          "description": "Cimetière militaire roumain"
+          "description": "Cimetière militaire roumain",
+          "x-ign-parentValues": [
+            "Militaire étranger"
+          ]
         },
         {
           "const": "Cimetière militaire russe",
           "title": "Cimetière militaire russe",
-          "description": "Cimetière militaire russe"
+          "description": "Cimetière militaire russe",
+          "x-ign-parentValues": [
+            "Militaire étranger"
+          ]
         },
         {
           "const": "Cimetière militaire tchécoslovaque",
           "title": "Cimetière militaire tchécoslovaque",
-          "description": "Cimetière militaire tchécoslovaque"
+          "description": "Cimetière militaire tchécoslovaque",
+          "x-ign-parentValues": [
+            "Militaire étranger"
+          ]
         },
         {
           "const": "Nécropole nationale",
           "title": "Nécropole nationale",
-          "description": "Les nécropoles nationales ont pour but de regrouper les corps des combattants « morts pour la France » avec des sépultures perpétuelles. Ces nécropoles sont la propriété de l’État français qui en assure la garde et l'entretien."
+          "description": "Les nécropoles nationales ont pour but de regrouper les corps des combattants « morts pour la France » avec des sépultures perpétuelles. Ces nécropoles sont la propriété de l’État français qui en assure la garde et l'entretien.",
+          "x-ign-parentValues": [
+            "Militaire"
+          ]
         }
       ]
     },

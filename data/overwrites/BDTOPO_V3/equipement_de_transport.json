@@ -203,6 +203,7 @@
       "type": "string",
       "title": "Nature détaillée",
       "description": "Cet attribut précise la 'Nature' de l'équipement.",
+      "x-ign-parentProperty": "nature",
       "oneOf": [
         {
           "const": "Aire de camping-cars",
@@ -212,37 +213,58 @@
             "Aire de camping-car",
             "Aire de stationnement pour camping-cars",
             "Aire de services pour camping-cars"
+          ],
+          "x-ign-parentValues": [
+            "Parking"
           ]
         },
         {
           "const": "Aire de covoiturage",
           "title": "Aire de covoiturage",
-          "description": "Aire de covoiturage"
+          "description": "Aire de covoiturage",
+          "x-ign-parentValues": [
+            "Parking"
+          ]
         },
         {
           "const": "Aire de repos",
           "title": "Aire de repos",
-          "description": "Espace aménagé à l ‘écart des chaussées d’autoroutes, pour permettre aux usagers de s'arrêter pour s'alimenter et se reposer."
+          "description": "Espace aménagé à l ‘écart des chaussées d’autoroutes, pour permettre aux usagers de s'arrêter pour s'alimenter et se reposer.",
+          "x-ign-parentValues": [
+            "Aire de repos ou de service"
+          ]
         },
         {
           "const": "Aire de service",
           "title": "Aire de service",
-          "description": "Espace aménagé à l ‘écart des chaussées d’autoroutes, pour permettre aux usagers de ravitailler leur véhicule en carburant ou de recharger leurs batteries."
+          "description": "Espace aménagé à l ‘écart des chaussées d’autoroutes, pour permettre aux usagers de ravitailler leur véhicule en carburant ou de recharger leurs batteries.",
+          "x-ign-parentValues": [
+            "Aire de repos ou de service"
+          ]
         },
         {
           "const": "Arrêt de fret",
           "title": "Arrêt de fret",
-          "description": "Arrêt de fret, site où le déchargement de fret est occasionnel, sans infrastructures administratives."
+          "description": "Arrêt de fret, site où le déchargement de fret est occasionnel, sans infrastructures administratives.",
+          "x-ign-parentValues": [
+            "Gare fret uniquement"
+          ]
         },
         {
           "const": "Arrêt routier ferroviaire",
           "title": "Arrêt routier ferroviaire",
-          "description": "Arrêt routier ferroviaire"
+          "description": "Arrêt routier ferroviaire",
+          "x-ign-parentValues": [
+            "Arrêt voyageurs"
+          ]
         },
         {
           "const": "Arrêt touristique saisonnier",
           "title": "Arrêt touristique saisonnier",
-          "description": "Arrêt ferroviaire touristique sur une ligne à exploitation saisonnière."
+          "description": "Arrêt ferroviaire touristique sur une ligne à exploitation saisonnière.",
+          "x-ign-parentValues": [
+            "Arrêt voyageurs"
+          ]
         },
         {
           "const": "Bassin",
@@ -251,6 +273,9 @@
           "x-ign-representedFeatures": [
             "Bassin portuaire nommé",
             "Darse"
+          ],
+          "x-ign-parentValues": [
+            "Port"
           ]
         },
         {
@@ -261,12 +286,18 @@
             "Point de charge",
             "IRVE",
             "Infrastructure de recharge de véhicule électrique"
+          ],
+          "x-ign-parentValues": [
+            "Service dédié aux véhicules"
           ]
         },
         {
           "const": "Dégrad",
           "title": "Dégrad",
-          "description": "En Guyane, plage fluviale parfois sommairement aménagée permettant l'accostage de petites embarcations (pirogues...)."
+          "description": "En Guyane, plage fluviale parfois sommairement aménagée permettant l'accostage de petites embarcations (pirogues...).",
+          "x-ign-parentValues": [
+            "Port"
+          ]
         },
         {
           "const": "Echangeur",
@@ -275,6 +306,9 @@
           "x-ign-representedFeatures": [
             "Echangeur nommé",
             "Echangeur autoroutier"
+          ],
+          "x-ign-parentValues": [
+            "Carrefour"
           ]
         },
         {
@@ -285,6 +319,9 @@
             "Echangeur nommé complet",
             "Echangeur autoroutier complet",
             "Echangeur complet numeroté"
+          ],
+          "x-ign-parentValues": [
+            "Carrefour"
           ]
         },
         {
@@ -295,92 +332,146 @@
             "Echangeur nommé partiel",
             "Echangeur autoroutier partiel",
             "Echangeur partiel numeroté"
+          ],
+          "x-ign-parentValues": [
+            "Carrefour"
           ]
         },
         {
           "const": "Gare funiculaire",
           "title": "Gare funiculaire",
-          "description": "Gare funiculaire"
+          "description": "Gare funiculaire",
+          "x-ign-parentValues": [
+            "Gare voyageurs uniquement"
+          ]
         },
         {
           "const": "Gare RER",
           "title": "Gare RER",
-          "description": "Gare RER ( Réseau Express Régional, en Ile de France)"
+          "description": "Gare RER ( Réseau Express Régional, en Ile de France)",
+          "x-ign-parentValues": [
+            "Gare voyageurs uniquement"
+          ]
         },
         {
           "const": "Gare télécabine",
           "title": "Gare télécabine",
-          "description": "Gare initiale ou finale d'un parcours en télécabine."
+          "description": "Gare initiale ou finale d'un parcours en télécabine.",
+          "x-ign-parentValues": [
+            "Gare téléphérique"
+          ]
         },
         {
           "const": "Gare téléphérique intermédiaire",
           "title": "Gare téléphérique intermédiaire",
-          "description": "Gare téléphérique intermédiaire, dans le cas d'une parcours en téléphérique avec changement de cabine."
+          "description": "Gare téléphérique intermédiaire, dans le cas d'une parcours en téléphérique avec changement de cabine.",
+          "x-ign-parentValues": [
+            "Gare téléphérique"
+          ]
         },
         {
           "const": "Gare TGV",
           "title": "Gare TGV",
-          "description": "Nouvelle gare créée lors de établissement d'une ligne à grande vitesse."
+          "description": "Nouvelle gare créée lors de établissement d'une ligne à grande vitesse.",
+          "x-ign-parentValues": [
+            "Gare voyageurs uniquement"
+          ]
         },
         {
           "const": "Gare touristique saisonnière",
           "title": "Gare touristique saisonnière",
-          "description": "Gare ferroviaire touristique sur une ligne à exploitation saisonnière."
+          "description": "Gare ferroviaire touristique sur une ligne à exploitation saisonnière.",
+          "x-ign-parentValues": [
+            "Gare voyageurs uniquement"
+          ]
         },
         {
           "const": "Halte fluviale",
           "title": "Halte fluviale",
-          "description": "Halte fluviale"
+          "description": "Halte fluviale",
+          "x-ign-parentValues": [
+            "Port"
+          ]
         },
         {
           "const": "Location vélo",
           "title": "Location vélo",
-          "description": "Lieu de location de bicyclettes."
+          "description": "Lieu de location de bicyclettes.",
+          "x-ign-parentValues": [
+            "Service dédié aux vélos"
+          ]
         },
         {
           "const": "Parking couvert",
           "title": "Parking couvert",
-          "description": "Parking à niveau, mais couvert."
+          "description": "Parking à niveau, mais couvert.",
+          "x-ign-parentValues": [
+            "Parking"
+          ]
         },
         {
           "const": "Parking relais",
           "title": "Parking relais",
-          "description": "Parking relais, d'accès contrôlé, près d'une gare généralement, destiné principalement au stationnement des véhicules des abonnés prenant le train pour se rendre sur leur lieu de travail."
+          "description": "Parking relais, d'accès contrôlé, près d'une gare généralement, destiné principalement au stationnement des véhicules des abonnés prenant le train pour se rendre sur leur lieu de travail.",
+          "x-ign-parentValues": [
+            "Parking"
+          ]
         },
         {
           "const": "Parking souterrain",
           "title": "Parking souterrain",
-          "description": "Parking entièrement souterrain."
+          "description": "Parking entièrement souterrain.",
+          "x-ign-parentValues": [
+            "Parking"
+          ]
         },
         {
           "const": "Parking touristique",
           "title": "Parking touristique",
-          "description": "Parc à voitures aménagé, pouvant proposer moins de 25 places, servant de support à une activité touristique (escalade, départ de randonnées, départ de remontée mécanique, plage, ...)."
+          "description": "Parc à voitures aménagé, pouvant proposer moins de 25 places, servant de support à une activité touristique (escalade, départ de randonnées, départ de remontée mécanique, plage, ...).",
+          "x-ign-parentValues": [
+            "Parking"
+          ]
         },
         {
           "const": "Parking vélo",
           "title": "Parking vélo",
-          "description": "dans le cadre d'aménagement multimodal, parking réservé aux deux-roues, généralement situé près d'un arrêt ou d'une gare."
+          "description": "dans le cadre d'aménagement multimodal, parking réservé aux deux-roues, généralement situé près d'un arrêt ou d'une gare.",
+          "x-ign-parentValues": [
+            "Service dédié aux vélos"
+          ]
         },
         {
           "const": "Plate-forme multimodale",
           "title": "Plate-forme multimodale",
-          "description": "Pôle d'échange de transport de voyageurs."
+          "description": "Pôle d'échange de transport de voyageurs.",
+          "x-ign-parentValues": [
+            "Autre équipement"
+          ]
         },
         {
           "const": "Port de commerce",
           "title": "Port de commerce",
-          "description": "Port dont l’une des fonctions est le chargement et le déchargement de marchandises commerciales."
+          "description": "Port dont l’une des fonctions est le chargement et le déchargement de marchandises commerciales.",
+          "x-ign-parentValues": [
+            "Port"
+          ]
         },
         {
           "const": "Port de pêche",
           "title": "Port de pêche",
-          "description": "Port réservé aux embarcations ou aux navires de pêche."
+          "description": "Port réservé aux embarcations ou aux navires de pêche.",
+          "x-ign-parentValues": [
+            "Port"
+          ]
         },
         {
           "const": "Port de plaisance",
           "title": "Port de plaisance",
-          "description": "Port situé en bord de mer ou de rivière dédié aux bateaux de plaisance à voile ou à moteur."
+          "description": "Port situé en bord de mer ou de rivière dédié aux bateaux de plaisance à voile ou à moteur.",
+          "x-ign-parentValues": [
+            "Port"
+          ]
         },
         {
           "const": "Rond-point",
@@ -389,22 +480,34 @@
           "x-ign-representedFeatures": [
             "Rond-point nommé",
             "Giratoire nommé"
+          ],
+          "x-ign-parentValues": [
+            "Carrefour"
           ]
         },
         {
           "const": "Station d'auto-partage",
           "title": "Station d'auto-partage",
-          "description": "Station d'auto-partage"
+          "description": "Station d'auto-partage",
+          "x-ign-parentValues": [
+            "Service dédié aux véhicules"
+          ]
         },
         {
           "const": "Station de vélo en libre service",
           "title": "Station de vélo en libre service",
-          "description": "Ensemble de bornes permettant la location de vélos en libre service."
+          "description": "Ensemble de bornes permettant la location de vélos en libre service.",
+          "x-ign-parentValues": [
+            "Service dédié aux vélos"
+          ]
         },
         {
           "const": "Station service",
           "title": "Station service",
-          "description": "Station de distribution de carburant ou de rechargement de véhicules automobiles."
+          "description": "Station de distribution de carburant ou de rechargement de véhicules automobiles.",
+          "x-ign-parentValues": [
+            "Service dédié aux véhicules"
+          ]
         }
       ]
     },

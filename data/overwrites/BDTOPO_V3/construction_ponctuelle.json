@@ -109,46 +109,71 @@
       "type": "string",
       "title": "Nature détaillée",
       "description": "Cet attribut précise la 'Nature' de la construction.",
+      "x-ign-parentProperty": "nature",
       "oneOf": [
         {
           "const": "Antenne-relais",
           "title": "Antenne-relais",
-          "description": "Antenne-relais"
+          "description": "Antenne-relais",
+          "x-ign-parentValues": [
+            "Antenne"
+          ]
         },
         {
           "const": "Campanile",
           "title": "Campanile",
-          "description": "Campanile"
+          "description": "Campanile",
+          "x-ign-parentValues": [
+            "Clocher"
+          ]
         },
         {
           "const": "Chevalement",
           "title": "Chevalement",
-          "description": "Structure verticale servant à descendre les mineurs."
+          "description": "Structure verticale servant à descendre les mineurs.",
+          "x-ign-parentValues": [
+            "Autre construction élevée"
+          ]
         },
         {
           "const": "Mât d'éclairage",
           "title": "Mât d'éclairage",
-          "description": "Mât élevé supportant l'éclairage puissant d'un équipement sportif ou d'une zone industrielle."
+          "description": "Mât élevé supportant l'éclairage puissant d'un équipement sportif ou d'une zone industrielle.",
+          "x-ign-parentValues": [
+            "Autre construction élevée"
+          ]
         },
         {
           "const": "Mât de mesure",
           "title": "Mât de mesure",
-          "description": "Antenne destinée à mesurer les paramètres éoliens"
+          "description": "Antenne destinée à mesurer les paramètres éoliens",
+          "x-ign-parentValues": [
+            "Autre construction élevée"
+          ]
         },
         {
           "const": "Oratoire",
           "title": "Oratoire",
-          "description": "Oratoire"
+          "description": "Oratoire",
+          "x-ign-parentValues": [
+            "Croix"
+          ]
         },
         {
           "const": "Puits de gaz",
           "title": "Puits de gaz",
-          "description": "Puits de gaz"
+          "description": "Puits de gaz",
+          "x-ign-parentValues": [
+            "Puits d'hydrocarbures"
+          ]
         },
         {
           "const": "Puits de pétrole",
           "title": "Puits de pétrole",
-          "description": "Puits de pétrole"
+          "description": "Puits de pétrole",
+          "x-ign-parentValues": [
+            "Puits d'hydrocarbures"
+          ]
         },
         {
           "const": "Pylône de pont",
@@ -157,42 +182,66 @@
           "x-ign-representedFeatures": [
             "Pylône de pont à haubans",
             "Pylône de pont suspendu"
+          ],
+          "x-ign-parentValues": [
+            "Autre construction élevée"
           ]
         },
         {
           "const": "Pylône météo",
           "title": "Pylône météo",
-          "description": "Pylône supportant des instruments de mesure météorologique."
+          "description": "Pylône supportant des instruments de mesure météorologique.",
+          "x-ign-parentValues": [
+            "Antenne"
+          ]
         },
         {
           "const": "Radôme",
           "title": "Radôme",
-          "description": "Antenne munie d'un radôme"
+          "description": "Antenne munie d'un radôme",
+          "x-ign-parentValues": [
+            "Antenne"
+          ]
         },
         {
           "const": "Statue",
           "title": "Statue",
-          "description": "Statue"
+          "description": "Statue",
+          "x-ign-parentValues": [
+            "Croix"
+          ]
         },
         {
           "const": "Structure artificielle d'escalade",
           "title": "Structure artificielle d'escalade",
-          "description": "Structure artificielle d'escalade de plein air de grande hauteur"
+          "description": "Structure artificielle d'escalade de plein air de grande hauteur",
+          "x-ign-parentValues": [
+            "Autre construction élevée"
+          ]
         },
         {
           "const": "Tour de guet",
           "title": "Tour de guet",
-          "description": "Tour de guet, notamment pour la surveillance forestière par les services de lutte contre les incendies."
+          "description": "Tour de guet, notamment pour la surveillance forestière par les services de lutte contre les incendies.",
+          "x-ign-parentValues": [
+            "Autre construction élevée"
+          ]
         },
         {
           "const": "Tour hertzienne",
           "title": "Tour hertzienne",
-          "description": "Tour hertzienne"
+          "description": "Tour hertzienne",
+          "x-ign-parentValues": [
+            "Antenne"
+          ]
         },
         {
           "const": "Vierge",
           "title": "Vierge",
-          "description": "Vierge"
+          "description": "Vierge",
+          "x-ign-parentValues": [
+            "Croix"
+          ]
         }
       ]
     },

@@ -733,6 +733,7 @@
       "type": "string",
       "title": "Nature de la restriction",
       "description": "Nature précise de la restriction portée par un tronçon de route où la circulation automobile est possible mais restreinte à des ayants droit ou partagée avec la circulation cycliste.",
+      "x-ign-parentProperty": "acces_pieton",
       "oneOf": [
         {
           "const": "Aménagement mixte hors voie verte",
@@ -761,7 +762,10 @@
         {
           "const": "Interdit à la descente",
           "title": "Interdit à la descente",
-          "description": "Valeur utilisée pour un cas particulier d'un sentier empruntable uniquement à la montée pour des raisons de sécurité (gorges du Verdon)."
+          "description": "Valeur utilisée pour un cas particulier d'un sentier empruntable uniquement à la montée pour des raisons de sécurité (gorges du Verdon).",
+          "x-ign-parentValues": [
+            "Passage difficile"
+          ]
         },
         {
           "const": "Passage barré",
