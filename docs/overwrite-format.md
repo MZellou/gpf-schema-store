@@ -65,3 +65,26 @@ Two optional root fields keep track of how an overwrite was written. They are ke
   * `tool` (optional) : the tool / model used when `by` is `ai`
   * `date` (optional) : generation date (`YYYY-MM-DD`)
   * `reviewed` (optional) : `{ by, date? }` when a human reviewed the content (missing => not reviewed)
+
+## Value hierarchy (`x-ign-parentProperty`, `x-ign-parentValues`)
+
+Some code lists refine another one: each `nature_detaillee` value belongs to a `nature` value. The link is kept on the child property and propagated to `data/catalog` :
+
+```json
+{
+  "name": "nature_detaillee",
+  "type": "string",
+  "title": "Nature détaillée",
+  "description": "…",
+  "x-ign-parentProperty": "nature",
+  "oneOf": [
+    { "const": "Mine souterraine", "title": "Mine souterraine", "x-ign-parentValues": ["Mine"] }
+  ]
+}
+```
+
+* `x-ign-parentProperty` (optional, property level) : name of the parent property, which must have a `oneOf`.
+* `x-ign-parentValues` (optional, value level) : `const` values of the parent property this value refines. Missing => the value is allowed with any parent value (e.g. `batiment.usage_1`).
+
+For BDTOPO_V3, the links come from `attribute_value.master_value` of the BDUNI documentation.
+

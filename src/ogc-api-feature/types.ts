@@ -33,6 +33,7 @@ export const zOgcCollectionPropertyEnumValue = z.strictObject({
   title: z.string(),
   description: z.string().optional(),
   'x-ign-representedFeatures': z.array(z.string()).optional(),
+  'x-ign-parentValues': z.array(z.string()).optional(),
 });
 
 export type OgcCollectionPropertyEnumValue = z.infer<typeof zOgcCollectionPropertyEnumValue>;
@@ -45,6 +46,7 @@ export const zOgcCollectionProperty = z.strictObject({
   format: z.string().optional(),
   title: z.string().optional(),
   description: z.string().optional(),
+  'x-ign-parentProperty': z.string().optional(),
   oneOf: z.array(zOgcCollectionPropertyEnumValue).optional(),
   'x-ogc-role': z.enum(['id', 'primary-geometry']).optional(),
 });

@@ -253,4 +253,24 @@ describe('mergeCollectionSchema', () => {
     expect(overwrite).toEqual(overwriteSnapshot)
   })
 
+  it('propagates the parent property and the parent values of a child property', () => {
+    const overwrite = makeOverwrite({
+      properties: [
+        {
+          name: 'nature',
+          type: 'string',
+          title: 'Nature détaillée',
+          description: 'Child',
+          'x-ign-parentProperty': 'categorie',
+          oneOf: [{ const: 'Mine souterraine', title: 'Mine souterraine', 'x-ign-parentValues': ['Mine'] }],
+        },
+      ],
+    })
+
+    const nature = merge(base, overwrite).properties.find((property) => property.name === 'nature')
+
+    expect(nature?.['x-ign-parentProperty']).toBe('categorie')
+    expect(nature?.oneOf?.[0]['x-ign-parentValues']).toEqual(['Mine'])
+  })
+
 })

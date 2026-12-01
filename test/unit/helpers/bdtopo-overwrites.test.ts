@@ -41,6 +41,7 @@ const PROPERTY_KEYS = new Set([
   'type',
   'title',
   'description',
+  'x-ign-parentProperty',
   'oneOf',
 ]);
 
@@ -49,6 +50,7 @@ const ONE_OF_KEYS = new Set([
   'title',
   'description',
   'x-ign-representedFeatures',
+  'x-ign-parentValues',
 ]);
 
 type RawOverwrite = {
@@ -125,6 +127,27 @@ describe('BDTOPO overwrite structural validation', () => {
             }
             if (value['x-ign-representedFeatures'] !== undefined) {
               expect(Array.isArray(value['x-ign-representedFeatures'])).toBe(true);
+            }
+          }
+        }
+      });
+
+      it('links child values only to existing parent values', () => {
+        const properties = data.properties as Array<Record<string, unknown>>;
+        const byName = new Map(properties.map((property) => [property.name as string, property]));
+        for (const property of properties) {
+          const parentName = property['x-ign-parentProperty'] as string | undefined;
+          const values = (property.oneOf ?? []) as Array<Record<string, unknown>>;
+          if (parentName === undefined) {
+            expect(values.some((value) => 'x-ign-parentValues' in value)).toBe(false);
+            continue;
+          }
+          const parent = byName.get(parentName);
+          expect(parent?.oneOf, `${property.name} -> ${parentName}`).toBeDefined();
+          const parentConsts = new Set((parent!.oneOf as Array<{ const: string }>).map((value) => value.const));
+          for (const value of values) {
+            for (const parentValue of (value['x-ign-parentValues'] ?? []) as string[]) {
+              expect(parentConsts.has(parentValue), `${property.name}=${value.const} -> ${parentValue}`).toBe(true);
             }
           }
         }

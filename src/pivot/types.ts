@@ -59,6 +59,7 @@ export type EnrichedCollection = {
 export type EnrichedCollectionProperty = SourceCollectionProperty & {
   title?: string;
   description?: string;
+  'x-ign-parentProperty'?: string;
   oneOf?: EnrichedCollectionValue[];
 };
 
@@ -67,5 +68,6 @@ export type EnrichedCollectionValue = {
   title: string;
   description?: string;
   'x-ign-representedFeatures'?: string[];
+  'x-ign-parentValues'?: string[];
 };
 

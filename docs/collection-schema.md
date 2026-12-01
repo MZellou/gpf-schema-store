@@ -41,6 +41,9 @@ Each property entry can contain:
 - `description` (optional): property description.
 - `oneOf` (optional): list of enumerated code list values.
 - `x-ogc-role` (optional): `id` or `primary-geometry`.
+- `x-ign-parentProperty` (optional): name of the property whose values classify this one (e.g. `nature` for `nature_detaillee`).
+
+Each `oneOf` value can carry `x-ign-representedFeatures` (represented feature labels) and `x-ign-parentValues`: the values of `x-ign-parentProperty` this value refines. A value without `x-ign-parentValues` is allowed with any value of the parent property.
 
 Geometry properties are modeled with `format: "geometry-{type}"` and `x-ogc-role: "primary-geometry"`.
 

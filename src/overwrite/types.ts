@@ -14,6 +14,7 @@ export const zCollectionOverwriteValue = z.strictObject({
   title: z.string(),
   description: z.string().optional(),
   'x-ign-representedFeatures': zRepresentedFeatures.optional(),
+  'x-ign-parentValues': z.array(z.string().min(1)).min(1).optional(),
 });
 
 export type CollectionOverwriteValue = z.infer<typeof zCollectionOverwriteValue>;
@@ -24,6 +25,7 @@ export const zCollectionOverwriteProperty = z.strictObject({
   type: z.string(),
   title: z.string(),
   description: z.string(),
+  'x-ign-parentProperty': z.string().min(1).optional(),
   oneOf: z.array(zCollectionOverwriteValue).optional(),
 });
 

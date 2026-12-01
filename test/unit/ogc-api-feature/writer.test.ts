@@ -172,4 +172,25 @@ describe('renderCollectionSchema', () => {
       'x-ogc-role': 'primary-geometry',
     });
   });
+
+  it('renders the parent property and the parent values of a child property', () => {
+    const schema = renderCollectionSchema({
+      id: 'NS:feature',
+      namespace: 'NS',
+      name: 'feature',
+      title: 'Feature',
+      description: 'Feature description',
+      properties: [
+        {
+          name: 'nature_detaillee',
+          type: 'string',
+          'x-ign-parentProperty': 'nature',
+          oneOf: [{ const: 'Mine souterraine', title: 'Mine souterraine', 'x-ign-parentValues': ['Mine'] }],
+        },
+      ],
+    });
+
+    expect(schema.properties.nature_detaillee['x-ign-parentProperty']).toBe('nature');
+    expect(schema.properties.nature_detaillee.oneOf?.[0]['x-ign-parentValues']).toEqual(['Mine']);
+  });
 });

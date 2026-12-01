@@ -94,6 +94,9 @@ function renderProperty(property: EnrichedCollectionProperty): OgcCollectionProp
   if (property.description !== undefined) {
     rendered.description = property.description;
   }
+  if (property['x-ign-parentProperty'] !== undefined) {
+    rendered['x-ign-parentProperty'] = property['x-ign-parentProperty'];
+  }
   if (property.oneOf !== undefined) {
     rendered.oneOf = structuredClone(property.oneOf);
   }

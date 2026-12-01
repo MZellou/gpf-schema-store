@@ -52,6 +52,10 @@ const debug = debuglog('gpf-schema-store:merge');
  * | title       | overwrite        |
  * | description | overwrite        |
  * | oneOf       | overwrite        |
+ * | x-ign-parentProperty | overwrite |
+ *
+ * `x-ign-parentProperty` names the property whose values the `x-ign-parentValues`
+ * of each oneOf value refer to (e.g. nature_detaillee -> nature).
  */
 
 function mergeProperty(
@@ -68,6 +72,10 @@ function mergeProperty(
     title: overwriteProperty.title,
     description: overwriteProperty.description,
   };
+
+  if (overwriteProperty['x-ign-parentProperty'] !== undefined) {
+    merged['x-ign-parentProperty'] = overwriteProperty['x-ign-parentProperty'];
+  }
 
   if (overwriteProperty.oneOf !== undefined) {
     merged.oneOf = overwriteProperty.oneOf;
