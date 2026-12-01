@@ -5,6 +5,9 @@
   "title": "Haie",
   "x-ign-theme": "Occupation du sol",
   "description": "Axe d'une haie. La Haie est définie comme une clôture naturelle composée d’arbres, d’arbustes, d’épines ou de branchages et servant à délimiter ou à protéger un champ.",
+  "x-ign-representedFeatures": [
+    "Haie"
+  ],
   "properties": {
     "cleabs": {
       "type": "string",

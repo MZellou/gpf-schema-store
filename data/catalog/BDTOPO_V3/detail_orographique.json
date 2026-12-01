@@ -34,7 +34,10 @@
         {
           "const": "Col",
           "title": "Col",
-          "description": "Point de passage imposé par la configuration du relief."
+          "description": "Point de passage imposé par la configuration du relief.",
+          "x-ign-representedFeatures": [
+            "Passage entre deux sommets"
+          ]
         },
         {
           "const": "Crête",
@@ -85,7 +88,10 @@
         {
           "const": "Gouffre",
           "title": "Gouffre",
-          "description": "Excavation dont l’ouverture se situe dans le sol."
+          "description": "Excavation dont l’ouverture se situe dans le sol.",
+          "x-ign-representedFeatures": [
+            "Aven"
+          ]
         },
         {
           "const": "Grotte",
@@ -108,7 +114,10 @@
         {
           "const": "Isthme",
           "title": "Isthme",
-          "description": "Bande de terre étroite entre deux mers, réunissant deux terres."
+          "description": "Bande de terre étroite entre deux mers, réunissant deux terres.",
+          "x-ign-representedFeatures": [
+            "Cordon littoral"
+          ]
         },
         {
           "const": "Montagne",
@@ -127,12 +136,18 @@
         {
           "const": "Plage",
           "title": "Plage",
-          "description": "Zone littorale marquée par le flux et le reflux des marées."
+          "description": "Zone littorale marquée par le flux et le reflux des marées.",
+          "x-ign-representedFeatures": [
+            "Grève"
+          ]
         },
         {
           "const": "Plaine",
           "title": "Plaine",
-          "description": "Zone de surface terrestre caractérisée par une relative planéité."
+          "description": "Zone de surface terrestre caractérisée par une relative planéité.",
+          "x-ign-representedFeatures": [
+            "Plateau"
+          ]
         },
         {
           "const": "Récif",
@@ -187,12 +202,18 @@
         {
           "const": "Versant",
           "title": "Versant",
-          "description": "Plan incliné joignant une ligne de crête et un thalweg."
+          "description": "Plan incliné joignant une ligne de crête et un thalweg.",
+          "x-ign-representedFeatures": [
+            "Coteau"
+          ]
         },
         {
           "const": "Volcan",
           "title": "Volcan",
-          "description": "Toute forme de relief témoignant d’une activité volcanique."
+          "description": "Toute forme de relief témoignant d’une activité volcanique.",
+          "x-ign-representedFeatures": [
+            "Cratère"
+          ]
         }
       ]
     },
@@ -238,6 +259,9 @@
           "const": "Cave",
           "title": "Cave",
           "description": "Grotte naturelle utilisée pour le vieillissement, la conservation ou la culture de produits alimentaires.",
+          "x-ign-representedFeatures": [
+            "Cave naturelle"
+          ],
           "x-ign-parentValues": [
             "Grotte"
           ]
@@ -246,6 +270,9 @@
           "const": "Cheminée de fée",
           "title": "Cheminée de fée",
           "description": "Grande colonne naturelle faite de roches friables, le plus souvent sédimentaires, et dont le sommet est constitué d'une roche résistant mieux à l'érosion.",
+          "x-ign-representedFeatures": [
+            "Demoiselle coiffée"
+          ],
           "x-ign-parentValues": [
             "Rochers"
           ]
@@ -262,6 +289,9 @@
           "const": "Inselberg",
           "title": "Inselberg",
           "description": "Relief isolé (colline ou un petit massif) qui, en Guyane, domine significativement une plaine ou un plateau.",
+          "x-ign-representedFeatures": [
+            "Inselberg (Guyane)"
+          ],
           "x-ign-parentValues": [
             "Sommet"
           ]
@@ -270,6 +300,9 @@
           "const": "Presqu'île",
           "title": "Presqu'île",
           "description": "Partie saillante d'une côte, reliée à la terre par un isthme.",
+          "x-ign-representedFeatures": [
+            "Tombolo"
+          ],
           "x-ign-parentValues": [
             "Ile"
           ]

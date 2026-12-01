@@ -79,5 +79,8 @@
   ],
   "required": [
     "cleabs"
+  ],
+  "x-ign-representedFeatures": [
+    "Département"
   ]
 }

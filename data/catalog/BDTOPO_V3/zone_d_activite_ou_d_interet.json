@@ -100,6 +100,9 @@
           "const": "Aire d'accueil des gens du voyage",
           "title": "Aire d'accueil des gens du voyage",
           "description": "Espace aménagé et réservé pour l'accueil des gens du voyage.",
+          "x-ign-representedFeatures": [
+            "Aire d’accueil des gens du voyage"
+          ],
           "x-ign-parentValues": [
             "Administratif ou militaire"
           ]
@@ -197,6 +200,9 @@
           "const": "Baignade surveillée",
           "title": "Baignade surveillée",
           "description": "Poste de surveillance de plage (en bord de mer ou en eau douce) bénéficiant d’installations fixes, avec surveillance assurée par un maître-nageur qui a les moyens de prévenir rapidement les centres de secours. Ne pas confondre avec baignade aménagée, hors spécification.",
+          "x-ign-representedFeatures": [
+            "Poste de secours"
+          ],
           "x-ign-parentValues": [
             "Sport"
           ]
@@ -260,6 +266,9 @@
           "const": "Capitainerie",
           "title": "Capitainerie",
           "description": "Bâtiment regroupant les différents services pour la gestion d'un port maritime ou fluvial.",
+          "x-ign-representedFeatures": [
+            "Bureau du port"
+          ],
           "x-ign-parentValues": [
             "Administratif ou militaire"
           ]
@@ -358,6 +367,9 @@
           "const": "Centre équestre",
           "title": "Centre équestre",
           "description": "Un centre équestre est un lieu où s'enseigne et se pratique l'équitation à destination du grand public. A l’exclusion des centres purement d’élevage et des centres de chevaux de \"louage\".",
+          "x-ign-representedFeatures": [
+            "Poney club"
+          ],
           "x-ign-parentValues": [
             "Sport"
           ]
@@ -484,6 +496,9 @@
           "const": "Culte israélite",
           "title": "Culte israélite",
           "description": "Bâtiment réservé à l’exercice du culte israélite.",
+          "x-ign-representedFeatures": [
+            "Synagogue"
+          ],
           "x-ign-parentValues": [
             "Religieux"
           ]
@@ -492,6 +507,9 @@
           "const": "Culte musulman",
           "title": "Culte musulman",
           "description": "Bâtiment réservé à l’exercice du culte musulman.",
+          "x-ign-representedFeatures": [
+            "Mosquée"
+          ],
           "x-ign-parentValues": [
             "Religieux"
           ]
@@ -832,6 +850,9 @@
           "const": "Etablissement thermal",
           "title": "Etablissement thermal",
           "description": "Etablissement où l’on utilise les eaux médicinales à des fins thérapeutiques.",
+          "x-ign-representedFeatures": [
+            "Centre de thalassothérapie"
+          ],
           "x-ign-parentValues": [
             "Santé"
           ]
@@ -891,6 +912,9 @@
           "const": "Haras",
           "title": "Haras",
           "description": "Lieu ou établissement destiné à la reproduction de l’espèce chevaline, à l’amélioration des races de chevaux par la sélection des étalons.",
+          "x-ign-representedFeatures": [
+            "Haras national"
+          ],
           "x-ign-parentValues": [
             "Industriel et commercial"
           ]
@@ -953,6 +977,9 @@
           "const": "Hôtel de département",
           "title": "Hôtel de département",
           "description": "Bâtiment où siège le conseil départemental.",
+          "x-ign-representedFeatures": [
+            "Hôtel de département annexe"
+          ],
           "x-ign-parentValues": [
             "Administratif ou militaire"
           ]
@@ -961,6 +988,9 @@
           "const": "Hôtel de région",
           "title": "Hôtel de région",
           "description": "Bâtiment où siège le conseil régional",
+          "x-ign-representedFeatures": [
+            "Hôtel de région annexe"
+          ],
           "x-ign-parentValues": [
             "Administratif ou militaire"
           ]
@@ -1039,6 +1069,9 @@
           "const": "Marais salant",
           "title": "Marais salant",
           "description": "Zone constituée de bassins creusés à proximité des côtes pour extraire le sel de l’eau de mer par évaporation.",
+          "x-ign-representedFeatures": [
+            "Marais salants"
+          ],
           "x-ign-parentValues": [
             "Industriel et commercial"
           ]
@@ -1211,6 +1244,9 @@
           "const": "Parc des expositions",
           "title": "Parc des expositions",
           "description": "Parc d'exposition à vocation commerciale ou culturelle.",
+          "x-ign-representedFeatures": [
+            "Palais des congrès"
+          ],
           "x-ign-parentValues": [
             "Culture et loisirs"
           ]
@@ -1418,6 +1454,10 @@
           "const": "Siège d'EPCI",
           "title": "Siège d'EPCI",
           "description": "Siège d'intercommunalité.",
+          "x-ign-representedFeatures": [
+            "EPCI (siège)",
+            "Intercommunalité (siège)"
+          ],
           "x-ign-parentValues": [
             "Administratif ou militaire"
           ]
@@ -1471,6 +1511,9 @@
           "const": "Sous-préfecture",
           "title": "Sous-préfecture",
           "description": "Établissement qui abrite les services administratifs du sous-préfet et accueil au public.",
+          "x-ign-representedFeatures": [
+            "Sous-préfecture annexe"
+          ],
           "x-ign-parentValues": [
             "Administratif ou militaire"
           ]
@@ -1765,6 +1808,9 @@
           "const": "Agence France travail",
           "title": "Agence France travail",
           "description": "Établissement public à caractère administratif, chargé de l'emploi en France.",
+          "x-ign-representedFeatures": [
+            "Pôle emploi"
+          ],
           "x-ign-parentValues": [
             "Divers public ou administratif"
           ]
@@ -1773,6 +1819,9 @@
           "const": "Agence postale",
           "title": "Agence postale",
           "description": "Agence postale",
+          "x-ign-representedFeatures": [
+            "Agence postale communale"
+          ],
           "x-ign-parentValues": [
             "Poste"
           ]
@@ -1797,6 +1846,9 @@
           "const": "Aire de décollage",
           "title": "Aire de décollage",
           "description": "Site de décollage répertorié à la Fédération Française de Vol Libre.",
+          "x-ign-representedFeatures": [
+            "Site de décollage de parapente"
+          ],
           "x-ign-parentValues": [
             "Site de vol libre"
           ]
@@ -2049,6 +2101,9 @@
           "const": "Bergerie",
           "title": "Bergerie",
           "description": "Bergerie",
+          "x-ign-representedFeatures": [
+            "Bergerie ouverte au public (abri)"
+          ],
           "x-ign-parentValues": [
             "Abri de montagne"
           ]
@@ -2057,6 +2112,9 @@
           "const": "Bibliothèque",
           "title": "Bibliothèque",
           "description": "Bibliothèque",
+          "x-ign-representedFeatures": [
+            "Bibliothèque intercommunale"
+          ],
           "x-ign-parentValues": [
             "Centre de documentation"
           ]
@@ -2120,6 +2178,9 @@
           "const": "Borne milliaire",
           "title": "Borne milliaire",
           "description": "Pierre généralement en forme de colonne portant une inscription et destinée à marquer les distances sur le tracé des principales voies romaines.",
+          "x-ign-representedFeatures": [
+            "Borne milliaire nommée"
+          ],
           "x-ign-parentValues": [
             "Borne"
           ]
@@ -2160,6 +2221,9 @@
           "const": "Cabane",
           "title": "Cabane",
           "description": "Cabane",
+          "x-ign-representedFeatures": [
+            "Cabane en montagne (abri)"
+          ],
           "x-ign-parentValues": [
             "Abri de montagne"
           ]
@@ -2200,6 +2264,9 @@
           "const": "Canoë-kayak",
           "title": "Canoë-kayak",
           "description": "Sport pratiqué avec des embarcations propulsées à la pagaie, notamment le canoë, le kayak, ou la pirogue. Pratiqué en eau vive ou sur plan d'eau.",
+          "x-ign-representedFeatures": [
+            "Sport de pagaie"
+          ],
           "x-ign-parentValues": [
             "Sports en eaux vives"
           ]
@@ -2264,6 +2331,9 @@
           "const": "Centrale photovoltaïque flottante",
           "title": "Centrale photovoltaïque flottante",
           "description": "Une centrale photovoltaïque sur bâti est une installation industrielle de production d'électricité renouvelable dont les panneaux solaires sont situés sur une surface d'eau.",
+          "x-ign-representedFeatures": [
+            "Centrale photovoltaïque"
+          ],
           "x-ign-parentValues": [
             "Centrale électrique"
           ]
@@ -2287,6 +2357,9 @@
           "const": "Centrale photovoltaïque sur bâti",
           "title": "Centrale photovoltaïque sur bâti",
           "description": "Une centrale photovoltaïque sur bâti est une installation industrielle de production d'électricité renouvelable dont les panneaux solaires sont positionnés sur des bâtiments ou des structures en sursol comme des ombrières.",
+          "x-ign-representedFeatures": [
+            "Ombrière photovoltaïque"
+          ],
           "x-ign-parentValues": [
             "Centrale électrique"
           ]
@@ -2303,6 +2376,9 @@
           "const": "Centre aquatique",
           "title": "Centre aquatique",
           "description": "Installation de loisirs, entièrement ou partiellement couverte et parsemée d'attractions aquatiques telles que piscines, plages naturelles ou synthétiques, toboggans aquatiques, etc.",
+          "x-ign-representedFeatures": [
+            "Complexe aquatique"
+          ],
           "x-ign-parentValues": [
             "Piscine"
           ]
@@ -2311,6 +2387,9 @@
           "const": "Centre commercial",
           "title": "Centre commercial",
           "description": "Centre commercial",
+          "x-ign-representedFeatures": [
+            "Hypermarché"
+          ],
           "x-ign-parentValues": [
             "Divers commercial"
           ]
@@ -2335,6 +2414,9 @@
           "const": "Centre de formation au sport",
           "title": "Centre de formation au sport",
           "description": "Centre de formation au sport.",
+          "x-ign-representedFeatures": [
+            "Centre de formation au sport (CREPS)"
+          ],
           "x-ign-parentValues": [
             "Autre établissement d'enseignement"
           ]
@@ -2351,6 +2433,9 @@
           "const": "Centre de formation d'apprentis",
           "title": "Centre de formation d'apprentis",
           "description": "Les CFA donnent aux apprentis une formation générale et technique qui complète la formation reçue dans les entreprises.",
+          "x-ign-representedFeatures": [
+            "Centre de formation d’apprentis (CFA)"
+          ],
           "x-ign-parentValues": [
             "Autre établissement d'enseignement"
           ]
@@ -2561,6 +2646,9 @@
           "const": "Centre régional opérationnel de surveillance et de sauvetage",
           "title": "Centre régional opérationnel de surveillance et de sauvetage",
           "description": "Centre régional opérationnel de surveillance et de sauvetage",
+          "x-ign-representedFeatures": [
+            "Centre régional opérationnel de surveillance et de sauvetage (CROSS)"
+          ],
           "x-ign-parentValues": [
             "Surveillance maritime"
           ]
@@ -2601,6 +2689,9 @@
           "const": "Chapelle",
           "title": "Chapelle",
           "description": "Petit édifice religieux chrétien de forme caractéristique.",
+          "x-ign-representedFeatures": [
+            "Chapelle (toponyme)"
+          ],
           "x-ign-parentValues": [
             "Culte chrétien"
           ]
@@ -2609,6 +2700,9 @@
           "const": "Chapelle funéraire",
           "title": "Chapelle funéraire",
           "description": "Chapelle funéraire",
+          "x-ign-representedFeatures": [
+            "Chapelle funéraire remarquable"
+          ],
           "x-ign-parentValues": [
             "Tombeau"
           ]
@@ -2673,6 +2767,9 @@
           "const": "Circuit divers",
           "title": "Circuit divers",
           "description": "Aménagement routier formé d'une boucle utilisé pour les courses motorisées autre que les courses automobiles.",
+          "x-ign-representedFeatures": [
+            "Circuit de moto-cross de notoriété nationale ou régionale (toponyme)"
+          ],
           "x-ign-parentValues": [
             "Sports mécaniques"
           ]
@@ -2745,6 +2842,9 @@
           "const": "Commerce réparation véhicules",
           "title": "Commerce réparation véhicules",
           "description": "Commerce de réparation de véhicules",
+          "x-ign-representedFeatures": [
+            "Commerce de réparation de véhicules"
+          ],
           "x-ign-parentValues": [
             "Divers commercial"
           ]
@@ -2769,6 +2869,9 @@
           "const": "Complexe sportif",
           "title": "Complexe sportif",
           "description": "Ensemble d'équipements sportifs de plein air liés à des sports divers et installés sur un même site, comprenant un stade.",
+          "x-ign-representedFeatures": [
+            "Complexe sportif non couvert avec tribune"
+          ],
           "x-ign-parentValues": [
             "Stade"
           ]
@@ -2833,6 +2936,9 @@
           "const": "Cour d'appel",
           "title": "Cour d'appel",
           "description": "Juridiction du second degré qui connait par la voie de l'appel des demandes tendant à la réformation partielle ou à l'infirmation des jugements rendus par les juridictions du premier degré (tribunal judiciaire, tribunal de proximité, tribunal de commerce, conseil de Prud'hommes).",
+          "x-ign-representedFeatures": [
+            "Cour administrative d'appel"
+          ],
           "x-ign-parentValues": [
             "Palais de justice"
           ]
@@ -2897,6 +3003,9 @@
           "const": "Cromlech",
           "title": "Cromlech",
           "description": "Pierres verticales disposées généralement en arc de cercle autour d’une autre plus grande. Le menhir central n’existe pas toujours.",
+          "x-ign-representedFeatures": [
+            "Harrespil"
+          ],
           "x-ign-parentValues": [
             "Mégalithe"
           ]
@@ -2953,6 +3062,9 @@
           "const": "Dolmen",
           "title": "Dolmen",
           "description": "Monument mégalithique formé d’une grande pierre plate posée sur d’autres pierres dressées verticalement.",
+          "x-ign-representedFeatures": [
+            "Dolmen à couloir"
+          ],
           "x-ign-parentValues": [
             "Mégalithe"
           ]
@@ -2969,6 +3081,9 @@
           "const": "Echelle",
           "title": "Echelle",
           "description": "Passage en échelle nommé sur un site d'escalade.",
+          "x-ign-representedFeatures": [
+            "Passage en échelle"
+          ],
           "x-ign-parentValues": [
             "Site d'escalade"
           ]
@@ -2985,6 +3100,9 @@
           "const": "Ecole de musique, danse ou arts plastiques",
           "title": "Ecole de musique, danse ou arts plastiques",
           "description": "Ecole de musique, de danse ou d'arts plastiques",
+          "x-ign-representedFeatures": [
+            "Ecole de musique, de danse ou d'arts plastiques"
+          ],
           "x-ign-parentValues": [
             "Autre établissement d'enseignement"
           ]
@@ -3009,6 +3127,9 @@
           "const": "Ecole d'ingénieurs",
           "title": "Ecole d'ingénieurs",
           "description": "École d'ingénieurs. Une école d'ingénieur est une école d'enseignement supérieure délivrant une formation ayant pour objectif de former des ingénieurs et délivrer des diplômes d'ingénieurs ou équivalents.",
+          "x-ign-representedFeatures": [
+            "Grande Ecole"
+          ],
           "x-ign-parentValues": [
             "Enseignement supérieur"
           ]
@@ -3041,6 +3162,9 @@
           "const": "Eglise",
           "title": "Eglise",
           "description": "Eglise où est célébré un culte catholique.",
+          "x-ign-representedFeatures": [
+            "Eglise (toponyme)"
+          ],
           "x-ign-parentValues": [
             "Culte chrétien"
           ]
@@ -3105,6 +3229,9 @@
           "const": "Entrepôt",
           "title": "Entrepôt",
           "description": "Entrepôt",
+          "x-ign-representedFeatures": [
+            "Plateforme logistique"
+          ],
           "x-ign-parentValues": [
             "Divers industriel"
           ]
@@ -3121,6 +3248,9 @@
           "const": "Etablissement de convalescence",
           "title": "Etablissement de convalescence",
           "description": "Établissement de convalescence après des soins médicaux.",
+          "x-ign-representedFeatures": [
+            "Etablissement de convalescence ou de repos"
+          ],
           "x-ign-parentValues": [
             "Etablissement hospitalier"
           ]
@@ -3137,6 +3267,9 @@
           "const": "Etablissement et service d'aide par le travail",
           "title": "Etablissement et service d'aide par le travail",
           "description": "Ces établissements permettent aux personnes handicapées qui n'ont pas acquis suffisamment d'autonomie pour travailler en milieu ordinaire, y compris en entreprise adaptée ou de façon indépendante, d'exercer une activité dans un milieu protégé. Ces personnes bénéficient, en fonction de leurs besoins, d'un suivi médico-social et éducatif. Les ESAT remplacent les C.A.T. ou Centre d’Aide par le Travail.",
+          "x-ign-representedFeatures": [
+            "Etablissement et service d'aide par le travail (ESAT)"
+          ],
           "x-ign-parentValues": [
             "Structure d'accueil pour personnes handicapées"
           ]
@@ -3145,6 +3278,9 @@
           "const": "Etablissement pour déficient moteur",
           "title": "Etablissement pour déficient moteur",
           "description": "Etablissement pour déficient moteur",
+          "x-ign-representedFeatures": [
+            "Institut d'Education Motrice (IEM)"
+          ],
           "x-ign-parentValues": [
             "Structure d'accueil pour personnes handicapées"
           ]
@@ -3169,6 +3305,9 @@
           "const": "Faré",
           "title": "Faré",
           "description": "Faré",
+          "x-ign-representedFeatures": [
+            "Faré (Mayotte)"
+          ],
           "x-ign-parentValues": [
             "Construction"
           ]
@@ -3177,6 +3316,9 @@
           "const": "Ferme hydrolienne",
           "title": "Ferme hydrolienne",
           "description": "Ensemble d'hydroliennes affleurant dans un fleuve.",
+          "x-ign-representedFeatures": [
+            "Hydrolienne"
+          ],
           "x-ign-parentValues": [
             "Centrale électrique"
           ]
@@ -3201,6 +3343,9 @@
           "const": "Forestiers sapeurs",
           "title": "Forestiers sapeurs",
           "description": "Unité chargée d'entretenir les espaces naturels et d'intervenir sur les feux de forêts en première intention avant l'arrivée des sapeurs-pompiers.",
+          "x-ign-representedFeatures": [
+            "Forestiers-sapeurs"
+          ],
           "x-ign-parentValues": [
             "Caserne de pompiers"
           ]
@@ -3233,6 +3378,9 @@
           "const": "Foyer d'accueil médicalisé",
           "title": "Foyer d'accueil médicalisé",
           "description": "Foyer d'accueil médicalisé",
+          "x-ign-representedFeatures": [
+            "Foyer d'accueil médicalisé (FAM)"
+          ],
           "x-ign-parentValues": [
             "Etablissement hospitalier"
           ]
@@ -3241,6 +3389,9 @@
           "const": "France services",
           "title": "France services",
           "description": "Les Maisons de services au public et les maison France services sont des lieux d’accueil du public délivrant une offre de proximité. En un lieu unique, les usagers sont accompagnés par des agents dans leurs démarches de la vie quotidienne à travers un accueil et la mise à disposition d'outils numériques.",
+          "x-ign-representedFeatures": [
+            "Maison de services au public"
+          ],
           "x-ign-parentValues": [
             "Divers public ou administratif"
           ]
@@ -3304,6 +3455,9 @@
           "const": "Gîte d'étape",
           "title": "Gîte d'étape",
           "description": "Le gîte d'étape est un mode d’hébergement collectif à la nuitée conçu pour accueillir des randonneurs, des cyclotouristes ou des cavaliers. Il est accessible en voiture et reste ouvert toute l’année. En principe, les gîtes d’étape se situent sur un itinéraire de randonnée reconnu (sentier de randonnée à moins de 2 km, circuit cyclo/VTT/équestre à moins de 3 à 5 km…).",
+          "x-ign-representedFeatures": [
+            "Gîte d'étape, gîte de groupe"
+          ],
           "x-ign-parentValues": [
             "Hébergement de loisirs"
           ]
@@ -3381,6 +3535,9 @@
           "const": "Hôpital militaire",
           "title": "Hôpital militaire",
           "description": "Hôpital d'instruction des armées, dépendant du ministère des armées.",
+          "x-ign-representedFeatures": [
+            "Hôpital d'instruction des armées"
+          ],
           "x-ign-parentValues": [
             "Hôpital"
           ]
@@ -3425,6 +3582,9 @@
           "const": "Hydrospeed",
           "title": "Hydrospeed",
           "description": "Sport d'eaux vives qui consiste à descendre des sections de rivière comportant des rapides en l’hydrospeed (planche en forme de coque en mousse ou en plastique, protégeant les bras).",
+          "x-ign-representedFeatures": [
+            "Nage en eaux vives"
+          ],
           "x-ign-parentValues": [
             "Sports en eaux vives"
           ]
@@ -3464,6 +3624,9 @@
           "const": "Institut médico-éducatif",
           "title": "Institut médico-éducatif",
           "description": "Ces établissements accueillent des enfants et adolescents déficients intellectuels quel que soit le degré de leur déficience. Ils ont tendance à remplacer les anciens Instituts Médico-Pédagogiques (IMP), les Institut Médico-Professionnels (IMPro), les Instituts Thérapeutiques Educatifs et Pédagogiques (ITEP) qui sont eux-mêm les anciens Instituts de Rééducation (IR) ou Instituts de Rééducation Psychothérapeutique (IRP).",
+          "x-ign-representedFeatures": [
+            "Institut médico-éducatif (IME)"
+          ],
           "x-ign-parentValues": [
             "Structure d'accueil pour personnes handicapées"
           ]
@@ -3480,6 +3643,9 @@
           "const": "Institut thérapeutique éducatif et pédagogique",
           "title": "Institut thérapeutique éducatif et pédagogique",
           "description": "Structure médico-sociale accueillant des enfants et adolescents présentant des difficultés psychologiques perturbant la socialisation et l'accès aux apprentissages.",
+          "x-ign-representedFeatures": [
+            "Institut thérapeutique éducatif et pédagogique (ITEP)"
+          ],
           "x-ign-parentValues": [
             "Structure d'accueil pour personnes handicapées"
           ]
@@ -3488,6 +3654,9 @@
           "const": "Institut universitaire de technologie",
           "title": "Institut universitaire de technologie",
           "description": "Institut interne d’une université qui dispense en formation initiale et continue un enseignement supérieur intermédiaire entre celui de technicien et d'ingénieur.",
+          "x-ign-representedFeatures": [
+            "Institut universitaire de technologie (IUT)"
+          ],
           "x-ign-parentValues": [
             "Université"
           ]
@@ -3496,6 +3665,9 @@
           "const": "Institut universitaire professionnalisé",
           "title": "Institut universitaire professionnalisé",
           "description": "Composante d'une université qui assure une formation à caractère technologique et professionnel. Les IUP sont souvent devenus des master.",
+          "x-ign-representedFeatures": [
+            "Institut universitaire professionnalisé (IUP)"
+          ],
           "x-ign-parentValues": [
             "Université"
           ]
@@ -3520,6 +3692,9 @@
           "const": "Jardin public",
           "title": "Jardin public",
           "description": "Espace vert aménagé à caractère de loisir accessible au public, souvent plus petit qu’un parc, avec des compositions végétales élaborées (fleurs, arbustes, allées organisées), pouvant inclure des éléments d’agrément (bassin, fontaine, terrasse, statue, …). Moins vaste, moins feuillu et plus structuré que le parc, le jardin public tient une position intermédiaire entre le parc et le square, qui, lui, n'est qu'une place plantée d'herbe, de fleurs, d'arbustes et de quelques arbres.",
+          "x-ign-representedFeatures": [
+            "Jardin"
+          ],
           "x-ign-parentValues": [
             "Espace public"
           ]
@@ -3528,6 +3703,9 @@
           "const": "Jardins familiaux",
           "title": "Jardins familiaux",
           "description": "Les jardins familiaux ou jardins ouvriers constituent des terrains divisés en parcelles, affectées par les collectivités territoriales ou par les associations de jardins familiaux à des particuliers y pratiquant le jardinage pour leurs propres besoins et ceux de leur famille, à l'exclusion de tout usage commercial.",
+          "x-ign-representedFeatures": [
+            "Jardins ouvriers"
+          ],
           "x-ign-parentValues": [
             "Espace public"
           ]
@@ -3536,6 +3714,9 @@
           "const": "Kiosque",
           "title": "Kiosque",
           "description": "Kiosque",
+          "x-ign-representedFeatures": [
+            "Kiosque (Réunion)"
+          ],
           "x-ign-parentValues": [
             "Construction"
           ]
@@ -3632,6 +3813,9 @@
           "const": "Maison de l'Etat",
           "title": "Maison de l'Etat",
           "description": "Créées dans le cadre de la loi NOTRe, les Maisons de l’État permettent une rationalisation et une meilleure visibilité de la présence de l’État dans des territoires ruraux, urbains ou périurbains, reposant sur le principe de mutualisation des locaux et de certaines fonctions support.",
+          "x-ign-representedFeatures": [
+            "Maison de l'État"
+          ],
           "x-ign-parentValues": [
             "Divers public ou administratif"
           ]
@@ -3640,6 +3824,9 @@
           "const": "Maison d'enfants à caractère social",
           "title": "Maison d'enfants à caractère social",
           "description": "Établissement social ou médico-social dédié à l'accueil temporaire d'enfants en difficulté.",
+          "x-ign-representedFeatures": [
+            "MECS"
+          ],
           "x-ign-parentValues": [
             "Divers public ou administratif"
           ]
@@ -3670,6 +3857,9 @@
           "const": "Maison de santé pour maladies mentales",
           "title": "Maison de santé pour maladies mentales",
           "description": "Les Maison de santé pour maladies mentales (MSMM) sont une forme d'établissement psychiatrique sanitaire non sectorisé, ayant pour vocation d'offrir un soin et un accueil pour des périodes de moyen séjour.",
+          "x-ign-representedFeatures": [
+            "Maison de santé pour maladies mentales (MSMM)"
+          ],
           "x-ign-parentValues": [
             "Etablissement hospitalier"
           ]
@@ -3686,6 +3876,9 @@
           "const": "Maison de site",
           "title": "Maison de site",
           "description": "Maisons de grand site ou centre d’interprétation de la nature ou du paysage d’importance régionale.",
+          "x-ign-representedFeatures": [
+            "Maison de grand site"
+          ],
           "x-ign-parentValues": [
             "Maison du parc"
           ]
@@ -3758,6 +3951,9 @@
           "const": "Menhir",
           "title": "Menhir",
           "description": "Pierre allongée dressée verticalement.",
+          "x-ign-representedFeatures": [
+            "Statue-menhir"
+          ],
           "x-ign-parentValues": [
             "Mégalithe"
           ]
@@ -3782,6 +3978,9 @@
           "const": "Mini-golf",
           "title": "Mini-golf",
           "description": "Mini-golf, version miniature du jeu de golf.",
+          "x-ign-representedFeatures": [
+            "Minigolf"
+          ],
           "x-ign-parentValues": [
             "Golf"
           ]
@@ -3963,6 +4162,9 @@
           "const": "Parc éolien",
           "title": "Parc éolien",
           "description": "Parc éolien",
+          "x-ign-representedFeatures": [
+            "Centrale éolienne"
+          ],
           "x-ign-parentValues": [
             "Centrale électrique"
           ]
@@ -3995,6 +4197,9 @@
           "const": "Pelote basque",
           "title": "Pelote basque",
           "description": "Terrain de pelote basque extérieur nommé",
+          "x-ign-representedFeatures": [
+            "Terrain de pelote basque nommé"
+          ],
           "x-ign-parentValues": [
             "Autre équipement sportif"
           ]
@@ -4003,6 +4208,9 @@
           "const": "Pente école",
           "title": "Pente école",
           "description": "Pente-école répertoriée à la Fédération Française de Vol Libre.",
+          "x-ign-representedFeatures": [
+            "Pente-école de parapente"
+          ],
           "x-ign-parentValues": [
             "Site de vol libre"
           ]
@@ -4027,6 +4235,9 @@
           "const": "Piste de bicross",
           "title": "Piste de bicross",
           "description": "La piste de bicross est un équipement destiné à la pratique du BMX.",
+          "x-ign-representedFeatures": [
+            "BMX"
+          ],
           "x-ign-parentValues": [
             "Equipement de cyclisme"
           ]
@@ -4107,6 +4318,9 @@
           "const": "Point d'information touristique",
           "title": "Point d'information touristique",
           "description": "Point d'information touristique saisonnier ou pas, antenne saisonnière d’un office de tourisme (près d’un lac, dans un hameau…), syndicat d'initiative",
+          "x-ign-representedFeatures": [
+            "Point d'information touristique saisonnier ou non"
+          ],
           "x-ign-parentValues": [
             "Office de tourisme"
           ]
@@ -4146,6 +4360,9 @@
           "const": "Porte",
           "title": "Porte",
           "description": "Porte remarquable (entrée de ville...)",
+          "x-ign-representedFeatures": [
+            "Porte de ville nommée"
+          ],
           "x-ign-parentValues": [
             "Construction"
           ]
@@ -4154,6 +4371,9 @@
           "const": "Poste de gaz",
           "title": "Poste de gaz",
           "description": "Poste de gaz",
+          "x-ign-representedFeatures": [
+            "Poste de rebours de gaz"
+          ],
           "x-ign-parentValues": [
             "Divers industriel"
           ]
@@ -4178,6 +4398,9 @@
           "const": "Practice",
           "title": "Practice",
           "description": "Terrain d'entrainement au golf.",
+          "x-ign-representedFeatures": [
+            "Practice de golf"
+          ],
           "x-ign-parentValues": [
             "Golf"
           ]
@@ -4274,6 +4497,9 @@
           "const": "Refuge gardé",
           "title": "Refuge gardé",
           "description": "Refuge de montagne gardé en permanence.",
+          "x-ign-representedFeatures": [
+            "Refuge de montagne gardé"
+          ],
           "x-ign-parentValues": [
             "Refuge"
           ]
@@ -4350,6 +4576,9 @@
           "const": "Salle de spectacle",
           "title": "Salle de spectacle",
           "description": "Salle de spectacle destinée à recevoir des représentations de spectacles vivants.",
+          "x-ign-representedFeatures": [
+            "Salle de concert"
+          ],
           "x-ign-parentValues": [
             "Salle de spectacle ou conférence"
           ]
@@ -4366,6 +4595,9 @@
           "const": "Sanatorium",
           "title": "Sanatorium",
           "description": "Sanatorium ou ancien sanatorium, établissement de convalescence pour personne atteintes d'affections respiratoire, historiquement de tuberculose.",
+          "x-ign-representedFeatures": [
+            "Préventorium"
+          ],
           "x-ign-parentValues": [
             "Etablissement hospitalier"
           ]
@@ -4483,6 +4715,9 @@
           "const": "Skatepark",
           "title": "Skatepark",
           "description": "Lieu aménagé pour la pratique du skateboard.",
+          "x-ign-representedFeatures": [
+            "Planchodrome"
+          ],
           "x-ign-parentValues": [
             "Equipement de cyclisme"
           ]
@@ -4643,6 +4878,9 @@
           "const": "Terrain de manœuvre",
           "title": "Terrain de manœuvre",
           "description": "Espace réservé aux exercices militaires de grande ampleur.",
+          "x-ign-representedFeatures": [
+            "Terrain de manœuvres"
+          ],
           "x-ign-parentValues": [
             "Camp militaire non clos"
           ]
@@ -4783,6 +5021,9 @@
           "const": "Tumulus",
           "title": "Tumulus",
           "description": "Éminence artificielle, circulaire ou non, recouvrant une sépulture. Un tertre n'est fait que de terre, un tumulus de terre et de pierres.",
+          "x-ign-representedFeatures": [
+            "Tertre"
+          ],
           "x-ign-parentValues": [
             "Mégalithe"
           ]
@@ -4791,6 +5032,9 @@
           "const": "Unité de formation et de recherche",
           "title": "Unité de formation et de recherche",
           "description": "Composante d'une université qui associe des départements de formation et des laboratoires de recherche.",
+          "x-ign-representedFeatures": [
+            "Unité de formation et de recherche (UFR)"
+          ],
           "x-ign-parentValues": [
             "Université"
           ]
@@ -4799,6 +5043,9 @@
           "const": "Unité de méthanisation",
           "title": "Unité de méthanisation",
           "description": "Usine ou plate-forme de méthanisation",
+          "x-ign-representedFeatures": [
+            "Usine ou plate-forme de méthanisation"
+          ],
           "x-ign-parentValues": [
             "Divers industriel"
           ]
@@ -4883,6 +5130,9 @@
           "const": "Zone commerciale",
           "title": "Zone commerciale",
           "description": "Zone commerciale",
+          "x-ign-representedFeatures": [
+            "Parc d’activités à caractère commercial"
+          ],
           "x-ign-parentValues": [
             "Divers commercial"
           ]

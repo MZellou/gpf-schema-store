@@ -112,6 +112,9 @@
           "description": "Piste de cynodrome.",
           "x-ign-parentValues": [
             "Piste de sport"
+          ],
+          "x-ign-representedFeatures": [
+            "Cynodrome (piste)"
           ]
         },
         {
@@ -132,6 +135,9 @@
           "description": "Piste de vélodrome découvert.",
           "x-ign-parentValues": [
             "Piste de sport"
+          ],
+          "x-ign-representedFeatures": [
+            "Vélodrome (piste)"
           ]
         },
         {
@@ -140,6 +146,9 @@
           "description": "Piste d'hippodrome.",
           "x-ign-parentValues": [
             "Piste de sport"
+          ],
+          "x-ign-representedFeatures": [
+            "Hippodrome (piste)"
           ]
         },
         {
@@ -148,6 +157,9 @@
           "description": "Piste de course circulaire d'un stade d'athlétisme.",
           "x-ign-parentValues": [
             "Piste de sport"
+          ],
+          "x-ign-representedFeatures": [
+            "Stade d’athlétisme (piste)"
           ]
         },
         {
@@ -211,6 +223,9 @@
           "description": "Terrain extérieur dédié à la pratique du volley-ball.",
           "x-ign-parentValues": [
             "Petit terrain multi-sports"
+          ],
+          "x-ign-representedFeatures": [
+            "Terrain de beach-volley"
           ]
         }
       ]
@@ -234,7 +249,11 @@
         {
           "const": "En ruine",
           "title": "En ruine",
-          "description": "L'objet est en ruine."
+          "description": "L'objet est en ruine.",
+          "x-ign-representedFeatures": [
+            "Mur en ruines",
+            "Bâtiment en ruines (4 murs)"
+          ]
         },
         {
           "const": "En service",

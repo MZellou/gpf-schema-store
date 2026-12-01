@@ -114,5 +114,8 @@
   "required": [
     "cleabs",
     "nature"
+  ],
+  "x-ign-representedFeatures": [
+    "EPCI"
   ]
 }

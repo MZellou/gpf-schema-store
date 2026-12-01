@@ -119,6 +119,9 @@
           "description": "Toponyme de bergerie.",
           "x-ign-parentValues": [
             "Grange"
+          ],
+          "x-ign-representedFeatures": [
+            "Bergerie nommée"
           ]
         },
         {
@@ -127,6 +130,9 @@
           "description": "Toponyme de cabane isolée.",
           "x-ign-parentValues": [
             "Grange"
+          ],
+          "x-ign-representedFeatures": [
+            "Cabane nommée"
           ]
         },
         {
@@ -143,6 +149,9 @@
           "description": "Toponyme de chalet isolé.",
           "x-ign-parentValues": [
             "Quartier"
+          ],
+          "x-ign-representedFeatures": [
+            "Chalet nommé"
           ]
         },
         {
@@ -175,6 +184,9 @@
           "description": "Toponyme d'hôtel particulier célèbre.",
           "x-ign-parentValues": [
             "Quartier"
+          ],
+          "x-ign-representedFeatures": [
+            "Hôtel particulier nommé"
           ]
         },
         {
@@ -211,6 +223,9 @@
           "description": "Toponyme de résidence.",
           "x-ign-parentValues": [
             "Quartier"
+          ],
+          "x-ign-representedFeatures": [
+            "Résidence nommée"
           ]
         },
         {
@@ -219,6 +234,9 @@
           "description": "Toponyme de tour.",
           "x-ign-parentValues": [
             "Château"
+          ],
+          "x-ign-representedFeatures": [
+            "Tour nommée"
           ]
         },
         {
@@ -227,12 +245,18 @@
           "description": "Tour ruinée.",
           "x-ign-parentValues": [
             "Ruines"
+          ],
+          "x-ign-representedFeatures": [
+            "Tour ruinée nommée"
           ]
         },
         {
           "const": "Village détruit",
           "title": "Village détruit",
-          "description": "Village détruit durant la première guerre mondiale, parfois reconstruit, parfois non reconstruit."
+          "description": "Village détruit durant la première guerre mondiale, parfois reconstruit, parfois non reconstruit.",
+          "x-ign-representedFeatures": [
+            "Village détruit durant la première guerre mondiale, notamment dans le nord et l'est du pays."
+          ]
         }
       ]
     },

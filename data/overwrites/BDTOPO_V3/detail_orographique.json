@@ -39,7 +39,10 @@
         {
           "const": "Col",
           "title": "Col",
-          "description": "Point de passage imposé par la configuration du relief."
+          "description": "Point de passage imposé par la configuration du relief.",
+          "x-ign-representedFeatures": [
+            "Passage entre deux sommets"
+          ]
         },
         {
           "const": "Crête",
@@ -90,7 +93,10 @@
         {
           "const": "Gouffre",
           "title": "Gouffre",
-          "description": "Excavation dont l’ouverture se situe dans le sol."
+          "description": "Excavation dont l’ouverture se situe dans le sol.",
+          "x-ign-representedFeatures": [
+            "Aven"
+          ]
         },
         {
           "const": "Grotte",
@@ -113,7 +119,10 @@
         {
           "const": "Isthme",
           "title": "Isthme",
-          "description": "Bande de terre étroite entre deux mers, réunissant deux terres."
+          "description": "Bande de terre étroite entre deux mers, réunissant deux terres.",
+          "x-ign-representedFeatures": [
+            "Cordon littoral"
+          ]
         },
         {
           "const": "Montagne",
@@ -132,12 +141,18 @@
         {
           "const": "Plage",
           "title": "Plage",
-          "description": "Zone littorale marquée par le flux et le reflux des marées."
+          "description": "Zone littorale marquée par le flux et le reflux des marées.",
+          "x-ign-representedFeatures": [
+            "Grève"
+          ]
         },
         {
           "const": "Plaine",
           "title": "Plaine",
-          "description": "Zone de surface terrestre caractérisée par une relative planéité."
+          "description": "Zone de surface terrestre caractérisée par une relative planéité.",
+          "x-ign-representedFeatures": [
+            "Plateau"
+          ]
         },
         {
           "const": "Récif",
@@ -192,12 +207,18 @@
         {
           "const": "Versant",
           "title": "Versant",
-          "description": "Plan incliné joignant une ligne de crête et un thalweg."
+          "description": "Plan incliné joignant une ligne de crête et un thalweg.",
+          "x-ign-representedFeatures": [
+            "Coteau"
+          ]
         },
         {
           "const": "Volcan",
           "title": "Volcan",
-          "description": "Toute forme de relief témoignant d’une activité volcanique."
+          "description": "Toute forme de relief témoignant d’une activité volcanique.",
+          "x-ign-representedFeatures": [
+            "Cratère"
+          ]
         }
       ]
     },
@@ -246,6 +267,9 @@
           "description": "Grotte naturelle utilisée pour le vieillissement, la conservation ou la culture de produits alimentaires.",
           "x-ign-parentValues": [
             "Grotte"
+          ],
+          "x-ign-representedFeatures": [
+            "Cave naturelle"
           ]
         },
         {
@@ -254,6 +278,9 @@
           "description": "Grande colonne naturelle faite de roches friables, le plus souvent sédimentaires, et dont le sommet est constitué d'une roche résistant mieux à l'érosion.",
           "x-ign-parentValues": [
             "Rochers"
+          ],
+          "x-ign-representedFeatures": [
+            "Demoiselle coiffée"
           ]
         },
         {
@@ -270,6 +297,9 @@
           "description": "Relief isolé (colline ou un petit massif) qui, en Guyane, domine significativement une plaine ou un plateau.",
           "x-ign-parentValues": [
             "Sommet"
+          ],
+          "x-ign-representedFeatures": [
+            "Inselberg (Guyane)"
           ]
         },
         {
@@ -278,6 +308,9 @@
           "description": "Partie saillante d'une côte, reliée à la terre par un isthme.",
           "x-ign-parentValues": [
             "Ile"
+          ],
+          "x-ign-representedFeatures": [
+            "Tombolo"
           ]
         }
       ]

@@ -35,12 +35,18 @@
         {
           "const": "Câble transporteur",
           "title": "Câble transporteur",
-          "description": "Moyen de transport constitué d'un ou de plusieurs câbles porteurs, servant à assurer le transport de matériel ou de matériaux."
+          "description": "Moyen de transport constitué d'un ou de plusieurs câbles porteurs, servant à assurer le transport de matériel ou de matériaux.",
+          "x-ign-representedFeatures": [
+            "Télébenne à matériaux"
+          ]
         },
         {
           "const": "Tapis roulant de stations de montagne",
           "title": "Tapis roulant de stations de montagne",
-          "description": "Équipement qui permet de transporter des usagers debout sur une bande continue ou modulaire entraînée par un moteur."
+          "description": "Équipement qui permet de transporter des usagers debout sur une bande continue ou modulaire entraînée par un moteur.",
+          "x-ign-representedFeatures": [
+            "Tapis-neige"
+          ]
         },
         {
           "const": "Télécabine, téléphérique",
@@ -63,7 +69,10 @@
         {
           "const": "Téléski",
           "title": "Téléski",
-          "description": "Appareil servant à remorquer les skieurs à contre-pente au moyen d'une perche à laquelle ils se maintiennent."
+          "description": "Appareil servant à remorquer les skieurs à contre-pente au moyen d'une perche à laquelle ils se maintiennent.",
+          "x-ign-representedFeatures": [
+            "Remonte-pente"
+          ]
         },
         {
           "const": "Téléski nautique",
@@ -470,5 +479,8 @@
     "methode_d_acquisition_planimetrique",
     "methode_d_acquisition_altimetrique",
     "geometrie"
+  ],
+  "x-ign-representedFeatures": [
+    "Remontée mécanique"
   ]
 }

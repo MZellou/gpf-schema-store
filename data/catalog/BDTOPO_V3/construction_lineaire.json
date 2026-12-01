@@ -41,12 +41,18 @@
         {
           "const": "Clôture",
           "title": "Clôture",
-          "description": "Clôture en grillage délimitant une zone bien particulière telle qu’aérodrome, parc animalier, terrain militaire, centrale nucléaire."
+          "description": "Clôture en grillage délimitant une zone bien particulière telle qu’aérodrome, parc animalier, terrain militaire, centrale nucléaire.",
+          "x-ign-representedFeatures": [
+            "Grillage"
+          ]
         },
         {
           "const": "Fronton de pelote basque",
           "title": "Fronton de pelote basque",
-          "description": "Fronton de pelote basque"
+          "description": "Fronton de pelote basque",
+          "x-ign-representedFeatures": [
+            "Fronton de pelote basque en extérieur"
+          ]
         },
         {
           "const": "Mur",
@@ -98,7 +104,10 @@
         {
           "const": "Portique portuaire",
           "title": "Portique portuaire",
-          "description": "Grue ou portique fixe mais se translatant sur des rails utilisé dans les zones portuaires pour décharger les bateaux."
+          "description": "Grue ou portique fixe mais se translatant sur des rails utilisé dans les zones portuaires pour décharger les bateaux.",
+          "x-ign-representedFeatures": [
+            "Grue portuaire"
+          ]
         },
         {
           "const": "Quai",
@@ -169,6 +178,9 @@
           "const": "Aqueduc",
           "title": "Aqueduc",
           "description": "Pont aqueduc",
+          "x-ign-representedFeatures": [
+            "Aqueduc (Pont)"
+          ],
           "x-ign-parentValues": [
             "Pont"
           ]
@@ -205,6 +217,9 @@
           "const": "Culture en terrasse",
           "title": "Culture en terrasse",
           "description": "Surfaces horizontales aménagées sur un terrain en pente, étagées et soutenues par des murs de pierres sèches ou des levées de terre.",
+          "x-ign-representedFeatures": [
+            "Mur de culture en terrasse"
+          ],
           "x-ign-parentValues": [
             "Mur de soutènement"
           ]
@@ -213,6 +228,9 @@
           "const": "Débarcadère",
           "title": "Débarcadère",
           "description": "Quai ou une portion de quai où accostent les navires pour charger ou décharger les passagers (transport régulier ou touristique, maritime ou fluvial). Dans la pratique il doit être le départ d’une liaison maritime régulière ou touristique. Pour le trafic de fret : Nature détaillée=\"Quai\".",
+          "x-ign-representedFeatures": [
+            "Embarcadère"
+          ],
           "x-ign-parentValues": [
             "Quai"
           ]
@@ -221,6 +239,9 @@
           "const": "Digue",
           "title": "Digue",
           "description": "Ouvrage généralement parallèle à la côte destiné à protéger la côte ou le rivage (fluvial, lacustre) de la submersion par inondation des terres situées au-delà. Une digue est étanche, et sépare des endroits de hauteur différente. Elle n'est pas prévue pour l'accostage de navires. Synonyme : mur de défense. La digue d’un lac artificiel est codée en Nature=\"Barrage\".",
+          "x-ign-representedFeatures": [
+            "Mur de défense (digue)"
+          ],
           "x-ign-parentValues": [
             "Quai"
           ]
@@ -269,6 +290,9 @@
           "const": "Paravalanche",
           "title": "Paravalanche",
           "description": "Paravalanche",
+          "x-ign-representedFeatures": [
+            "Paravalanche (mur)"
+          ],
           "x-ign-parentValues": [
             "Mur"
           ]
@@ -511,7 +535,11 @@
         {
           "const": "En ruine",
           "title": "En ruine",
-          "description": "L'objet est en ruine."
+          "description": "L'objet est en ruine.",
+          "x-ign-representedFeatures": [
+            "Mur en ruines",
+            "Bâtiment en ruines (4 murs)"
+          ]
         },
         {
           "const": "En service",

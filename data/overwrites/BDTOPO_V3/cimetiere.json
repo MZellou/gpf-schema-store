@@ -298,7 +298,11 @@
         {
           "const": "En ruine",
           "title": "En ruine",
-          "description": "L'objet est en ruine."
+          "description": "L'objet est en ruine.",
+          "x-ign-representedFeatures": [
+            "Mur en ruines",
+            "Bâtiment en ruines (4 murs)"
+          ]
         },
         {
           "const": "En service",

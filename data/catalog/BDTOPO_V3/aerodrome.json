@@ -61,7 +61,10 @@
         {
           "const": "Altiport",
           "title": "Altiport",
-          "description": "Un altiport est une aire d’atterrissage en haute montagne possédant un équipement minimum : bâtiment, hangar... En raison des conditions climatiques, un altiport n’est pas nécessairement ouvert toute l’année. Une altisurface est une zone située en haute montagne, sommairement aménagée, où un aéronef peut atterrir."
+          "description": "Un altiport est une aire d’atterrissage en haute montagne possédant un équipement minimum : bâtiment, hangar... En raison des conditions climatiques, un altiport n’est pas nécessairement ouvert toute l’année. Une altisurface est une zone située en haute montagne, sommairement aménagée, où un aéronef peut atterrir.",
+          "x-ign-representedFeatures": [
+            "Altisurface"
+          ]
         },
         {
           "const": "Héliport",
@@ -75,7 +78,10 @@
         {
           "const": "Hydrobase",
           "title": "Hydrobase",
-          "description": "Base aérienne aménagée sur un plan d’eau pour le décollage et l'amerrissage des hydravions."
+          "description": "Base aérienne aménagée sur un plan d’eau pour le décollage et l'amerrissage des hydravions.",
+          "x-ign-representedFeatures": [
+            "Hydrobase militaire"
+          ]
         }
       ]
     },
@@ -87,17 +93,32 @@
         {
           "const": "Civil",
           "title": "Civil",
-          "description": "Aérodrome à usage civil"
+          "description": "Aérodrome à usage civil",
+          "x-ign-representedFeatures": [
+            "Aéroport",
+            "Aéroport international",
+            "Aérodrome civil",
+            "Héliport",
+            "Hydrobase"
+          ]
         },
         {
           "const": "Civil et militaire",
           "title": "Civil et militaire",
-          "description": "Aérodrome à usage mixte."
+          "description": "Aérodrome à usage mixte.",
+          "x-ign-representedFeatures": [
+            "Aérodrome civil et militaire"
+          ]
         },
         {
           "const": "Militaire",
           "title": "Militaire",
-          "description": "Aérodrome à usage militaire."
+          "description": "Aérodrome à usage militaire.",
+          "x-ign-representedFeatures": [
+            "Aérodrome militaire",
+            "Hydrobase militaire",
+            "Héliport militaire"
+          ]
         },
         {
           "const": "Privé",

@@ -380,5 +380,8 @@
     "methode_d_acquisition_planimetrique",
     "methode_d_acquisition_altimetrique",
     "geometrie"
+  ],
+  "x-ign-representedFeatures": [
+    "Ligne électrique"
   ]
 }

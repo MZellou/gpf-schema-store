@@ -176,5 +176,8 @@
   ],
   "required": [
     "cleabs"
+  ],
+  "x-ign-representedFeatures": [
+    "Commune"
   ]
 }

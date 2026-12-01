@@ -20,7 +20,10 @@
         {
           "const": "Aérogare",
           "title": "Aérogare",
-          "description": "Ensemble des bâtiments d'un aéroport par lesquels transitent les passagers à l'embarquement ou au débarquement d'un avion."
+          "description": "Ensemble des bâtiments d'un aéroport par lesquels transitent les passagers à l'embarquement ou au débarquement d'un avion.",
+          "x-ign-representedFeatures": [
+            "Terminal aérien"
+          ]
         },
         {
           "const": "Aire de repos ou de service",
@@ -50,7 +53,10 @@
         {
           "const": "Autre équipement",
           "title": "Autre équipement",
-          "description": "Équipement lié aux réseaux de communication, au transport de personnes ou de marchandises et ne correspondant à aucune autre valeur de 'Nature' de la classe."
+          "description": "Équipement lié aux réseaux de communication, au transport de personnes ou de marchandises et ne correspondant à aucune autre valeur de 'Nature' de la classe.",
+          "x-ign-representedFeatures": [
+            "Plate-forme multimodale"
+          ]
         },
         {
           "const": "Carrefour",
@@ -77,7 +83,10 @@
         {
           "const": "Gare maritime",
           "title": "Gare maritime",
-          "description": "Établissement où ont lieu le départ et l’arrivée d’une liaison maritime. Par extension, une gare lacustre importante, sur le lac Léman par exemple, peut être retenue."
+          "description": "Établissement où ont lieu le départ et l’arrivée d’une liaison maritime. Par extension, une gare lacustre importante, sur le lac Léman par exemple, peut être retenue.",
+          "x-ign-representedFeatures": [
+            "Gare lacustre importante (Lac Léman)"
+          ]
         },
         {
           "const": "Gare routière",
@@ -97,7 +106,10 @@
         {
           "const": "Gare voyageurs et fret",
           "title": "Gare voyageurs et fret",
-          "description": "Établissement ferroviaire assurant un service commercial de voyageurs et de marchandises."
+          "description": "Établissement ferroviaire assurant un service commercial de voyageurs et de marchandises.",
+          "x-ign-representedFeatures": [
+            "Gare SNCF"
+          ]
         },
         {
           "const": "Gare voyageurs uniquement",
@@ -289,6 +301,9 @@
           "const": "Dégrad",
           "title": "Dégrad",
           "description": "En Guyane, plage fluviale parfois sommairement aménagée permettant l'accostage de petites embarcations (pirogues...).",
+          "x-ign-representedFeatures": [
+            "Halte fluviale en Guyane"
+          ],
           "x-ign-parentValues": [
             "Port"
           ]
@@ -335,6 +350,9 @@
           "const": "Gare funiculaire",
           "title": "Gare funiculaire",
           "description": "Gare funiculaire",
+          "x-ign-representedFeatures": [
+            "Gare de funiculaire"
+          ],
           "x-ign-parentValues": [
             "Gare voyageurs uniquement"
           ]
@@ -359,6 +377,9 @@
           "const": "Gare téléphérique intermédiaire",
           "title": "Gare téléphérique intermédiaire",
           "description": "Gare téléphérique intermédiaire, dans le cas d'une parcours en téléphérique avec changement de cabine.",
+          "x-ign-representedFeatures": [
+            "Gare télécabine intermédiaire"
+          ],
           "x-ign-parentValues": [
             "Gare téléphérique"
           ]
@@ -367,6 +388,9 @@
           "const": "Gare TGV",
           "title": "Gare TGV",
           "description": "Nouvelle gare créée lors de établissement d'une ligne à grande vitesse.",
+          "x-ign-representedFeatures": [
+            "Gare LGV"
+          ],
           "x-ign-parentValues": [
             "Gare voyageurs uniquement"
           ]
@@ -439,6 +463,9 @@
           "const": "Plate-forme multimodale",
           "title": "Plate-forme multimodale",
           "description": "Pôle d'échange de transport de voyageurs.",
+          "x-ign-representedFeatures": [
+            "Pôle d'échange multimodal"
+          ],
           "x-ign-parentValues": [
             "Autre équipement"
           ]
@@ -483,6 +510,9 @@
           "const": "Station d'auto-partage",
           "title": "Station d'auto-partage",
           "description": "Station d'auto-partage",
+          "x-ign-representedFeatures": [
+            "Borne automobile en libre service"
+          ],
           "x-ign-parentValues": [
             "Service dédié aux véhicules"
           ]
@@ -491,6 +521,9 @@
           "const": "Station de vélo en libre service",
           "title": "Station de vélo en libre service",
           "description": "Ensemble de bornes permettant la location de vélos en libre service.",
+          "x-ign-representedFeatures": [
+            "Borne de location de vélo"
+          ],
           "x-ign-parentValues": [
             "Service dédié aux vélos"
           ]

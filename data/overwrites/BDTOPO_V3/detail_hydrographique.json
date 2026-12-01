@@ -25,7 +25,10 @@
         {
           "const": "Amer",
           "title": "Amer",
-          "description": "Point de repère pour la navigation visible de la mer."
+          "description": "Point de repère pour la navigation visible de la mer.",
+          "x-ign-representedFeatures": [
+            "Epave"
+          ]
         },
         {
           "const": "Baie",
@@ -52,7 +55,10 @@
         {
           "const": "Banc",
           "title": "Banc",
-          "description": "En mer ou sur un fleuve, relief sous-marin non rocheux représentant un danger potentiel pour la navigation."
+          "description": "En mer ou sur un fleuve, relief sous-marin non rocheux représentant un danger potentiel pour la navigation.",
+          "x-ign-representedFeatures": [
+            "Haut-fond"
+          ]
         },
         {
           "const": "Cascade",
@@ -149,7 +155,10 @@
         {
           "const": "Résurgence",
           "title": "Résurgence",
-          "description": "Point d'émergence à la surface du sol d’un cours d’eau après un parcours souterrain. Une résurgence est une exsurgence alimentée par au moins un cours d'eau de surface identifié dont une partie ou la totalité s'infiltre dans le sous-sol par une ou plusieurs pertes."
+          "description": "Point d'émergence à la surface du sol d’un cours d’eau après un parcours souterrain. Une résurgence est une exsurgence alimentée par au moins un cours d'eau de surface identifié dont une partie ou la totalité s'infiltre dans le sous-sol par une ou plusieurs pertes.",
+          "x-ign-representedFeatures": [
+            "Exsurgence"
+          ]
         },
         {
           "const": "Source",
@@ -164,7 +173,10 @@
         {
           "const": "Source captée",
           "title": "Source captée",
-          "description": "Installation de captage d’une source. Une source captée peut être représentée en Nature=\"Fontaine\" lorsqu'un bassin est aménagé au niveau de son captage."
+          "description": "Installation de captage d’une source. Une source captée peut être représentée en Nature=\"Fontaine\" lorsqu'un bassin est aménagé au niveau de son captage.",
+          "x-ign-representedFeatures": [
+            "Captage"
+          ]
         }
       ]
     },
@@ -181,6 +193,9 @@
           "description": "Construction maçonnée destinée à recueillir de l'eau pour abreuver le bétail.",
           "x-ign-parentValues": [
             "Point d'eau"
+          ],
+          "x-ign-representedFeatures": [
+            "important"
           ]
         },
         {
@@ -189,6 +204,9 @@
           "description": "Balise flottante c'est à dire bouée lumineuse avec balisage maritime réglementaire",
           "x-ign-parentValues": [
             "Balise"
+          ],
+          "x-ign-representedFeatures": [
+            "Bouée lumineuse avec balisage maritime"
           ]
         },
         {
@@ -197,6 +215,9 @@
           "description": "Citerne utilisée pour la lutte contre les feux de forêts.",
           "x-ign-parentValues": [
             "Citerne"
+          ],
+          "x-ign-representedFeatures": [
+            "Citerne DFCI"
           ]
         },
         {
@@ -213,6 +234,9 @@
           "description": "Puits artificiel important.",
           "x-ign-parentValues": [
             "Point d'eau"
+          ],
+          "x-ign-representedFeatures": [
+            "remarquable"
           ]
         },
         {

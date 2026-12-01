@@ -6,6 +6,9 @@
   "x-ign-theme": "Bâti",
   "description": "Support en charpente métallique ou en béton, d’une ligne électrique aérienne.",
   "x-ign-selectionCriteria": "Tous les pylônes ou les portiques construits pour supporter une ligne électrique d'au moins 63 kV sont inclus.",
+  "x-ign-representedFeatures": [
+    "Pylône de ligne électrique"
+  ],
   "properties": {
     "cleabs": {
       "type": "string",
@@ -31,7 +34,11 @@
         {
           "const": "En ruine",
           "title": "En ruine",
-          "description": "L'objet est en ruine."
+          "description": "L'objet est en ruine.",
+          "x-ign-representedFeatures": [
+            "Mur en ruines",
+            "Bâtiment en ruines (4 murs)"
+          ]
         },
         {
           "const": "En service",

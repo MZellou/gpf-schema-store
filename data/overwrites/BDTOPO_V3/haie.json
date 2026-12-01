@@ -217,5 +217,8 @@
     "cleabs",
     "methode_d_acquisition_planimetrique",
     "geometrie"
+  ],
+  "x-ign-representedFeatures": [
+    "Haie"
   ]
 }

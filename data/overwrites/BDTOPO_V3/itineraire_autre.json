@@ -67,6 +67,9 @@
           "description": "Circuit de course, entrecoupé d'exercices physiques divers, généralement équipé d'agrès.",
           "x-ign-parentValues": [
             "Itinéraire de randonnée pédestre"
+          ],
+          "x-ign-representedFeatures": [
+            "Parcours sportif │Parcours de santé"
           ]
         },
         {
@@ -83,6 +86,9 @@
           "description": "Itinéraire généralement court, équipé de panneaux d'informations pour permettre aux usagers de connaître et surtout de décrypter les milieux qu'ils traversent, en donnant des clés scientifiques, historiques, culturelles voire politiques pour comprendre l'aspect des lieux.",
           "x-ign-parentValues": [
             "Itinéraire de randonnée pédestre"
+          ],
+          "x-ign-representedFeatures": [
+            "Sentier de découverte (itinéraire)"
           ]
         },
         {

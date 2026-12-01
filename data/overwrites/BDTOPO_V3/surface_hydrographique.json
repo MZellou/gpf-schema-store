@@ -63,12 +63,18 @@
         {
           "const": "Ecoulement canalisé",
           "title": "Ecoulement canalisé",
-          "description": "Surface de cours d'eau dont le lit et/ou les berges ont été aménagés pour garder son écoulement dans un chenal à des fins multiples (défense des berges, lutte contre les inondations, navigation, etc.)"
+          "description": "Surface de cours d'eau dont le lit et/ou les berges ont été aménagés pour garder son écoulement dans un chenal à des fins multiples (défense des berges, lutte contre les inondations, navigation, etc.)",
+          "x-ign-representedFeatures": [
+            "Cours d'eau large canalisé par aménagement"
+          ]
         },
         {
           "const": "Ecoulement endoréique",
           "title": "Ecoulement endoréique",
-          "description": "Surface de cours d'eau n'atteignant pas la mer ou l'océan mais alimentant un plan d'eau sans exutoire ou bien dont les eaux sont absorbées au cours de leur écoulement par infiltration et/ou évaporation."
+          "description": "Surface de cours d'eau n'atteignant pas la mer ou l'océan mais alimentant un plan d'eau sans exutoire ou bien dont les eaux sont absorbées au cours de leur écoulement par infiltration et/ou évaporation.",
+          "x-ign-representedFeatures": [
+            "Surface de cours d'eau à écoulement endoréique"
+          ]
         },
         {
           "const": "Ecoulement hyporhéique",
@@ -78,17 +84,26 @@
         {
           "const": "Ecoulement karstique",
           "title": "Ecoulement karstique",
-          "description": "Surface de cours d'eau d'un voie d'eau naturelle à écoulement pérenne ou intermittent traversant des terrains fissurés, en général calcaires, et pouvant subir des pertes ou bénéficier d'apports dus à des résurgences."
+          "description": "Surface de cours d'eau d'un voie d'eau naturelle à écoulement pérenne ou intermittent traversant des terrains fissurés, en général calcaires, et pouvant subir des pertes ou bénéficier d'apports dus à des résurgences.",
+          "x-ign-representedFeatures": [
+            "Surface de cours d'eau en milieu kartique"
+          ]
         },
         {
           "const": "Ecoulement naturel",
           "title": "Ecoulement naturel",
-          "description": "Surface de cours d'eau non marine représentant une partie significative des eaux de surface d’une rivière, d’un fleuve ou d’un canal, issue de l'écoulement gravitaire des eaux météoriques provenant notamment du ruissellement, d'émergences, de la fonte des glaces, d'un étang ou de régions gorgées d'eau."
+          "description": "Surface de cours d'eau non marine représentant une partie significative des eaux de surface d’une rivière, d’un fleuve ou d’un canal, issue de l'écoulement gravitaire des eaux météoriques provenant notamment du ruissellement, d'émergences, de la fonte des glaces, d'un étang ou de régions gorgées d'eau.",
+          "x-ign-representedFeatures": [
+            "Surface de cours d'eau naturelle"
+          ]
         },
         {
           "const": "Ecoulement phréatique",
           "title": "Ecoulement phréatique",
-          "description": "Surface de cours d'eau dont la source et/ou les apports intermédiaires sont directement et uniquement liés au niveau de la nappe phréatique."
+          "description": "Surface de cours d'eau dont la source et/ou les apports intermédiaires sont directement et uniquement liés au niveau de la nappe phréatique.",
+          "x-ign-representedFeatures": [
+            "Surface de cours d'eau d'apport phréatique"
+          ]
         },
         {
           "const": "Estuaire",
@@ -112,7 +127,10 @@
         {
           "const": "Lac",
           "title": "Lac",
-          "description": "Masse d'eau continentale accumulée naturellement; suffisamment profond, il comporte une stratification thermique stable."
+          "description": "Masse d'eau continentale accumulée naturellement; suffisamment profond, il comporte une stratification thermique stable.",
+          "x-ign-representedFeatures": [
+            "Lac naturel à stratif. thermique stable"
+          ]
         },
         {
           "const": "Lagon",
@@ -127,7 +145,10 @@
         {
           "const": "Mangrove",
           "title": "Mangrove",
-          "description": "Surface d'eau délimitée dans une mangrove. Mangrove : zone forestière amphibie composée essentiellement de palétuviers, qu'on trouve sur les sédiments vaseux des littoraux tropicaux."
+          "description": "Surface d'eau délimitée dans une mangrove. Mangrove : zone forestière amphibie composée essentiellement de palétuviers, qu'on trouve sur les sédiments vaseux des littoraux tropicaux.",
+          "x-ign-representedFeatures": [
+            "Mangrove (lac)"
+          ]
         },
         {
           "const": "Marais",
@@ -141,7 +162,10 @@
         {
           "const": "Mare",
           "title": "Mare",
-          "description": "Étendue d'eau superficielle de petite taille et de faible profondeur, permanente ou saisonnière, ayant un écosystème propre. Petite étendue d'eau dormante, permanente ou temporaire, généralement de formation naturelle, plus petite qu'un étang."
+          "description": "Étendue d'eau superficielle de petite taille et de faible profondeur, permanente ou saisonnière, ayant un écosystème propre. Petite étendue d'eau dormante, permanente ou temporaire, généralement de formation naturelle, plus petite qu'un étang.",
+          "x-ign-representedFeatures": [
+            "Lavogne"
+          ]
         },
         {
           "const": "Plan d'eau de gravière",
@@ -193,7 +217,10 @@
         {
           "const": "Réservoir-bassin piscicole",
           "title": "Réservoir-bassin piscicole",
-          "description": "Réservoir à usage piscicole."
+          "description": "Réservoir à usage piscicole.",
+          "x-ign-representedFeatures": [
+            "Réservoir à usage piscicole"
+          ]
         },
         {
           "const": "Retenue",
@@ -227,7 +254,10 @@
         {
           "const": "Retenue-digue",
           "title": "Retenue-digue",
-          "description": "Plan d'eau endigué. La digue est un ouvrage linéaire, généralement de grande longueur, longitudinal par rapport au sens de l'écoulement de l'eau, surélevé par rapport au terrain naturel et destiné à s’opposer au passage de l’eau ou à la canaliser."
+          "description": "Plan d'eau endigué. La digue est un ouvrage linéaire, généralement de grande longueur, longitudinal par rapport au sens de l'écoulement de l'eau, surélevé par rapport au terrain naturel et destiné à s’opposer au passage de l’eau ou à la canaliser.",
+          "x-ign-representedFeatures": [
+            "Lac de rétention endigué"
+          ]
         }
       ]
     },
@@ -254,7 +284,10 @@
         {
           "const": "1",
           "title": "1",
-          "description": "Surface d'eau artificielle en sursol, enjambant une autre surface d'eau ou un cours d'eau sans mélange des eaux."
+          "description": "Surface d'eau artificielle en sursol, enjambant une autre surface d'eau ou un cours d'eau sans mélange des eaux.",
+          "x-ign-representedFeatures": [
+            "Pont-canal"
+          ]
         }
       ]
     },
@@ -715,7 +748,10 @@
         {
           "const": "Ephémère",
           "title": "Ephémère",
-          "description": "Rempli pendant des précipitations et immédiatement après."
+          "description": "Rempli pendant des précipitations et immédiatement après.",
+          "x-ign-representedFeatures": [
+            "Surface d'eau éphémère"
+          ]
         },
         {
           "const": "Inconnue",

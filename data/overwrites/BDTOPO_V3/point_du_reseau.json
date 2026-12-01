@@ -25,7 +25,10 @@
         {
           "const": "Autre point du réseau",
           "title": "Autre point du réseau",
-          "description": "Autre noeud caractéristique d'un réseau de transport."
+          "description": "Autre noeud caractéristique d'un réseau de transport.",
+          "x-ign-representedFeatures": [
+            "Gué nommé"
+          ]
         },
         {
           "const": "Barrière",
@@ -53,7 +56,10 @@
         {
           "const": "Poteau de balisage de randonnée",
           "title": "Poteau de balisage de randonnée",
-          "description": "Poteau de balisage de sentier de randonnée."
+          "description": "Poteau de balisage de sentier de randonnée.",
+          "x-ign-representedFeatures": [
+            "Poteau de balisage de sentier de randonnée"
+          ]
         }
       ]
     },
@@ -78,6 +84,9 @@
           "description": "Franchissement d'un cours d'eau par une route ou un chemin",
           "x-ign-parentValues": [
             "Autre point du réseau"
+          ],
+          "x-ign-representedFeatures": [
+            "Gué nommé"
           ]
         }
       ]

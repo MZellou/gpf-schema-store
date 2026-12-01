@@ -36,7 +36,11 @@
         {
           "const": "En ruine",
           "title": "En ruine",
-          "description": "L'objet est en ruine."
+          "description": "L'objet est en ruine.",
+          "x-ign-representedFeatures": [
+            "Mur en ruines",
+            "Bâtiment en ruines (4 murs)"
+          ]
         },
         {
           "const": "En service",
@@ -336,5 +340,8 @@
     "methode_d_acquisition_planimetrique",
     "methode_d_acquisition_altimetrique",
     "geometrie"
+  ],
+  "x-ign-representedFeatures": [
+    "Pylône de ligne électrique"
   ]
 }

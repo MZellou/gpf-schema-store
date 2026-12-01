@@ -26,12 +26,18 @@
         {
           "const": "Piste en dur",
           "title": "Piste en dur",
-          "description": "Piste aménagée sur une surface dure."
+          "description": "Piste aménagée sur une surface dure.",
+          "x-ign-representedFeatures": [
+            "Piste d'aérodrome en dur"
+          ]
         },
         {
           "const": "Piste en herbe",
           "title": "Piste en herbe",
-          "description": "Piste aménagée sur de l’herbe."
+          "description": "Piste aménagée sur de l’herbe.",
+          "x-ign-representedFeatures": [
+            "Piste d'aérodrome en herbe"
+          ]
         }
       ]
     },
@@ -58,7 +64,10 @@
         {
           "const": "Prolongement d'arrêt",
           "title": "Prolongement d'arrêt",
-          "description": "Aire de forme rectangulaire, située à l'extrémité de la zone de roulement, sur laquelle un aéronef peut s'arrêter lorsque le décollage est interrompu. Cette aire est aussi appelée Prolongement Occasionnellement Roulable (POR)."
+          "description": "Aire de forme rectangulaire, située à l'extrémité de la zone de roulement, sur laquelle un aéronef peut s'arrêter lorsque le décollage est interrompu. Cette aire est aussi appelée Prolongement Occasionnellement Roulable (POR).",
+          "x-ign-representedFeatures": [
+            "Prolongement d'arrêt d'aéronefs"
+          ]
         }
       ]
     },

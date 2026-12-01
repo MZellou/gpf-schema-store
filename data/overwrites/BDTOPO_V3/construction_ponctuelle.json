@@ -41,7 +41,25 @@
         {
           "const": "Autre construction élevée",
           "title": "Autre construction élevée",
-          "description": "Construction de moins de 20 m², de hauteur caractéristique, et non différenciée par une valeur d'attribut spécifique, ou point haut d'un bâtiment dont le contour a dû être saisi au niveau du sol (ex. forme pyramidale)."
+          "description": "Construction de moins de 20 m², de hauteur caractéristique, et non différenciée par une valeur d'attribut spécifique, ou point haut d'un bâtiment dont le contour a dû être saisi au niveau du sol (ex. forme pyramidale).",
+          "x-ign-representedFeatures": [
+            "Sommet de pyramide",
+            "Mur d’escalade artificiel",
+            "Obélisque",
+            "Observatoire (",
+            "10 m)",
+            "Tour de guet",
+            "Tourelle de tir (hauteur > 10 m)",
+            "Chevalement",
+            "Ascenseur urbain isolé",
+            "Palombière",
+            "Mât de mesure",
+            "Pylône de pont suspendu",
+            "Pylône de pont à haubans",
+            "Mât d’éclairage",
+            "Pylône de pont",
+            "Pylône de téléphérique"
+          ]
         },
         {
           "const": "Calvaire",
@@ -51,12 +69,18 @@
         {
           "const": "Cheminée",
           "title": "Cheminée",
-          "description": "Construction destinée à l'émission de fumées ou de gaz."
+          "description": "Construction destinée à l'émission de fumées ou de gaz.",
+          "x-ign-representedFeatures": [
+            "Cheminée d'usine"
+          ]
         },
         {
           "const": "Clocher",
           "title": "Clocher",
-          "description": "Clocher, élément architectural destiné à porter une ou plusieurs cloches, généralement au sommet d'une église."
+          "description": "Clocher, élément architectural destiné à porter une ou plusieurs cloches, généralement au sommet d'une église.",
+          "x-ign-representedFeatures": [
+            "Campanile"
+          ]
         },
         {
           "const": "Croix",
@@ -71,7 +95,10 @@
         {
           "const": "Eolienne",
           "title": "Eolienne",
-          "description": "Une éolienne est un dispositif permettant d'utiliser la puissance du vent (énergie éolienne) pour produire de l'énergie mécanique ou de l'électricité."
+          "description": "Une éolienne est un dispositif permettant d'utiliser la puissance du vent (énergie éolienne) pour produire de l'énergie mécanique ou de l'électricité.",
+          "x-ign-representedFeatures": [
+            "Eolienne à vortex"
+          ]
         },
         {
           "const": "Minaret",
@@ -100,7 +127,10 @@
         {
           "const": "Transformateur",
           "title": "Transformateur",
-          "description": "Bâtiment technique dont la fonction est de transformer un système de courants variables en un ou plusieurs autres systèmes de courants variables de même fréquence, mais d’intensité ou de tension généralement différente."
+          "description": "Bâtiment technique dont la fonction est de transformer un système de courants variables en un ou plusieurs autres systèmes de courants variables de même fréquence, mais d’intensité ou de tension généralement différente.",
+          "x-ign-representedFeatures": [
+            "Transformateur ponctuel"
+          ]
         }
       ]
     },
@@ -201,6 +231,9 @@
           "description": "Antenne munie d'un radôme",
           "x-ign-parentValues": [
             "Antenne"
+          ],
+          "x-ign-representedFeatures": [
+            "Antenne avec radôme"
           ]
         },
         {
@@ -225,6 +258,9 @@
           "description": "Tour de guet, notamment pour la surveillance forestière par les services de lutte contre les incendies.",
           "x-ign-parentValues": [
             "Autre construction élevée"
+          ],
+          "x-ign-representedFeatures": [
+            "Tour de vigie"
           ]
         },
         {
@@ -341,7 +377,11 @@
         {
           "const": "En ruine",
           "title": "En ruine",
-          "description": "L'objet est en ruine."
+          "description": "L'objet est en ruine.",
+          "x-ign-representedFeatures": [
+            "Mur en ruines",
+            "Bâtiment en ruines (4 murs)"
+          ]
         },
         {
           "const": "En service",

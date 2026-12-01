@@ -44,7 +44,10 @@
         {
           "const": "Exutoire",
           "title": "Exutoire",
-          "description": "Nœud connecté à 1 ou N tronçons hydrographiques entrants et 0 tronçon hydrographique sortant. Il peut être connecté à d’autres objets hydrographiques tels qu’une surface élémentaire. Remarque : Les pertes sont des cas particuliers d'exutoire. source Sandre En d'autres termes, extrémité située le plus en aval du graphe en prenant en compte le sens de l'écoulement. Concerne également les pertes et infiltrations."
+          "description": "Nœud connecté à 1 ou N tronçons hydrographiques entrants et 0 tronçon hydrographique sortant. Il peut être connecté à d’autres objets hydrographiques tels qu’une surface élémentaire. Remarque : Les pertes sont des cas particuliers d'exutoire. source Sandre En d'autres termes, extrémité située le plus en aval du graphe en prenant en compte le sens de l'écoulement. Concerne également les pertes et infiltrations.",
+          "x-ign-representedFeatures": [
+            "Exutoire, perte, infiltration"
+          ]
         },
         {
           "const": "Franchissement",

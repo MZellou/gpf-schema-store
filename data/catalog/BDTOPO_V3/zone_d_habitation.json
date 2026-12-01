@@ -111,6 +111,9 @@
           "const": "Bergerie",
           "title": "Bergerie",
           "description": "Toponyme de bergerie.",
+          "x-ign-representedFeatures": [
+            "Bergerie nommée"
+          ],
           "x-ign-parentValues": [
             "Grange"
           ]
@@ -119,6 +122,9 @@
           "const": "Cabane",
           "title": "Cabane",
           "description": "Toponyme de cabane isolée.",
+          "x-ign-representedFeatures": [
+            "Cabane nommée"
+          ],
           "x-ign-parentValues": [
             "Grange"
           ]
@@ -135,6 +141,9 @@
           "const": "Chalet",
           "title": "Chalet",
           "description": "Toponyme de chalet isolé.",
+          "x-ign-representedFeatures": [
+            "Chalet nommé"
+          ],
           "x-ign-parentValues": [
             "Quartier"
           ]
@@ -167,6 +176,9 @@
           "const": "Hôtel particulier",
           "title": "Hôtel particulier",
           "description": "Toponyme d'hôtel particulier célèbre.",
+          "x-ign-representedFeatures": [
+            "Hôtel particulier nommé"
+          ],
           "x-ign-parentValues": [
             "Quartier"
           ]
@@ -203,6 +215,9 @@
           "const": "Résidence",
           "title": "Résidence",
           "description": "Toponyme de résidence.",
+          "x-ign-representedFeatures": [
+            "Résidence nommée"
+          ],
           "x-ign-parentValues": [
             "Quartier"
           ]
@@ -211,6 +226,9 @@
           "const": "Tour",
           "title": "Tour",
           "description": "Toponyme de tour.",
+          "x-ign-representedFeatures": [
+            "Tour nommée"
+          ],
           "x-ign-parentValues": [
             "Château"
           ]
@@ -219,6 +237,9 @@
           "const": "Tour ruinée",
           "title": "Tour ruinée",
           "description": "Tour ruinée.",
+          "x-ign-representedFeatures": [
+            "Tour ruinée nommée"
+          ],
           "x-ign-parentValues": [
             "Ruines"
           ]
@@ -226,7 +247,10 @@
         {
           "const": "Village détruit",
           "title": "Village détruit",
-          "description": "Village détruit durant la première guerre mondiale, parfois reconstruit, parfois non reconstruit."
+          "description": "Village détruit durant la première guerre mondiale, parfois reconstruit, parfois non reconstruit.",
+          "x-ign-representedFeatures": [
+            "Village détruit durant la première guerre mondiale, notamment dans le nord et l'est du pays."
+          ]
         }
       ]
     },

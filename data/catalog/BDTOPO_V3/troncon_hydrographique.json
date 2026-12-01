@@ -694,12 +694,18 @@
         {
           "const": "Intermittent",
           "title": "Intermittent",
-          "description": "Rempli et/ou s'écoulant pendant une partie de l'année."
+          "description": "Rempli et/ou s'écoulant pendant une partie de l'année.",
+          "x-ign-representedFeatures": [
+            "Rivière à écoulement intermittent"
+          ]
         },
         {
           "const": "Permanent",
           "title": "Permanent",
-          "description": "Rempli et/ou s'écoulant de manière permanente."
+          "description": "Rempli et/ou s'écoulant de manière permanente.",
+          "x-ign-representedFeatures": [
+            "Rivière permanente"
+          ]
         },
         {
           "const": "Sec",

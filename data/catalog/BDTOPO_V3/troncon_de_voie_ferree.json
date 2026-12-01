@@ -46,7 +46,11 @@
         {
           "const": "Sans objet",
           "title": "Sans objet",
-          "description": "Aucune autre valeur de 'Nature' ne peut être attribuée. Attribuer cette valeur aux objets Tronçon de voie ferrée non exploités ('Etat de l'objet transport'=\"Non exploité\")."
+          "description": "Aucune autre valeur de 'Nature' ne peut être attribuée. Attribuer cette valeur aux objets Tronçon de voie ferrée non exploités ('Etat de l'objet transport'=\"Non exploité\").",
+          "x-ign-representedFeatures": [
+            "Vélo-rail",
+            "Voie ferrée fermée à tout trafic ferroviaire"
+          ]
         },
         {
           "const": "Tramway",
@@ -60,7 +64,10 @@
         {
           "const": "Voie de service",
           "title": "Voie de service",
-          "description": "Voie utilisée principalement pour la gestion, le triage ou le stationnement des trains."
+          "description": "Voie utilisée principalement pour la gestion, le triage ou le stationnement des trains.",
+          "x-ign-representedFeatures": [
+            "Voie industrielle"
+          ]
         },
         {
           "const": "Voie ferrée principale",
@@ -495,7 +502,10 @@
         {
           "const": "Vélo-rail",
           "title": "Vélo-rail",
-          "description": "La voie ferrée non exploitée (Etat de l'objet transport=\"Non exploité\") est empruntée par un vélo-rail."
+          "description": "La voie ferrée non exploitée (Etat de l'objet transport=\"Non exploité\") est empruntée par un vélo-rail.",
+          "x-ign-representedFeatures": [
+            "Draisienne"
+          ]
         },
         {
           "const": "Voyageur",

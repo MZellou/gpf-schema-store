@@ -104,6 +104,9 @@
           "const": "Piste de cynodrome",
           "title": "Piste de cynodrome",
           "description": "Piste de cynodrome.",
+          "x-ign-representedFeatures": [
+            "Cynodrome (piste)"
+          ],
           "x-ign-parentValues": [
             "Piste de sport"
           ]
@@ -124,6 +127,9 @@
           "const": "Piste de vélodrome",
           "title": "Piste de vélodrome",
           "description": "Piste de vélodrome découvert.",
+          "x-ign-representedFeatures": [
+            "Vélodrome (piste)"
+          ],
           "x-ign-parentValues": [
             "Piste de sport"
           ]
@@ -132,6 +138,9 @@
           "const": "Piste d'hippodrome",
           "title": "Piste d'hippodrome",
           "description": "Piste d'hippodrome.",
+          "x-ign-representedFeatures": [
+            "Hippodrome (piste)"
+          ],
           "x-ign-parentValues": [
             "Piste de sport"
           ]
@@ -140,6 +149,9 @@
           "const": "Stade d'athlétisme",
           "title": "Stade d'athlétisme",
           "description": "Piste de course circulaire d'un stade d'athlétisme.",
+          "x-ign-representedFeatures": [
+            "Stade d’athlétisme (piste)"
+          ],
           "x-ign-parentValues": [
             "Piste de sport"
           ]
@@ -203,6 +215,9 @@
           "const": "Terrain de volley-ball",
           "title": "Terrain de volley-ball",
           "description": "Terrain extérieur dédié à la pratique du volley-ball.",
+          "x-ign-representedFeatures": [
+            "Terrain de beach-volley"
+          ],
           "x-ign-parentValues": [
             "Petit terrain multi-sports"
           ]
@@ -227,7 +242,11 @@
         {
           "const": "En ruine",
           "title": "En ruine",
-          "description": "L'objet est en ruine."
+          "description": "L'objet est en ruine.",
+          "x-ign-representedFeatures": [
+            "Mur en ruines",
+            "Bâtiment en ruines (4 murs)"
+          ]
         },
         {
           "const": "En service",

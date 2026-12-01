@@ -6,6 +6,9 @@
   "x-ign-theme": "Transport",
   "description": "Moyen de transport constitué d'un ou de plusieurs câbles porteurs.",
   "x-ign-selectionCriteria": "Tous les lignes de transport par câble de plus de 100 m de long sont saisies, exception faite des installations sommaires (pour lesquelles il n’y a pas de pylône) servant uniquement à transporter du matériel (exemple : câble à foin). Sont saisis : - les remontées ouvertes au public : en hiver et en été ou seulement en hiver ou seulement en été, - les installations privées : téléphérique à usage industriel (accès à un chantier d’altitude, à un observatoire, à un barrage, à une mine) ou les câbles transporteurs réservés à l’usage agricole, industriel ou à l’approvisionnement des refuges, - les téléphériques désaffectés.",
+  "x-ign-representedFeatures": [
+    "Remontée mécanique"
+  ],
   "properties": {
     "cleabs": {
       "type": "string",
@@ -30,12 +33,18 @@
         {
           "const": "Câble transporteur",
           "title": "Câble transporteur",
-          "description": "Moyen de transport constitué d'un ou de plusieurs câbles porteurs, servant à assurer le transport de matériel ou de matériaux."
+          "description": "Moyen de transport constitué d'un ou de plusieurs câbles porteurs, servant à assurer le transport de matériel ou de matériaux.",
+          "x-ign-representedFeatures": [
+            "Télébenne à matériaux"
+          ]
         },
         {
           "const": "Tapis roulant de stations de montagne",
           "title": "Tapis roulant de stations de montagne",
-          "description": "Équipement qui permet de transporter des usagers debout sur une bande continue ou modulaire entraînée par un moteur."
+          "description": "Équipement qui permet de transporter des usagers debout sur une bande continue ou modulaire entraînée par un moteur.",
+          "x-ign-representedFeatures": [
+            "Tapis-neige"
+          ]
         },
         {
           "const": "Télécabine, téléphérique",
@@ -58,7 +67,10 @@
         {
           "const": "Téléski",
           "title": "Téléski",
-          "description": "Appareil servant à remorquer les skieurs à contre-pente au moyen d'une perche à laquelle ils se maintiennent."
+          "description": "Appareil servant à remorquer les skieurs à contre-pente au moyen d'une perche à laquelle ils se maintiennent.",
+          "x-ign-representedFeatures": [
+            "Remonte-pente"
+          ]
         },
         {
           "const": "Téléski nautique",

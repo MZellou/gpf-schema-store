@@ -21,7 +21,10 @@
         {
           "const": "Barrage",
           "title": "Barrage",
-          "description": "Grand barrage en maçonnerie apparente."
+          "description": "Grand barrage en maçonnerie apparente.",
+          "x-ign-representedFeatures": [
+            "Barrage-voûte"
+          ]
         },
         {
           "const": "Cale",
@@ -46,12 +49,18 @@
         {
           "const": "Ecluse",
           "title": "Ecluse",
-          "description": "Ouvrage hydraulique formé essentiellement de portes munies de vannes destiné à retenir ou à lâcher l’eau selon les besoins."
+          "description": "Ouvrage hydraulique formé essentiellement de portes munies de vannes destiné à retenir ou à lâcher l’eau selon les besoins.",
+          "x-ign-representedFeatures": [
+            "Ascenseur à bateau"
+          ]
         },
         {
           "const": "Escalier",
           "title": "Escalier",
-          "description": "Escalier monumental."
+          "description": "Escalier monumental.",
+          "x-ign-representedFeatures": [
+            "Escalier monumental"
+          ]
         },
         {
           "const": "Pont",
@@ -75,6 +84,9 @@
           "const": "Ascenseur à bateaux",
           "title": "Ascenseur à bateaux",
           "description": "Ascenseur à bateau.",
+          "x-ign-representedFeatures": [
+            "Ascenseur à bateau"
+          ],
           "x-ign-parentValues": [
             "Ecluse"
           ]
@@ -83,6 +95,9 @@
           "const": "Dalle de protection",
           "title": "Dalle de protection",
           "description": "Dalle horizontale protégeant une voie de communication des chutes de pierres, des coulées de neige, ou protégeant le voisinage du bruit.",
+          "x-ign-representedFeatures": [
+            "Dalle paravalanche"
+          ],
           "x-ign-parentValues": [
             "Dalle"
           ]
@@ -107,6 +122,9 @@
           "const": "Pont mobile",
           "title": "Pont mobile",
           "description": "Pont de grande largeur dont le tablier est mobile en partie ou en totalité.",
+          "x-ign-representedFeatures": [
+            "Pont mobile large"
+          ],
           "x-ign-parentValues": [
             "Pont"
           ]
@@ -213,7 +231,11 @@
         {
           "const": "En ruine",
           "title": "En ruine",
-          "description": "L'objet est en ruine."
+          "description": "L'objet est en ruine.",
+          "x-ign-representedFeatures": [
+            "Mur en ruines",
+            "Bâtiment en ruines (4 murs)"
+          ]
         },
         {
           "const": "En service",

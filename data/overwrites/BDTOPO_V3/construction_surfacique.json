@@ -26,7 +26,10 @@
         {
           "const": "Barrage",
           "title": "Barrage",
-          "description": "Grand barrage en maçonnerie apparente."
+          "description": "Grand barrage en maçonnerie apparente.",
+          "x-ign-representedFeatures": [
+            "Barrage-voûte"
+          ]
         },
         {
           "const": "Cale",
@@ -51,12 +54,18 @@
         {
           "const": "Ecluse",
           "title": "Ecluse",
-          "description": "Ouvrage hydraulique formé essentiellement de portes munies de vannes destiné à retenir ou à lâcher l’eau selon les besoins."
+          "description": "Ouvrage hydraulique formé essentiellement de portes munies de vannes destiné à retenir ou à lâcher l’eau selon les besoins.",
+          "x-ign-representedFeatures": [
+            "Ascenseur à bateau"
+          ]
         },
         {
           "const": "Escalier",
           "title": "Escalier",
-          "description": "Escalier monumental."
+          "description": "Escalier monumental.",
+          "x-ign-representedFeatures": [
+            "Escalier monumental"
+          ]
         },
         {
           "const": "Pont",
@@ -83,6 +92,9 @@
           "description": "Ascenseur à bateau.",
           "x-ign-parentValues": [
             "Ecluse"
+          ],
+          "x-ign-representedFeatures": [
+            "Ascenseur à bateau"
           ]
         },
         {
@@ -91,6 +103,9 @@
           "description": "Dalle horizontale protégeant une voie de communication des chutes de pierres, des coulées de neige, ou protégeant le voisinage du bruit.",
           "x-ign-parentValues": [
             "Dalle"
+          ],
+          "x-ign-representedFeatures": [
+            "Dalle paravalanche"
           ]
         },
         {
@@ -115,6 +130,9 @@
           "description": "Pont de grande largeur dont le tablier est mobile en partie ou en totalité.",
           "x-ign-parentValues": [
             "Pont"
+          ],
+          "x-ign-representedFeatures": [
+            "Pont mobile large"
           ]
         },
         {
@@ -223,7 +241,11 @@
         {
           "const": "En ruine",
           "title": "En ruine",
-          "description": "L'objet est en ruine."
+          "description": "L'objet est en ruine.",
+          "x-ign-representedFeatures": [
+            "Mur en ruines",
+            "Bâtiment en ruines (4 murs)"
+          ]
         },
         {
           "const": "En service",

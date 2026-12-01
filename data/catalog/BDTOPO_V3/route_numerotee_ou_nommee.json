@@ -21,7 +21,10 @@
         {
           "const": "Autoroute",
           "title": "Autoroute",
-          "description": "Les autoroutes sont des routes sans croisement à niveau, accessibles seulement en des points aménagés à cet effet et réservées aux véhicules à propulsion mécanique (Article L122-1 du code de la voirie routière). Le classement dans la catégorie des autoroutes est prononcé par décret du Conseil d’État, pris après enquête publique."
+          "description": "Les autoroutes sont des routes sans croisement à niveau, accessibles seulement en des points aménagés à cet effet et réservées aux véhicules à propulsion mécanique (Article L122-1 du code de la voirie routière). Le classement dans la catégorie des autoroutes est prononcé par décret du Conseil d’État, pris après enquête publique.",
+          "x-ign-representedFeatures": [
+            "Autoroute (itinéraire)"
+          ]
         },
         {
           "const": "Bac",
@@ -35,12 +38,18 @@
         {
           "const": "Chemin rural",
           "title": "Chemin rural",
-          "description": "Chemin affecté à l'usage du public, mais appartenant au domaine privé de la commune, non classé dans la voirie communale."
+          "description": "Chemin affecté à l'usage du public, mais appartenant au domaine privé de la commune, non classé dans la voirie communale.",
+          "x-ign-representedFeatures": [
+            "Chemin rural nommé"
+          ]
         },
         {
           "const": "Départementale",
           "title": "Départementale",
-          "description": "Voie qui fait partie du domaine public routier départemental."
+          "description": "Voie qui fait partie du domaine public routier départemental.",
+          "x-ign-representedFeatures": [
+            "Route départementale (itinéraire)"
+          ]
         },
         {
           "const": "Liaison maritime",
@@ -68,7 +77,10 @@
         {
           "const": "Route européenne",
           "title": "Route européenne",
-          "description": "Route qui porte un numéro de route européenne. Une route européenne emprunte en général le réseau autoroutier ou national (exceptionnellement départemental ou non classé)."
+          "description": "Route qui porte un numéro de route européenne. Une route européenne emprunte en général le réseau autoroutier ou national (exceptionnellement départemental ou non classé).",
+          "x-ign-representedFeatures": [
+            "Route européenne (itinéraire)"
+          ]
         },
         {
           "const": "Route intercommunale",
@@ -92,7 +104,10 @@
         {
           "const": "Voie communale",
           "title": "Voie communale",
-          "description": "Voie affectée à la circulation générale, et ayant fait l'objet d'un classement dans le domaine public par délibération du conseil municipal."
+          "description": "Voie affectée à la circulation générale, et ayant fait l'objet d'un classement dans le domaine public par délibération du conseil municipal.",
+          "x-ign-representedFeatures": [
+            "Voie communale nommée"
+          ]
         }
       ]
     },

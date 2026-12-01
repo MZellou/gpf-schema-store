@@ -37,7 +37,10 @@
         {
           "const": "Rocher",
           "title": "Rocher",
-          "description": "Secteur de l'estran couvert de rochers."
+          "description": "Secteur de l'estran couvert de rochers.",
+          "x-ign-representedFeatures": [
+            "Rochers immergés"
+          ]
         },
         {
           "const": "Sable",
@@ -240,5 +243,8 @@
     "nature",
     "methode_d_acquisition_planimetrique",
     "geometrie"
+  ],
+  "x-ign-representedFeatures": [
+    "Estran"
   ]
 }

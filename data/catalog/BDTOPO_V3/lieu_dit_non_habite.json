@@ -49,7 +49,10 @@
         {
           "const": "Pare-feu",
           "title": "Pare-feu",
-          "description": "Dispositif destiné à empêcher la propagation d’un incendie (généralement, ouverture pratiquée dans le massif forestier menacé)."
+          "description": "Dispositif destiné à empêcher la propagation d’un incendie (généralement, ouverture pratiquée dans le massif forestier menacé).",
+          "x-ign-representedFeatures": [
+            "Pare-feu (toponyme)"
+          ]
         }
       ]
     },

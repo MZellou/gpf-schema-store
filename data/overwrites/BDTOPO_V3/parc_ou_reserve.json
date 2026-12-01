@@ -36,7 +36,10 @@
         {
           "const": "Bien inscrit sur la liste du patrimoine mondial de l'UNESCO",
           "title": "Bien inscrit sur la liste du patrimoine mondial de l'UNESCO",
-          "description": "Un bien naturel ou mixte (naturel et culturel) inscrit au patrimoine mondial de l'UNESCO (Organisation des Nations Unies pour l'éducation, la science et la culture) est un espace qui, du fait de sa valeur patrimoniale exceptionnelle, est considéré comme héritage commun de l'humanité."
+          "description": "Un bien naturel ou mixte (naturel et culturel) inscrit au patrimoine mondial de l'UNESCO (Organisation des Nations Unies pour l'éducation, la science et la culture) est un espace qui, du fait de sa valeur patrimoniale exceptionnelle, est considéré comme héritage commun de l'humanité.",
+          "x-ign-representedFeatures": [
+            "Bien inscrit au patrimoine mondial de l'UNESCO"
+          ]
         },
         {
           "const": "Géoparc mondial UNESCO",
@@ -153,6 +156,9 @@
           "description": "Cette zone qui entoure le cœur du parc résulte de la libre adhésion à la charte du parc national des communes situées à l’intérieur d’un périmètre optimal fixé par le décret de création du Parc.",
           "x-ign-parentValues": [
             "Parc national"
+          ],
+          "x-ign-representedFeatures": [
+            "Zone périphérique"
           ]
         },
         {
@@ -185,6 +191,9 @@
           "description": "Un périmètre de protection est un outil réglementaire qui peut être institué à proximité d'une réserve naturelle. Son objectif est de limiter les impacts des activités périphériques sur la réserve naturelle par une réglementation spécifique. En fonction des enjeux locaux, cette réglementation peut être identique, plus faible ou plus forte que celle mise en place au sein de la réserve naturelle associée.",
           "x-ign-parentValues": [
             "Réserve naturelle"
+          ],
+          "x-ign-representedFeatures": [
+            "Périmètre de protection d'une réserve naturelle national"
           ]
         },
         {
@@ -265,6 +274,9 @@
           "description": "L’aire centrale des réserves de biosphère comprend une zone strictement protégée qui contribue à la conservation des paysages, des écosystèmes, des espèces et de la variation génétique.",
           "x-ign-parentValues": [
             "Réserve de biosphère"
+          ],
+          "x-ign-representedFeatures": [
+            "Zone centrale de réserve de biosphère"
           ]
         },
         {
@@ -273,6 +285,9 @@
           "description": "Afin de préserver le caractère du parc, ce territoire est soumis à une réglementation particulière qui encadre plus ou moins fortement certaines activités afin de s’assurer de leur compatibilité avec la préservation du patrimoine naturel, culturel et paysager.",
           "x-ign-parentValues": [
             "Parc national"
+          ],
+          "x-ign-representedFeatures": [
+            "Zone cœur de parc national"
           ]
         },
         {
@@ -281,6 +296,9 @@
           "description": "L’aire de transition des réserves de biosphère est la zone où les communautés encouragent des activités économiques et humaines durables des points de vue socioculturel et écologique.",
           "x-ign-parentValues": [
             "Réserve de biosphère"
+          ],
+          "x-ign-representedFeatures": [
+            "Zone de transition de réserve biologique"
           ]
         },
         {
@@ -297,6 +315,9 @@
           "description": "La zone tampon des réserves de biosphère entoure ou jouxte l’aire (les aires) centrale(s) et est utilisée pour des activités compatibles avec des pratiques écologiquement viables susceptibles de renforcer la recherche, le suivi, la formation et l’éducation scientifiques.",
           "x-ign-parentValues": [
             "Réserve de biosphère"
+          ],
+          "x-ign-representedFeatures": [
+            "Zone tampon de réserve de biosphère"
           ]
         }
       ]

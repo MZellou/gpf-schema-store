@@ -61,5 +61,8 @@
   ],
   "required": [
     "cleabs"
+  ],
+  "x-ign-representedFeatures": [
+    "Condominium"
   ]
 }

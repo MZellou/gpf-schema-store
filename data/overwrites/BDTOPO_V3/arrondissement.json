@@ -85,5 +85,8 @@
   ],
   "required": [
     "cleabs"
+  ],
+  "x-ign-representedFeatures": [
+    "Arrondissement"
   ]
 }

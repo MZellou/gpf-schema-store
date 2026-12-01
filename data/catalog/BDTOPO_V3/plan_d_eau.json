@@ -45,7 +45,10 @@
         {
           "const": "Delta",
           "title": "Delta",
-          "description": "Construction fluviomarine de forme générale triangulaire, plus ou moins saillante par rapport à la côte, créée par les alluvions à l'embouchure d'un fleuve, dont le cours se sépare en plusieurs défluents avant d'atteindre la mer."
+          "description": "Construction fluviomarine de forme générale triangulaire, plus ou moins saillante par rapport à la côte, créée par les alluvions à l'embouchure d'un fleuve, dont le cours se sépare en plusieurs défluents avant d'atteindre la mer.",
+          "x-ign-representedFeatures": [
+            "Delta (toponyme)"
+          ]
         },
         {
           "const": "Ecoulement canalisé",
@@ -80,7 +83,10 @@
         {
           "const": "Estuaire",
           "title": "Estuaire",
-          "description": "Embouchure de fleuve ou de rivière soumise à la marée et qui forme une indentation profonde et unique du littoral."
+          "description": "Embouchure de fleuve ou de rivière soumise à la marée et qui forme une indentation profonde et unique du littoral.",
+          "x-ign-representedFeatures": [
+            "Estuaire (toponyme)"
+          ]
         },
         {
           "const": "Glacier, névé",
@@ -99,7 +105,10 @@
         {
           "const": "Lac",
           "title": "Lac",
-          "description": "Lac ou ensemble de lacs. Masse d'eau continentale accumulée naturellement; suffisamment profond, un lac comporte une stratification thermique stable."
+          "description": "Lac ou ensemble de lacs. Masse d'eau continentale accumulée naturellement; suffisamment profond, un lac comporte une stratification thermique stable.",
+          "x-ign-representedFeatures": [
+            "Lac naturel (toponyme)"
+          ]
         },
         {
           "const": "Lagon",
@@ -109,12 +118,18 @@
         {
           "const": "Lagune",
           "title": "Lagune",
-          "description": "Lagune (masse d'eau continentale en communication avec le milieu marin)."
+          "description": "Lagune (masse d'eau continentale en communication avec le milieu marin).",
+          "x-ign-representedFeatures": [
+            "Lagune (toponyme)"
+          ]
         },
         {
           "const": "Mangrove",
           "title": "Mangrove",
-          "description": "Zone forestière amphibie composée essentiellement de palétuviers, qu'on trouve sur les sédiments vaseux des littoraux tropicaux."
+          "description": "Zone forestière amphibie composée essentiellement de palétuviers, qu'on trouve sur les sédiments vaseux des littoraux tropicaux.",
+          "x-ign-representedFeatures": [
+            "Mangrove (toponyme)"
+          ]
         },
         {
           "const": "Marais",
@@ -129,12 +144,18 @@
         {
           "const": "Mare",
           "title": "Mare",
-          "description": "Mare."
+          "description": "Mare.",
+          "x-ign-representedFeatures": [
+            "Mare (toponyme)"
+          ]
         },
         {
           "const": "Plan d'eau de gravière",
           "title": "Plan d'eau de gravière",
-          "description": "Masse d'eau créée par l'extraction de granulats dans la plaine alluviale d'un cours d'eau et alimentée principalement par la nappe alluviale. Au sens de la codification hydrographique, les gravières ne sont généralement plus en exploitation. De même, il pourra s'agir d'un ensemble de plans d'eau faisant partie d'une même exploitation."
+          "description": "Masse d'eau créée par l'extraction de granulats dans la plaine alluviale d'un cours d'eau et alimentée principalement par la nappe alluviale. Au sens de la codification hydrographique, les gravières ne sont généralement plus en exploitation. De même, il pourra s'agir d'un ensemble de plans d'eau faisant partie d'une même exploitation.",
+          "x-ign-representedFeatures": [
+            "Gravière (toponyme de bassins)"
+          ]
         },
         {
           "const": "Plan d'eau de mine",
@@ -149,12 +170,18 @@
         {
           "const": "Réservoir-bassin",
           "title": "Réservoir-bassin",
-          "description": "Plan d’eau artificiel possédant le plus souvent un usage spécifique. Cela comprend les bassins d’épuration, bassins de décantation, bassins de filtrage, bassins de lagunage, bassins de rétention, bassins ostréicole, cressonnières, excréteurs de crues, réservoirs d’eau à ciel ouvert. Cela comprend également les bassins d'orage, bassins de stockage incendie. Ces réservoirs ne sont pas utilisés pour l'irrigation."
+          "description": "Plan d’eau artificiel possédant le plus souvent un usage spécifique. Cela comprend les bassins d’épuration, bassins de décantation, bassins de filtrage, bassins de lagunage, bassins de rétention, bassins ostréicole, cressonnières, excréteurs de crues, réservoirs d’eau à ciel ouvert. Cela comprend également les bassins d'orage, bassins de stockage incendie. Ces réservoirs ne sont pas utilisés pour l'irrigation.",
+          "x-ign-representedFeatures": [
+            "Bassin (toponyme)"
+          ]
         },
         {
           "const": "Réservoir-bassin d'orage",
           "title": "Réservoir-bassin d'orage",
-          "description": "Réservoir recueillant les eaux drainées par la voirie lors d’un orage."
+          "description": "Réservoir recueillant les eaux drainées par la voirie lors d’un orage.",
+          "x-ign-representedFeatures": [
+            "Bassin d'orage (toponyme)"
+          ]
         },
         {
           "const": "Réservoir-bassin piscicole",
@@ -164,7 +191,10 @@
         {
           "const": "Retenue",
           "title": "Retenue",
-          "description": "Comprend les retenues collinaires, les étangs."
+          "description": "Comprend les retenues collinaires, les étangs.",
+          "x-ign-representedFeatures": [
+            "Retenue collinaire (toponyme)"
+          ]
         },
         {
           "const": "Retenue-barrage",
@@ -188,7 +218,10 @@
         {
           "const": "Retenue-digue",
           "title": "Retenue-digue",
-          "description": "Plan d'eau endigué. La digue est un ouvrage linéaire, généralement de grande longueur, longitudinal par rapport au sens de l'écoulement de l'eau, surélevé par rapport au terrain naturel et destiné à s’opposer au passage de l’eau ou à la canaliser."
+          "description": "Plan d'eau endigué. La digue est un ouvrage linéaire, généralement de grande longueur, longitudinal par rapport au sens de l'écoulement de l'eau, surélevé par rapport au terrain naturel et destiné à s’opposer au passage de l’eau ou à la canaliser.",
+          "x-ign-representedFeatures": [
+            "Lac de rétention endigué (toponyme)."
+          ]
         }
       ]
     },

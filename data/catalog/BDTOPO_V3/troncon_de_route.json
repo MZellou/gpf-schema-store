@@ -738,7 +738,10 @@
         {
           "const": "Aménagement mixte hors voie verte",
           "title": "Aménagement mixte hors voie verte",
-          "description": "aménagement partagé par les piétons et les vélos. Contrairement aux voies vertes, il peut être mis en place en bordure de route."
+          "description": "aménagement partagé par les piétons et les vélos. Contrairement aux voies vertes, il peut être mis en place en bordure de route.",
+          "x-ign-representedFeatures": [
+            "Aménagement mixte piéton/vélo hors voie verte"
+          ]
         },
         {
           "const": "Chaussée à voie centrale banalisée",
@@ -780,12 +783,18 @@
         {
           "const": "Plot amovible",
           "title": "Plot amovible",
-          "description": "Voie, généralement privée, fermée par un plot amovible d'ouverture réservée aux ayants droits (riverains, livreurs, secours...)."
+          "description": "Voie, généralement privée, fermée par un plot amovible d'ouverture réservée aux ayants droits (riverains, livreurs, secours...).",
+          "x-ign-representedFeatures": [
+            "Route d'accès restreint fermée par un plot amovible"
+          ]
         },
         {
           "const": "Vélorue",
           "title": "Vélorue",
-          "description": "La vélorue est une section ou un ensemble de sections de voie appartenant au réseau cyclable structurant et accueillant un trafic motorisé exclusivement de desserte (définition Cerema)."
+          "description": "La vélorue est une section ou un ensemble de sections de voie appartenant au réseau cyclable structurant et accueillant un trafic motorisé exclusivement de desserte (définition Cerema).",
+          "x-ign-representedFeatures": [
+            "Rue cyclable"
+          ]
         },
         {
           "const": "Voie de tramway utilisable par les véhicules de secours",
@@ -1026,7 +1035,10 @@
         {
           "const": "Aménagement mixte hors voie verte",
           "title": "Aménagement mixte hors voie verte",
-          "description": "aménagement partagé par les piétons et les vélos. Contrairement aux voies vertes, il peut être mis en place en bordure de route."
+          "description": "aménagement partagé par les piétons et les vélos. Contrairement aux voies vertes, il peut être mis en place en bordure de route.",
+          "x-ign-representedFeatures": [
+            "Aménagement mixte piéton/vélo hors voie verte"
+          ]
         },
         {
           "const": "Bande cyclable",
@@ -1057,7 +1069,10 @@
         {
           "const": "Aménagement mixte hors voie verte",
           "title": "Aménagement mixte hors voie verte",
-          "description": "aménagement partagé par les piétons et les vélos. Contrairement aux voies vertes, il est mis en place en bordure de route."
+          "description": "aménagement partagé par les piétons et les vélos. Contrairement aux voies vertes, il est mis en place en bordure de route.",
+          "x-ign-representedFeatures": [
+            "Aménagement mixte piéton/vélo hors voie verte"
+          ]
         },
         {
           "const": "Bande cyclable",

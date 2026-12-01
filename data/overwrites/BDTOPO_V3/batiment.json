@@ -32,7 +32,10 @@
         {
           "const": "Arc de triomphe",
           "title": "Arc de triomphe",
-          "description": "Portique monumental."
+          "description": "Portique monumental.",
+          "x-ign-representedFeatures": [
+            "Porte de ville de type arc de triomphe"
+          ]
         },
         {
           "const": "Arène ou théâtre antique",
@@ -62,7 +65,10 @@
         {
           "const": "Eglise",
           "title": "Eglise",
-          "description": "Édifice religieux chrétien de forme caractéristique."
+          "description": "Édifice religieux chrétien de forme caractéristique.",
+          "x-ign-representedFeatures": [
+            "Eglise (bâtiment)"
+          ]
         },
         {
           "const": "Fort, blockhaus, casemate",
@@ -144,17 +150,26 @@
         {
           "const": "Moulin à vent",
           "title": "Moulin à vent",
-          "description": "Bâtiment de forme cylindrique possédant des pales dont l'action par le vent permet de moudre le grain."
+          "description": "Bâtiment de forme cylindrique possédant des pales dont l'action par le vent permet de moudre le grain.",
+          "x-ign-representedFeatures": [
+            "Ancien moulin à vent"
+          ]
         },
         {
           "const": "Serre",
           "title": "Serre",
-          "description": "Abri clos à parois translucides destiné à protéger les végétaux du froid."
+          "description": "Abri clos à parois translucides destiné à protéger les végétaux du froid.",
+          "x-ign-representedFeatures": [
+            "Jardinerie"
+          ]
         },
         {
           "const": "Silo",
           "title": "Silo",
-          "description": "Réservoir, qui chargé par le haut se vide par le bas, et qui sert de dépôt, de magasin, etc... pour des denrées agricoles."
+          "description": "Réservoir, qui chargé par le haut se vide par le bas, et qui sert de dépôt, de magasin, etc... pour des denrées agricoles.",
+          "x-ign-representedFeatures": [
+            "Cuve à vin"
+          ]
         },
         {
           "const": "Tour, donjon",
@@ -278,7 +293,13 @@
         {
           "const": "Résidentiel",
           "title": "Résidentiel",
-          "description": "Bâtiment d'habitation, d'usage résidentiel"
+          "description": "Bâtiment d'habitation, d'usage résidentiel",
+          "x-ign-representedFeatures": [
+            "Immeuble collectif d'habitation",
+            "Maison individuelle",
+            "Maison d'habitation",
+            "Bâtiment d'habitation"
+          ]
         },
         {
           "const": "Sportif",
@@ -365,7 +386,11 @@
         {
           "const": "En ruine",
           "title": "En ruine",
-          "description": "L'objet est en ruine."
+          "description": "L'objet est en ruine.",
+          "x-ign-representedFeatures": [
+            "Mur en ruines",
+            "Bâtiment en ruines (4 murs)"
+          ]
         },
         {
           "const": "En service",
@@ -745,5 +770,8 @@
     "methode_d_acquisition_altimetrique",
     "origine_du_batiment",
     "identifiants_rnb"
+  ],
+  "x-ign-representedFeatures": [
+    "Bâtiment"
   ]
 }

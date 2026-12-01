@@ -73,5 +73,8 @@
   ],
   "required": [
     "cleabs"
+  ],
+  "x-ign-representedFeatures": [
+    "Région"
   ]
 }

@@ -243,7 +243,10 @@
         {
           "const": "Haie",
           "title": "Haie",
-          "description": "Clôture naturelle composée d’arbres, d’arbustes, d’épines ou de branchages et servant à limiter ou à protéger un champ. Alignement d’arbres ou plantation d’arbres fruitiers dont la largeur est inférieure à 25 m."
+          "description": "Clôture naturelle composée d’arbres, d’arbustes, d’épines ou de branchages et servant à limiter ou à protéger un champ. Alignement d’arbres ou plantation d’arbres fruitiers dont la largeur est inférieure à 25 m.",
+          "x-ign-representedFeatures": [
+            "Rangée d’arbres"
+          ]
         },
         {
           "const": "Houblonnière",
